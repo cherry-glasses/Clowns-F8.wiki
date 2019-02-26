@@ -9,6 +9,6 @@
 * [User Interface Document](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document)
 * [Audio Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Audio-Bible)
 * [Art Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Art-Bible)
-* Tech Design Document
+* [Tech Design Document](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document)
 * Quality Assurance Plan
 * Production Plan
