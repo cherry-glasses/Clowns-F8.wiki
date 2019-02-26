@@ -14,9 +14,50 @@
 
 # 1. Name
 
+
+
 # 2. The Team: Cherry Glasses
 
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/intro%20cherry.png)
+
+
+Cherry Glasses is a team formed by university students of the CITM (UPC), located in Terrassa, Barcelona. This is the first time we work together but we will do our best to make the project go ahead and achieve with the help of the whole team to create a great game.
+
+Our intention is to create a game based on the famous game Final Fantasy Tactics that makes the user experience enriching and entertaining.
+
+We are very motivated to do a great job and that everyone who tries our game has a lot of fun.
+
+## Team Members
+
+[Lead]: [Cere Venteo GitHub](https://github.com/CereVenteo)
+
+[Management]: [Gerard Berenguer GitHub](https://github.com/GerardBP77)
+
+[Game Design]: [Aleix GitHub](https://github.com/AleixCas95)
+
+[UI]: [Martí Torras GitHub](https://github.com/martitorras)
+
+
+
+
 # 3. Our Philosophy
+
+The philosophy of this team is based on 3 fundamental pillars:
+
+* Esthetic
+* Narrative
+* Gameplay
+
+
+We want our games to be beautiful and colorful, with great visual effects and a well cohesive art. For this we have great talent in our art department that we will use to not leave indifferent to all those who try our game.
+
+With an original and compact story, we will create an environment that captures the player and makes him want to know how the game ends.
+
+Thanks to our Game Design department, fluid and interesting combat mechanics. The player will not want to leave the screen. We will make a dynamic game that leaves no room for boredom.
+
+We hope you love it. Check the social media section to see more information about our team and our games.
+
+
 
 # 4. Social Media
 
@@ -28,11 +69,14 @@ Join our development adventure and share great moments with our team.
 
 We are waiting for you!
 
+
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/ico%20twitter.png) [@CherryGlasses_](https://twitter.com/CherryGlasses_)    ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/ico%20insta.png) [@CherryGlasses_](https://www.instagram.com/cherryglasses_)
+
 
 You can contact with our team here:
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/ico%20gmail.png) cherryglassesgroup@gmail.com
+
 
 
 # 5. License
