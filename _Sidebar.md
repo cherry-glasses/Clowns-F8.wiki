@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/cherry-glasses/Project-2-Game/wiki)
   * Name
   * The Team: Cherry Glasses
   * Our philosophy
