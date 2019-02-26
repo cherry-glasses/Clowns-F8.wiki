@@ -28,9 +28,7 @@ Join our development adventure and share great moments with our team.
 
 We are waiting for you!
 
-![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/ico%20twitter.png) [@CherryGlasses_](https://twitter.com/CherryGlasses_)
-
-![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/ico%20insta.png) [@CherryGlasses_](https://www.instagram.com/cherryglasses_)
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/ico%20twitter.png) [@CherryGlasses_](https://twitter.com/CherryGlasses_)    ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/ico%20insta.png) [@CherryGlasses_](https://www.instagram.com/cherryglasses_)
 
 You can contact with our team here:
 
