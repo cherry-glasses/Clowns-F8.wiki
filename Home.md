@@ -1,6 +1,6 @@
-[1. Name](https://github.com/cherry-glasses/Project-2-Game/wiki#1.-Name)
+[1. Name](https://github.com/cherry-glasses/Project-2-Game/wiki#1-Name)
 
-[2. The Team: Cherry Glasses](https://github.com/cherry-glasses/Project-2-Game/wiki)
+[2. The Team: Cherry Glasses](https://github.com/cherry-glasses/Project-2-Game/wiki#2)
 
 [3. Our Philosophy](https://github.com/cherry-glasses/Project-2-Game/wiki)
 
