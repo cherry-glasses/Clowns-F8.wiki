@@ -10,5 +10,5 @@
 * [Audio Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Audio-Bible)
 * [Art Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Art-Bible)
 * [Tech Design Document](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document)
-* Quality Assurance Plan
+* [Quality Assurance Plan](https://github.com/cherry-glasses/Project-2-Game/wiki/Quality-Assurence-Plan)
 * Production Plan
