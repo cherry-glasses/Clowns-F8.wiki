@@ -1,7 +1,6 @@
-# Final Fantasy Tactics
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/intro%20FF.jpg)
 
-## Genre TRPG
+# Genre TRPG
 
 Tactical role-playing game is a genre of videogames with elements of role and strategy.
 
@@ -13,7 +12,7 @@ The fighters gain experience and rise in level, becoming stronger. They can be e
 
 The battles follow a predetermined history but can follow different paths according to the actions carried out.
 
-## History of the Game
+# History of the Game
 
 Final Fantasy Tactics Advance is a game developed by Square Enix and distributed by Square Enix in Japan and Nintendo in America and Europe.
 
