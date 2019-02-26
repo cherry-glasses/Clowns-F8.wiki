@@ -32,7 +32,7 @@ We are waiting for you!
 
 You can contact with our team here:
 
-![]() cherryglassesgroup@gmail.com
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/ico%20gmail.png) cherryglassesgroup@gmail.com
 
 
 # 5. License
