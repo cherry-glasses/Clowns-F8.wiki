@@ -4,7 +4,7 @@
   * Our philosophy
   * Social Media
   * License
-* The Original Game: Final Fantasy Tactics
+* [The Original Game: Final Fantasy Tactics](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics)
 * Game Design Document
 * User Interface Document
 * Audio Bible
