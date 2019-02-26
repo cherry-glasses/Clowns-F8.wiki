@@ -1,3 +1,6 @@
+
+
+
 [1. Name](https://github.com/cherry-glasses/Project-2-Game/wiki#1-Name)
 
 [2. The Team: Cherry Glasses](https://github.com/cherry-glasses/Project-2-Game/wiki#2-The-Team-Cherry-Glasses)
@@ -16,6 +19,23 @@
 # 3. Our Philosophy
 
 # 4. Social Media
+
+For this project we have opened our social networks. Our intention is to show the whole development process of our game, from the planning and the initial idea to the final product.
+
+If our project has caught your attention we suggest you follow us on Twitter and Instagram and share all your opinions and comments with us. We are very interested in knowing your opinion.
+
+Join our development adventure and share great moments with our team.
+
+We are waiting for you!
+
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/ico%20twitter.png) [@CherryGlasses_](https://twitter.com/CherryGlasses_)
+
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/ico%20insta.png) [@CherryGlasses_](https://www.instagram.com/cherryglasses_)
+
+You can contact with our team here:
+
+![]() cherryglassesgroup@gmail.com
+
 
 # 5. License
 
