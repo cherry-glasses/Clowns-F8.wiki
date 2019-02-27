@@ -1,5 +1,5 @@
 * [Home](https://github.com/cherry-glasses/Project-2-Game/wiki)
-  * [Name](https://github.com/cherry-glasses/Project-2-Game/wiki#Name)
+  * [Clowns' F8](https://github.com/cherry-glasses/Project-2-Game/wiki#Clowns-F8)
   * [The Team: Cherry Glasses](https://github.com/cherry-glasses/Project-2-Game/wiki#The-Team-Cherry-Glasses)
   * [Our Philosophy](https://github.com/cherry-glasses/Project-2-Game/wiki#Our-Philosophy)
   * [Social Media](https://github.com/cherry-glasses/Project-2-Game/wiki#Social-Media)
