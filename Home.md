@@ -1,18 +1,18 @@
 
 
 
-[1. Name](https://github.com/cherry-glasses/Project-2-Game/wiki#1-Name)
+[1. Name](https://github.com/cherry-glasses/Project-2-Game/wiki#Name)
 
-[2. The Team: Cherry Glasses](https://github.com/cherry-glasses/Project-2-Game/wiki#2-The-Team-Cherry-Glasses)
+[2. The Team: Cherry Glasses](https://github.com/cherry-glasses/Project-2-Game/wiki#The-Team-Cherry-Glasses)
 
-[3. Our Philosophy](https://github.com/cherry-glasses/Project-2-Game/wiki#3-Our-Philosophy)
+[3. Our Philosophy](https://github.com/cherry-glasses/Project-2-Game/wiki#Our-Philosophy)
 
-[4. Social Media](https://github.com/cherry-glasses/Project-2-Game/wiki#4-Social-Media)
+[4. Social Media](https://github.com/cherry-glasses/Project-2-Game/wiki#Social-Media)
 
-[5. License](https://github.com/cherry-glasses/Project-2-Game/wiki#5-License)
+[5. License](https://github.com/cherry-glasses/Project-2-Game/wiki#License)
 
 
-# 1. Name
+# Name
 
 _________ is a tactical role-playing game based on the game Final Fantasy Tactics. We want to make the game’s playability around 20 – 30 minutes of duration, keeping the bases of the original game adding new techniques that will give more dynamism to the game. The player will be able to control four characters of his choice in order to defeat the enemies that he will find.
 
@@ -21,7 +21,7 @@ Player will have several choices to make, from chosing the charactes with whom t
 The player will have to think about finding more than one way in order to overcome the various obstacles that the game proposes, since the characters as well as the enemies will have unique and challenging mechanics that will make the strategy the most important part of the game.
 
 
-# 2. The Team: Cherry Glasses
+# The Team: Cherry Glasses
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/intro%20cherry.png)
 
@@ -45,7 +45,7 @@ We are very motivated to do a great job and that everyone who tries our game has
 
 
 
-# 3. Our Philosophy
+# Our Philosophy
 
 > Just get it posible.
 
@@ -69,7 +69,7 @@ We hope you love it. Check the social media section to see more information abou
 
 
 
-# 4. Social Media
+# Social Media
 
 For this project we have opened our social networks. Our intention is to show the whole development process of our game, from the planning and the initial idea to the final product.
 
@@ -89,7 +89,7 @@ You can contact with our team here:
 
 
 
-# 5. License
+# License
 
 ```MIT License
 
