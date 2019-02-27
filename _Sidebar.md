@@ -5,6 +5,8 @@
   * [Social Media](https://github.com/cherry-glasses/Project-2-Game/wiki#Social-Media)
   * [License](https://github.com/cherry-glasses/Project-2-Game/wiki#License)
 * [The Original Game: Final Fantasy Tactics](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics)
+  * [Genre TRPG](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Genre-TRPG)
+  * [History of the Game](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#History-of-the-Game)
 * [Game Design Document](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document)
 * [User Interface Document](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document)
 * [Audio Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Audio-Bible)
