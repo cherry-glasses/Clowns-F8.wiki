@@ -30,6 +30,7 @@ The project director was Yuichi Murasawa, Yasumi Matsuno as producer, Ryoma Ito 
 
 The game was released on February 14, 2003 in Japan, on September 8 of that same year for North America and on October 23 for the rest of the world.
 
+***
 # Technical Profile
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Game_Boy_Advance.png)
