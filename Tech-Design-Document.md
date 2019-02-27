@@ -1,4 +1,4 @@
-# C++ Coding Standards Part 1: Style
+# Coding Standards Part 1: Style
 
 Style guidelines are not overly strict. The important thing is that code is clear and readable with an appropriate amount of whitespace and reasonable length lines. A few best practices are also mentioned.
 
