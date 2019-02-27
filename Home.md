@@ -34,28 +34,28 @@ We are very motivated to do a great job and that everyone who tries our game has
 
 ## Team Members
 
-### Lead: Cere Venteo 
+### Lead: `Cere Venteo`
 [GitHub Account](https://github.com/CereVenteo)
 
-### Management: Gerard Berenguer 
+### Management: `Gerard Berenguer`
 [GitHub Account](https://github.com/GerardBP77)
 
-### Game Design: Aleix 
+### Game Design: `Aleix`
 [GitHub Account](https://github.com/AleixCas95)
 
-### UI: Martí Torras
+### UI: `Martí Torras`
 [GitHub Account](https://github.com/martitorras)
 
-### Code: Guillem Sánchez
+### Code: `Guillem Sánchez`
 [GitHub Account](https://github.com/guillemsanchez)
 
-### Art: Kevin
+### Art: `Kevin`
 [GitHub Account](https://github.com/dusthandler)
 
-### Code-UI-Art Coordinator: Eric Jiménez
+### Code-UI-Art Coordinator: `Eric Jiménez`
 [GitHub Account](https://github.com/EricJPbunny)
 
-### QA: Ricky Castro
+### QA: `Ricky Castro`
 [GitHub Account](https://github.com/ricardocv2)
 
 
