@@ -1,9 +1,9 @@
 * [Home](https://github.com/cherry-glasses/Project-2-Game/wiki)
-  * Name
-  * The Team: Cherry Glasses
-  * Our philosophy
-  * Social Media
-  * License
+  * [Name](https://github.com/cherry-glasses/Project-2-Game/wiki#Name)
+  * [The Team: Cherry Glasses](https://github.com/cherry-glasses/Project-2-Game/wiki#The-Team-Cherry-Glasses)
+  * [Our Philosophy](https://github.com/cherry-glasses/Project-2-Game/wiki#Our-Philosophy)
+  * [Social Media](https://github.com/cherry-glasses/Project-2-Game/wiki#Social-Media)
+  * [License](https://github.com/cherry-glasses/Project-2-Game/wiki#License)
 * [The Original Game: Final Fantasy Tactics](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics)
 * [Game Design Document](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document)
 * [User Interface Document](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document)
