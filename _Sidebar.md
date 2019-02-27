@@ -9,6 +9,7 @@
   * [History of the Game](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#History-of-the-Game)
 * [Game Design Document](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document)
 * [User Interface Document](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document)
+* [Code Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Audio-Bible)
 * [Audio Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Audio-Bible)
 * [Art Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Art-Bible)
 * [Tech Design Document](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document)
