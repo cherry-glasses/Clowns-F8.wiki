@@ -1,7 +1,7 @@
 
 
 
-* [Name](https://github.com/cherry-glasses/Project-2-Game/wiki#Name)
+* [Clowns' F8](https://github.com/cherry-glasses/Project-2-Game/wiki#Clowns' F8)
 
 * [The Team: Cherry Glasses](https://github.com/cherry-glasses/Project-2-Game/wiki#The-Team-Cherry-Glasses)
 
@@ -12,9 +12,9 @@
 * [License](https://github.com/cherry-glasses/Project-2-Game/wiki#License)
 
 
-# Name
+# Clowns' F8
 
-_________ is a tactical role-playing game based on the game Final Fantasy Tactics. We want to make the game’s playability around 20 – 30 minutes of duration, keeping the bases of the original game adding new techniques that will give more dynamism to the game. The player will be able to control four characters of his choice in order to defeat the enemies that he will find.
+Clowns' F8 is a tactical role-playing game based on the game Final Fantasy Tactics. We want to make the game’s playability around 20 – 30 minutes of duration, keeping the bases of the original game adding new techniques that will give more dynamism to the game. The player will be able to control four characters of his choice in order to defeat the enemies that he will find.
 
 Player will have several choices to make, from chosing the charactes with whom the player wishes to play the run at any time, the path you thow at each moment, to how evolve the different characters.
 
