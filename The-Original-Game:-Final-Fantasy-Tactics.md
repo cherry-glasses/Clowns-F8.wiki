@@ -48,5 +48,7 @@ The game was released on February 14, 2003 in Japan, on September 8 of that same
 |**Color support:**| 15-bit BGR (5 bits depth per channel), capable of displaying 512 simultaneous colors in "character mode" and 32,768 (215) simultaneous colors in "bitmap mode".|
 |**Sound:**| Dual 8-bit DAC for stereo sound (called Direct Sound), plus all legacy channels from Game Boy. The new DACs can be used to play back streams of wave data, or can be used to output multiple wave samples processed/mixed in software by the CPU.|
 
+***
+
 
 [<- Prev](https://github.com/cherry-glasses/Project-2-Game/wiki) ||  [Next ->](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document)
