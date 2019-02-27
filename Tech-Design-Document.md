@@ -1,7 +1,329 @@
-Test
+# C++ Coding Standards Part 1: Style
+
+Style guidelines are not overly strict. The important thing is that code is clear and readable with an appropriate amount of whitespace and reasonable length lines. A few best practices are also mentioned.
+
+## Descriptive and Consistent Naming
+
+ * We will use `snake_case` for variables
+
+*Example:*
+```cpp
+int bullet_speed = 0;
+```  
+ 
+ * We will use `CamelCase` for functions and methods
+
+ *Example:*
+```cpp
+int CreateEntity(entity_enum enum)
+{
+ //do stuff
+}
+;
+```  
+
+ * constants are all capital: `const int PI=3.14159265358979323;`
+
+### Distinguish Private Object Data
+
+We will ame private data with a `p_` prefix to distinguish it from public data.
+
+### Distinguish Function Parameters
+
+We will name function parameters with an `f_` prefix.
+
+### Example
+
+```cpp
+class MyClass
+{
+public:
+  MyClass(int f_data)
+    : p_data(f_data)
+  {
+  }
+  
+  int GetData() const
+  {
+    return p_data;
+  }
+  
+private:
+  int p_data;
+};
+```
+## Use `nullptr`
+
+## Comments
+
+Comment blocks should use `//`, not `/* */`. Using `//` makes it much easier to comment out a block of code while debugging.
+
+```cpp
+// this function does something
+int MyFunc()
+{
+}
+```
+
+To comment out this function block during debugging we might do:
+
+```cpp
+/*
+// this function does something
+int MyFunc()
+{
+}
+*/
+```
+
+which would be impossible if the function comment header used `/* */`
+
+## Include Guards
+
+Header files must contain an distinctly named include guard to avoid problems with including the same header multiple times or conflicting with other headers from other projects
+
+```cpp
+#ifndef MYPROJECT_MYCLASS_HPP
+#define MYPROEJCT_MYCLASS_HPP
+
+namespace MyProject {
+class MyClass {
+};
+}
+
+#endif
+```
+
+## 2 spaces indent level. 
+
+Tabs are not allowed, and a mixture of tabs and spaces is strictly forbidden. Modern autoindenting IDEs and editors require a consistent standard to be set.
+
+```cpp
+// Good Idea
+int myFunction(bool t_b)
+{
+  if (t_b)
+  {
+    // do something
+  }
+}
+```
+
+## {} are required for blocks. 
+Leaving them off can lead to semantic errors in the code.
+
+```cpp
+// Bad Idea
+// this compiles and does what you want, but can lead to confusing
+// errors if close attention is not paid.
+for (int i = 0; i < 15; ++i)
+  std::cout << i << std::endl;
+
+// Bad Idea
+// the cout is not part of the loop in this case even though it appears to be
+int sum = 0;
+for (int i = 0; i < 15; ++i)
+  ++sum;
+  std::cout << i << std::endl;
+  
+  
+// Good Idea
+// It's clear which statements are part of the loop (or if block, or whatever)
+int sum = 0;
+for (int i = 0; i < 15; ++i) {
+  ++sum;
+  std::cout << i << std::endl;
+}
+```
+
+## Keep lines a reasonable length
+
+```cpp
+// Bad Idea
+// hard to follow
+if (x && y && MyFunctionThatReturnsBool() && caseNumber3 && (15 > 12 || 2 < 3)) { 
+}
+
+// Good Idea
+// Logical grouping, easier to read
+if (x && y && MyFunctionThatReturnsBool() 
+    && caseNumber3 
+    && (15 > 12 || 2 < 3)) { 
+}
+```
+
+
+## Use "" For Including Local Files
+... `<>` is [reserved for system includes](http://blog2.emptycrate.com/content/when-use-include-verses-include).
+
+```cpp
+// Bad Idea. Requires extra -I directives to the compiler
+// and goes against standards
+#include <string>
+#include <includes/MyHeader.hpp>
+
+// Worse Idea
+// requires potentially even more specific -I directives and 
+// makes code more difficult to package and distribute
+#include <string>
+#include <MyHeader.hpp>
+
+
+// Good Idea
+// requires no extra params and notifies the user that the file
+// is a local file
+#include <string>
+#include "MyHeader.hpp"
+```
+
+## Initialize Member Variables
+...with the member initializer list
+
+```cpp
+// Bad Idea
+class MyClass
+{
+public:
+  MyClass(int f_value)
+  {
+    p_value = f_value;
+  }
+
+private:
+  int p_value;
+};
+
+
+// Good Idea
+class MyClass
+{
+public:
+  MyClass(int f_value)
+    : p_value(f_value)
+  {
+  }
+
+private:
+  int p_value;
+};
+```
+
+## Forward Declare when Possible
+
+This:
+```cpp
+// some header file
+class MyClass;
+
+void DoSomething(const MyClass &);
+```
+
+instead of:
+
+```cpp
+// some header file
+#include "MyClass.hpp"
+
+void DoSomething(const MyClass &);
+```
+
+This is a proactive approach to simplify compilation time and rebuilding dependencies.
 
 
 
+# C++ Coding Standards Part 2: Performance and Safety
+
+## Limit Variable Scope
+
+Variables should be declared as late as possible, and ideally, only when it's possible to initialize the object. Reduced variable scope results in less memory being used, more efficient code in general, and helps the compiler optimize the code further.
+
+```c++
+// Good idea
+for (int i = 0; i < 15; ++i)
+{
+  MyObject obj(i);
+  // do something with obj
+}
+
+// Bad Idea
+MyObject obj; // meaningless object initialization
+for (int i = 0; i < 15; ++i)
+{
+  obj = MyObject(i); // unnecessary assignment operation
+  // do something with obj
+}
+// obj is still taking up memory for no reason
+```
+
+## Use Exceptions Instead of Return Values to Indicate Error
+
+Exceptions cannot be ignored. Return values, such as using `boost::optional`, can be ignored and if not checked can cause crashes or memory errors. An exception, on the other hand, can be caught and handled. Potentially all the way up the highest level of the application with a log and automatic restart of the application.
+
+
+## Avoid global data
+
+Global data leads to unintended sideeffects between functions and can make code difficult or impossible to parallelize. Even if the code is not intended today for parallelization, there is no reason to make it impossible for the future.
+
+## Prefer pre-increment to post-increment 
+... when it is semantically correct. Pre-increment is [faster](http://blog2.emptycrate.com/content/why-i-faster-i-c) then post-increment because it does not require a copy of the object to be made.
+
+```cpp
+// Bad Idea
+for (int i = 0; i < 15; i++)
+{
+  std::cout << i << std::endl;
+}
+
+
+// Good Idea
+for (int i = 0; i < 15; ++i)
+{
+  std::cout << i << std::endl;
+}
+
+```
+
+## Const as much as possible
+`const` tells the compiler that a variable or method is immutable. This helps the compiler optimize the code and helps the developer know if a function side effects. Also, using `const &` prevents the compiler from copying data unnecessarily. [Here](http://kotaku.com/454293019) are some comments on const from John Carmack.
+
+```cpp
+// Bad Idea
+class MyClass
+{
+public:
+  MyClass(std::string t_value)
+    : m_value(t_value)
+  {
+  }
+
+  std::string get_value() 
+  {
+    return m_value;
+  }
+
+private:
+  std::string m_value;
+}
+
+
+// Good Idea
+class MyClass
+{
+public:
+  MyClass(const std::string &t_value)
+    : m_value(t_value)
+  {
+  }
+
+  std::string get_value() const
+  {
+    return m_value;
+  }
+
+private:
+  std::string m_value;
+}
+```
 
 
 [<- Prev](https://github.com/cherry-glasses/Project-2-Game/wiki/Art-Bible) ||  [Next ->](https://github.com/cherry-glasses/Project-2-Game/wiki/Quality-Assurence-Plan)
