@@ -1,15 +1,15 @@
 
 
 
-[1. Name](https://github.com/cherry-glasses/Project-2-Game/wiki#Name)
+[Name](https://github.com/cherry-glasses/Project-2-Game/wiki#Name)
 
-[2. The Team: Cherry Glasses](https://github.com/cherry-glasses/Project-2-Game/wiki#The-Team-Cherry-Glasses)
+[The Team: Cherry Glasses](https://github.com/cherry-glasses/Project-2-Game/wiki#The-Team-Cherry-Glasses)
 
-[3. Our Philosophy](https://github.com/cherry-glasses/Project-2-Game/wiki#Our-Philosophy)
+[Our Philosophy](https://github.com/cherry-glasses/Project-2-Game/wiki#Our-Philosophy)
 
-[4. Social Media](https://github.com/cherry-glasses/Project-2-Game/wiki#Social-Media)
+[Social Media](https://github.com/cherry-glasses/Project-2-Game/wiki#Social-Media)
 
-[5. License](https://github.com/cherry-glasses/Project-2-Game/wiki#License)
+[License](https://github.com/cherry-glasses/Project-2-Game/wiki#License)
 
 
 # Name
