@@ -20,7 +20,7 @@ Player will have several choices to make, from chosing the charactes with whom t
 
 The player will have to think about finding more than one way in order to overcome the various obstacles that the game proposes, since the characters as well as the enemies will have unique and challenging mechanics that will make the strategy the most important part of the game.
 
-
+***
 # The Team: Cherry Glasses
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/intro%20cherry.png)
@@ -44,10 +44,10 @@ We are very motivated to do a great job and that everyone who tries our game has
 
 
 
-
+***
 # Our Philosophy
 
-> Just get it posible.
+`Just Get It Posible.`
 
 There are no excuses. Just make it all go ahead. Hard work and good team synergy.
 
@@ -68,7 +68,7 @@ Thanks to our Game Design department, fluid and interesting combat mechanics. Th
 We hope you love it. Check the social media section to see more information about our team and our games.
 
 
-
+***
 # Social Media
 
 For this project we have opened our social networks. Our intention is to show the whole development process of our game, from the planning and the initial idea to the final product.
@@ -88,7 +88,7 @@ You can contact with our team here:
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/ico%20gmail.png) cherryglassesgroup@gmail.com
 
 
-
+***
 # License
 
 ```MIT License
