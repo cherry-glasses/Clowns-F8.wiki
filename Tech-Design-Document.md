@@ -231,7 +231,7 @@ This is a proactive approach to simplify compilation time and rebuilding depende
 
 
 
-# C++ Coding Standards Part 2: Performance and Safety
+# Coding Standards Part 2: Performance and Safety
 
 ## Limit Variable Scope
 
