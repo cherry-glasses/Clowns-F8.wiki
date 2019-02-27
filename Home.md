@@ -1,7 +1,7 @@
 
 
 
-* [Clowns' F8](https://github.com/cherry-glasses/Project-2-Game/wiki#Clowns' F8)
+* [Clowns' F8](https://github.com/cherry-glasses/Project-2-Game/wiki#Clowns-F8)
 
 * [The Team: Cherry Glasses](https://github.com/cherry-glasses/Project-2-Game/wiki#The-Team-Cherry-Glasses)
 
@@ -34,13 +34,29 @@ We are very motivated to do a great job and that everyone who tries our game has
 
 ## Team Members
 
-[Lead]: [Cere Venteo GitHub](https://github.com/CereVenteo)
+### Lead 
+[Cere Venteo GitHub](https://github.com/CereVenteo)
 
-[Management]: [Gerard Berenguer GitHub](https://github.com/GerardBP77)
+### Management 
+[Gerard Berenguer GitHub](https://github.com/GerardBP77)
 
-[Game Design]: [Aleix GitHub](https://github.com/AleixCas95)
+### Game Design 
+[Aleix GitHub](https://github.com/AleixCas95)
 
-[UI]: [Martí Torras GitHub](https://github.com/martitorras)
+### UI 
+[Martí Torras GitHub](https://github.com/martitorras)
+
+### Code
+[Guillem Sanchez GitHub](https://github.com/guillemsanchez)
+
+### Art
+[Kevin GitHub](https://github.com/dusthandler)
+
+### Code-UI-Art Coordinator
+[Eric Jiménez GitHub](https://github.com/EricJPbunny)
+
+### QA
+[Ricky Castro GitHub](https://github.com/ricardocv2)
 
 
 
