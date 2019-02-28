@@ -3,6 +3,8 @@
 * [Genre TRPG](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Genre-TRPG)
 * [History of the Game](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#History-of-the-Game)
 * [Technical Profile](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Technical-Profile)
+* [Plot and Narrative](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Plot-and-Narrative)
+ * [Characters](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Characters)
 
 ***
 # Genre TRPG
