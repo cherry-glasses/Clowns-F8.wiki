@@ -4,7 +4,9 @@
 * [History of the Game](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#History-of-the-Game)
 * [Technical Profile](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Technical-Profile)
 * [Plot and Narrative](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Plot-and-Narrative)
- * [Characters](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Characters)
+* [Characters](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Characters)
+* [Secret Characters](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Secret-Characters)
+* [Similar Games](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Similar-Games)
 
 ***
 # Genre TRPG
@@ -63,7 +65,9 @@ In the end, Marche manages to return Ivalice to its original form. Thanks to the
 
 In addition to the main story, there is the parallel story of the judges. This addition to the story, which can only be accessed after completing the 300 main missions of the game, shows the corruption of a group of judges that jeopardizes the integrity of the entire Ivalice system. After completing this chain of missions, we can observe an alternative ending in which Marche remains in Ivalice and becomes the next heir of the sword of the Great Judge of Cid.
 
-## Characters
+***
+
+# Characters
 
 |**Name**|**Photo**|**Description**|
 | --- | --- | ---|
@@ -80,8 +84,9 @@ In addition to the main story, there is the parallel story of the judges. This a
 | **Llednar Twem** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/LlednarMargrace.jpg) | He becomes Mewt's protector in replacement of Babus. At first it is invincible, revealing afterwards that this is the result of a combination of all the negative that is in Mewt and of a seal used by the queen, annulled by the special anti-law created by Ézel and used by Cid to annul the law " Fortune". His office is a Bismatar. One curiosity about Llednar is that his full name is Llednar Twem, which is actually Mewt Randell written upside down (since Llednar is the union of all the negatives of Mewt). |
 | **Reina Remedí** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/ReinaRemedí.jpg) | She is the mother of Mewt and queen of the magical world of Ivalice. Its mere existence can be considered as one of the foundations of the magical world of Ivalice. |
 
+***
 
-## Secret Characters
+# Secret Characters
 
 |**Name**|**Photo**|**Description**|
 | --- | --- | ---|
@@ -91,6 +96,29 @@ In addition to the main story, there is the parallel story of the judges. This a
 | **Pallanza** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/SecretPallanza.jpg) | Pallanza has a 1-in-5 chance of joining the clan after completion of a mission where the Wyrmstone is equipped. The Wyrmstone is a reward for "#031 Ruby Red", which itself is unlocked after "#017 Desert Patrol" and "#102 Wyrms Awaken". |
 | **Quin** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/SecretQuin.jpg) | Quin is the member of the search party looking for Professor Auggie who originally posted the mission at the pub and, according to the mission board, is a student of Auggie's. Quin has a 1-in-5 chance of joining the clan after completion of "#063 Missing Prof" which is unlocked after "#020 Present Day" and "#046 Prof In Trouble". This mission is not repeatable so if Quin does not ask to be recruited after the battle, the player cannot get him unless they restart from the previous save. |
 | **Littlevili** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/SecretLittlevili.jpg) |Littlevili has a 1-in-5 chance of joining Clan Nutsy after completion of "Mission #043 Clan League", which itself is accessible after completion of the following missions: "#022 To Ambervale", "Yellow Powerz", "Blue Geniuses", "Brown Rabbits", and "White Kupos". The last four must be done without surrendering or otherwise losing once. Unlike "Mission #063 Missing Prof" for Quin, Clan League is repeatable after completing the encounter side missions, therefore, Littlevili can be recruited at anytime. |
+
+***
+# Similar Games
+
+## Fire Emblem: Fūin no Tsurugi
+
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/img%20FireEmblem2.jpg) ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/img%20FireEmblem.jpg)
+
+Fire Emblem: The sealing sword, officially translated as Fire Emblem: The Binding Blade (as you can see in Fire Emblem Heroes), is the sixth game in the Fire Emblem saga, developed by Intelligent Systems and published by Nintendo for Game Boy Advance. It is the first in the series for a portable console. Like the previous five titles, it only saw the light in Japan.
+
+This game follows a system very similar to the previous two, although it eliminates some characteristics, among which the lack of special abilities stands out. The system of this game served as the basis for the other portable Fire Emblems.
+
+The most prominent new feature of the game is its multiplayer mode, in which battles can be fought between teams of five characters. Those characters can be chosen among those who have the story mode, as well as selecting the weapons with which they will beat.
+
+## Tactics Ogre: The Knight of Lodis
+
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/img%20TacticsOgre2.jpg) ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/img%20TacticsOgre.jpg)
+
+Ogre Tactics: The Knight of Lodis is a tactical strategy game designed by Quest.1 It was officially released by Nintendo in Japan in 2001 for the Game Boy Advance, and then by Atlus in North America in 2002.
+
+As in Tactics Ogre: Let Us Cling Together, Tactics Ogre: The Knight of Lodis presents tactical battles in an isometric environment. The player has little control outside the battle, has limited movement on the map, a rudimentary store option, a menu of options, and an option to participate in training sessions against their same units where they can gain experience. The characters can be recruited or acquired in combat, and there are interchangeable classes and a wide range of weapons, equipment and magical spells.
+
+***
 
 
 [<- Prev](https://github.com/cherry-glasses/Project-2-Game/wiki) ||  [Next ->](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document)
