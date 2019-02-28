@@ -4,7 +4,7 @@ The QA Plan is supposed to work as a method to join the group as it comes to pro
 ## Workflows Pre-production
 While working on the workflow and brainstorming about how to deal with the problems during the project, we found out that the best way to control and stabilise as fast as possible all the problems that will appear is by centralizing a checklist with the additional tasks to be realised so they can be visible to all the team, the way to view this is by creating a trello and a hacknplan projects where we will put all the information everyone has to do and to know and create a checklist with all the points in one place, humans are not made to remember long listing projects and tasks so we think its the best way of working while knowing what to do.
 
-![](https://www.cognitoforms.com/content/images/blog/trello-feature-1-2568bb46-908d-4550-a787-089d05af1ea6.png)
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Workflow.jpg?raw=true)
 
 Distinguishing who ahs responsability and in which point of the project it is placed, this is meant to be for moving the project to the next stage, it also keeps the project on a good path, it tracks when everyone is juggling multiple things at once and it helps standarise all the objectives and stabilise the job done.
 
@@ -36,14 +36,27 @@ The software we will be using will be github website,trello and hacknplan websit
 
 The three softwares will be used by all members all the time, we decided to choose these three methods because with them we know they will lead us to a final project we all are proud of
 ## Milestone delivery protocol
+**External milestones**
+
+The team will participate one week before the milestone in a major QA testing to perform a better system of bug tracking and keep the code clean the same day. Four external testings will be realised and proceed to the pertinent changes the same day and the following ones.
+
+April 22th:Vertical Slice
+
+May 19th:Alpha
+
+June 2th:Gold
+
+**Internal milestones**
+
+A build and a QA testing will be made avery friday to ensure the progression. During the sessions the QA manager and another member optionally will test the game. Instead of internal tests, several external tests will be made every one and a half weeks, unless it is the week before an external milestone.
 
 ## Bug properties
 
-## Bug Classification
+### Bug Classification
 By Importance (marked before the issue nemae):
-### A: Game can't be played.
-### B: Game can be played but it affects the game playability.
-### C: Minor bugs (a text has some errors, a background sprite sometimes blinks...).
+ **A:** Game can't be played.
+ **B:** Game can be played but it affects the game playability.
+ **C:** Minor bugs (a text has some errors, a background sprite sometimes blinks...).
 By type (marked with a label):
 
 **Visual:** Sprites are sometimes invisible, animations are not well displayed...
