@@ -7,7 +7,7 @@ While working on the workflow and brainstorming about how to deal with the probl
 Distinguishing who ahs responsability and in which point of the project it is placed, this is meant to be for moving the project to the next stage, it also keeps the project on a good path, it tracks when everyone is juggling multiple things at once and it helps standarise all the objectives and stabilise the job done.
 
 As it comes to QA, the main way of creating issues that have been found is by using the github tool of bugs but not only by that way, we will be classifying all the job done and all the bugs found on all the stabilising sessions, we will immediately know where the error is coming and will immediately work on it. Also we will be producing a workflow methodology to track the incoming and appearing bugs and errors, to do this a excel and a trello will make a huge improvement on our project.
-
+![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiZqMSnpN_gAhVh1eAKHef8BBIQjRx6BAgBEAU&url=https%3A%2F%2Fwww.cognitoforms.com%2Fblog%2F52%2Fhow-we-use-trello-to-manage-releases&psig=AOvVaw0n3gGet1UFBWXhw2rNdUjn&ust=1551472689433035)
 ## Alpha
 
 ## Beta
