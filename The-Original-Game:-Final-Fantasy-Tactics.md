@@ -43,6 +43,7 @@ The game was released on February 14, 2003 in Japan, on September 8 of that same
 |**Power:**| 2× AA batteries |
 |**Battery life:**| approximately 15 hours on average while playing Game Boy Advance games (also dependent on the Game Pak being played, volume setting and any external peripherals being used - e.g. a screen light |
 |**CPU:**| 16.8 MHz 32-bit ARM7TDMI with embedded memory. 8.4 or 4.2 MHz Sharp LR35902 (8080-derived) coprocessor for Game Boy backward compatibility.|
+|**CPU 2:**| Zilog Z80 from 8bits to 8MHz. This CPU is used for support and Game Boy and Game Boy Color games.|
 |**Memory:**| 32 kilobyte + 96 kilobyte VRAM (internal to the CPU), 256 kilobyte DRAM (outside the CPU).|
 |**Resolution:**| 240 × 160 pixels (3:2 aspect ratio).|
 |**Color support:**| 15-bit BGR (5 bits depth per channel), capable of displaying 512 simultaneous colors in "character mode" and 32,768 (215) simultaneous colors in "bitmap mode".|
