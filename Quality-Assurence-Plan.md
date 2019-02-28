@@ -21,7 +21,13 @@ When the error track is finished, in case of finding any, the errors will be rep
 ![](https://lh3.googleusercontent.com/SraUwiiXQA8vy_xWJANdOW8KkFVlBOgKBqEIyWX6PkRpG1CLCrlI5H9Cj1-Z_A=rwa)
 
 In team meetings, at all times should be treated the errors found whether mild or serious, this is because without the synergy in the team found and dealt with errors the project would not continue in the same way evolving and working
+
 ## Beta
+
+In the beta, the course of the events of both the work sessions and the track sessions, the procedure will be the same but with more intensity since we want to have finished the project much sooner than it puts in the delivery for not only improve it but have the range of possibilities to be able to have a better finish.
+
+
+The beta will consist of redoing the method used in the alpha but checking the errors that have been made during the process of the alpha, we are aware that we like the method we have chosen but that mistakes or discord will appear when it comes to doing so. that for beta the purpose is to improve the system created in the alpha
 
 ## Software
 
