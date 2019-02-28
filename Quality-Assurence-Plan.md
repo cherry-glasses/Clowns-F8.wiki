@@ -30,10 +30,33 @@ In the beta, the course of the events of both the work sessions and the track se
 The beta will consist of redoing the method used in the alpha but checking the errors that have been made during the process of the alpha, we are aware that we like the method we have chosen but that mistakes or discord will appear when it comes to doing so. that for beta the purpose is to improve the system created in the alpha
 
 ## Software
+The software we will be using will be github website,trello and hacknplan website. If we dont find another tool more effective than this one we will continue using this methodologies because they work well with our group sinergy and it helps us work in a different way that fits our group.
 
+![](https://hacknplan.com/wp-content/uploads/2017/03/logo_big.png)
+
+The three softwares will be used by all members all the time, we decided to choose these three methods because with them we know they will lead us to a final project we all are proud of
 ## Milestone delivery protocol
 
 ## Bug properties
+
+## Bug Classification
+By Importance (marked before the issue nemae):
+### A: Game can't be played.
+### B: Game can be played but it affects the game playability.
+### C: Minor bugs (a text has some errors, a background sprite sometimes blinks...).
+By type (marked with a label):
+
+**Visual:** Sprites are sometimes invisible, animations are not well displayed...
+
+**Audio:** Music does not stop when it should, a punch does not trigger a feedback sound...
+
+**UI:** Menu not showing when pressing the menu key, a button not working...
+
+**Environment:** A wall can be traversed, invisible walls where they should not be, an event is not triggered if a character is dead...
+
+**Playable characters:** The character does not respond to the controls, it does no damage when attacking...
+
+**IA:** Enemies do not move as expected, they don't attack...
 
 ## Process Quality Testing
 
