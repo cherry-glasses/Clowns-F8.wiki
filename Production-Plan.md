@@ -15,7 +15,7 @@
 
 * **Duration:** 1 Week
 * **Points:** Specifying the game idea, organization of tasks (Hack&Plan), wiki completion and initial concept art. General story, main characters and his context. Main Dynamics and mechanics.
-* **Postmortem:** Have to add more info to wiki and make it more visual.
+* **Postmortem:** Have to add more info to wiki and make it more visual. Team was very excited and motivated, that's good!
 
 ## Sprint 3 (05/03/19)
 
