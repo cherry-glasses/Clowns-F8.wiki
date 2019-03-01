@@ -6,26 +6,27 @@ Main Index
 	- [Game Pillars](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#game-pilars)
 	- [Game Flow](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#game-flow)
 	
- - [Gamplay & Mechanics]
-	- [Objectives]
-	- [PlayFlow]
-	- [Gameplay System]
-	- [Gameplay mechanics]
-        - [Win/Loose condition]
-
- - [Map]
+ - [Gamplay & Mechanics](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#gameplay)
+	- [Objectives](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#objectives)
+	- [PlayFlow](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#play-flow)
+	- [Gameplay System](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#gamplay-system)
+	- [Gameplay mechanics](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#gameplay-mechanics)
+	- [Win/Loose condition](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#winloose-condition)
+ - [Map](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#map)
 	
 
- - [Elements/Features]
-	- [Player elements(to concret)]
-	- [Map elements(to concret)]
-	- [Enemies elements(to concret)]
+ - [Elements/Features](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#elementsfeatures)
+	- [Player elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#player-elements
+)
+	- [Map elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#map-elements)
+	- [Enemies elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#enemies-elements)
 
- - [Training Level]
+ - [Training Level](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#training-level
+)
 
- - [Controls]
+ - [Controls](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#controls)
 
- - [Rewards]
+ - [Rewards](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#rewards)
 
 ## Title Page
 
@@ -44,7 +45,7 @@ The story starts with the stolen grace of a clown. There are two powerful mages 
 ----------
 
 
-
+IMAGE HERE
 ----------
 Sheppiro without his grace
 
@@ -57,7 +58,7 @@ After that Iris, the rabbit, and Storm the hermit join their journey to recover 
 
 -----------
 
-
+IMAGE HERE
 -----------
 
 Sapphire, The mysterious hunter, Iris and Storm
@@ -68,7 +69,7 @@ Sapphire saw the situation and made a joke about what happened. Again, it was a 
 
 ------------
 
-
+IMAGE HERE
 ------------
 
 The squad, with the new member
@@ -86,4 +87,90 @@ These are the elements/concepts that are the base of our game:
 
 ## Game flow
 
+Introduction
 
+Visual narrative, where player will know about the story of the game and meet all the main characters with which player can play throughout the game.
+
+
+Inital phase
+
+Every run starts with a character select area where player can choose four main characters out of eight.
+
+After choosing your party player will meet the first enemies, where he will become familiar with the mechanics and dynamics of the game, it would a semi tutorial level where player can also loose.
+
+Combat phase
+
+Player will be able to choose between two different combat zones. During those battle, player can be able to evolve their characters and learn new skills in order to be victorious.
+
+Final phase
+
+After defeating those enemies, player will encounter the final boss using all the skills learned in order to recover the Sapphire flair.
+
+## Gameplay
+
+   ### Objectives
+
+The main objective of the game is to recover the flair of the main character.
+
+    1. Short-term objectives: Defeat all the enemies, protect the main character and finding your way out.
+
+    2. Mid-term objectives: Leveling up skills, and becoming stronger.
+
+
+    3. Long-term objectives: Recover the flair, and defeating the other powerful mage.
+
+
+
+In order to complete all these objectives, the player will have to be smart, tactic, patient and think the best strategy for each situation. Knowing the principal’s chess movements will help the player during the combat time.
+
+## Play flow
+
+Diagram of:
+
+Start game  get told what the new rules are and the mechanics to be successful  are u winning  yes/no  why/keep going  win/loose
+
+### Gamplay system
+
+The gameplay of the game is based on role-playing tactical games, ability trees and isometric view.
+
+- Role-playing tactical games
+The bases of the mechanics will be the same of the original final fantasy tactics. Turn based combat. We will add different movement for each character and some original abilities.
+
+- Ability trees
+One of the core things of the game is the ability trees where the player can choose how to build his character. Every character will have to different ways to build, offensive or defensive.
+
+- Isometric view
+The combats will be on an isometric map to be loyal of the originals tactics games.
+
+### Gameplay mechanics
+
+EXPLAIN HOW TURN BASE IS
+
+EXPLAIN PLAYER AND ENEMIES MEHCANICS
+
+### Win/Loose condition
+
+## Map
+
+In this game you will have a global map where the player can see the progress in the game in real time. It is based in four maps where the player will defeat the enemies.
+
+-----------
+IMAGE HERE
+-----------
+
+## Elements/Features
+
+adssadasd
+### Player elements
+
+### Map elements
+
+### Enemies elements
+
+
+## Training level
+
+
+## Controls
+
+## Rewards
