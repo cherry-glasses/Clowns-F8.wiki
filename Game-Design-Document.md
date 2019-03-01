@@ -91,17 +91,17 @@ Introduction
 Visual narrative, where player will know about the story of the game and meet all the main characters with which player can play throughout the game.
 
 
-Inital phase
+#### Inital phase
 
 Every run starts with a character select area where player can choose four main characters out of eight.
 
 After choosing your party player will meet the first enemies, where he will become familiar with the mechanics and dynamics of the game, it would a semi tutorial level where player can also loose.
 
-Combat phase
+#### Combat phase
 
 Player will be able to choose between two different combat zones. During those battle, player can be able to evolve their characters and learn new skills in order to be victorious.
 
-Final phase
+#### Final phase
 
 After defeating those enemies, player will encounter the final boss using all the skills learned in order to recover the Sapphire flair.
 
