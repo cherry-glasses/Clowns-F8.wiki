@@ -26,6 +26,8 @@ The battles follow a predetermined history but can follow different paths accord
 ***
 # History of the Game
 
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/intro%20histroy.jpg)
+
 Final Fantasy Tactics Advance is a game developed by Square Enix and distributed by Square Enix in Japan and Nintendo in America and Europe.
 
 It is a spin-off of the mythical Final Fantasy saga but directed towards a more tactical genre.
@@ -50,7 +52,7 @@ In 2007, Final Fantasy Tactics Advance appears in the 14th position of the best 
 
 Final Fantasy Tactics Advance is a turn-based strategy game. Your goal will be to complete some missions that always take place in the same type of turn-based combat. Before entering the missions, you must buy them and also visit stores where you are getting new weapons and equipment that give you more power. Also to equip you will have the opportunity to get special skills that will allow you to face more complicated missions. As you progress in them you will get new characters that join your clan and new places that you can place on the general map to visit later.
 
-![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/img%20FF%205.jpg)
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/img%20FF%205.jpg) ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/img%20FF%206.jpg)
 
 In order to start the battles, you must buy missions in a tavern. You may need to have in your possession some artifact obtained in previous missions to be able to buy some. Then go to the place on the general map where that mission takes place and you can enter it. You can press the R button on the general map to see home zone information.
 
