@@ -59,6 +59,8 @@ Depending on the time of year you are (the days are spent in the game and every 
 
 There are a total of 34 "trades" available in Tactics Advance. These determine the statistics, equipment and skills that each character can use. Most of the game's kits have a series of skills assigned to each job, so that if a unit is equipped with the corresponding object, it can use that ability that the object possesses. Once the battle is over, all participating units will receive Skill Points (HP) that will be distributed among their equipped items.
 
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/img%20FF%20trade.jpg) ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/img%20FF%20yet.jpg)
+
 Once enough PH of an ability has been obtained, the character will have learned it permanently so that he will no longer need to keep the object in question equipped to use it. Learning different skills and in several different trades will allow the character to access new trades. For example, in order for a human unit to perform the Wrestler trade, you will need to learn previously two skills from the Soldier trade.
 
 The units can have a main occupation, which will determine the growth of their statistics and the equipment they can use, and a secondary trade, which allows using the skills learned from a different trade at the player's choice.
