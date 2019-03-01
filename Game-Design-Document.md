@@ -6,7 +6,7 @@
 	- [Game Pillars](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#game-pilars)
 	- [Game Flow](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#play-flow)
 	
- - [Gamplay & Mechanics](hhttps://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#gameplay)
+ - [Gamplay & Mechanics](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#gameplay)
 	- [Objectives](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#objectives)
 	- [PlayFlow](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#play-flow)
 	- [Gameplay System](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#gameplay-system)
@@ -20,11 +20,11 @@
 	- [Map elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#map-elements)
 	- [Enemies elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#enemies-elements)
 
- - [Training Level](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#controls)
+ - [Training Level](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#training-level)
 
- - [Controls](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#rewards)
+ - [Controls](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#controls)
 
- - [Rewards](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#rewards)
+ - [Rewards](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#rewards)
 
 ## Title Page
 
