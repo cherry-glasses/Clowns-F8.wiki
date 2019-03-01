@@ -16,7 +16,6 @@
   * [Similar Games](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Similar-Games)
 * [Game Design Document](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document)
   * [Main Index](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#main-index)
-  * [Title page](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#title-page)
   * [Overview](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#overview)
      * [Plot](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#plot)
      * [Game Pillars](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#game-pilars)
