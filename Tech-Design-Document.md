@@ -30,7 +30,7 @@ We will ame private data with a `p_` prefix to distinguish it from public data.
 
 ### Distinguish Function Parameters
 
-We will name function parameters with an `f_` prefix.
+We will name function parameters with an `_` prefix.
 
 ### Example
 
@@ -38,18 +38,18 @@ We will name function parameters with an `f_` prefix.
 class MyClass
 {
 public:
-  MyClass(int f_data)
-    : p_data(f_data)
+  MyClass(int _data)
+    : data(_data)
   {
   }
   
   int GetData() const
   {
-    return p_data;
+    return data;
   }
   
 private:
-  int p_data;
+  int data;
 };
 ```
 ## Use `nullptr`
