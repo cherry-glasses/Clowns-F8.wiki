@@ -2,10 +2,11 @@
 
 * [Genre TRPG](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Genre-TRPG)
 * [History of the Game](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#History-of-the-Game)
-* [Technical Profile](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Technical-Profile)
+* [Game System](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Game-System)
 * [Plot and Narrative](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Plot-and-Narrative)
 * [Characters](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Characters)
 * [Secret Characters](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Secret-Characters)
+* [Technical Profile](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Technical-Profile)
 * [Similar Games](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Similar-Games)
 
 ***
@@ -35,23 +36,35 @@ The project director was Yuichi Murasawa, Yasumi Matsuno as producer, Ryoma Ito 
 The game was released on February 14, 2003 in Japan, on September 8 of that same year for North America and on October 23 for the rest of the world.
 
 ***
-# Technical Profile
 
-![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Game_Boy_Advance.png)
+# Game System
 
+Final Fantasy Tactics Advance is a turn-based strategy game. Your goal will be to complete some missions that always take place in the same type of turn-based combat. Before entering the missions, you must buy them and also visit stores where you are getting new weapons and equipment that give you more power. Also to equip you will have the opportunity to get special skills that will allow you to face more complicated missions. As you progress in them you will get new characters that join your clan and new places that you can place on the general map to visit later.
 
-||**Technical Especifications**|
-| --- | ---|
-|**Size:**|approximately 14.45 cm (5.69 in) x 2.45 cm (0.96 in) x 8.2 cm (3.2 in) (LxWxH), 140 g (4.9 oz)|
-|**Screen:**| 2.9 inches reflective thin-film transistor (TFT) color LCD|
-|**Power:**| 2× AA batteries |
-|**Battery life:**| approximately 15 hours on average while playing Game Boy Advance games (also dependent on the Game Pak being played, volume setting and any external peripherals being used - e.g. a screen light |
-|**CPU:**| 16.8 MHz 32-bit ARM7TDMI with embedded memory. 8.4 or 4.2 MHz Sharp LR35902 (8080-derived) coprocessor for Game Boy backward compatibility.|
-|**CPU 2:**| Zilog Z80 from 8bits to 8MHz. This CPU is used for support and Game Boy and Game Boy Color games.|
-|**Memory:**| 32 kilobyte + 96 kilobyte VRAM (internal to the CPU), 256 kilobyte DRAM (outside the CPU).|
-|**Resolution:**| 240 × 160 pixels (3:2 aspect ratio).|
-|**Color support:**| 15-bit BGR (5 bits depth per channel), capable of displaying 512 simultaneous colors in "character mode" and 32,768 (215) simultaneous colors in "bitmap mode".|
-|**Sound:**| Dual 8-bit DAC for stereo sound (called Direct Sound), plus all legacy channels from Game Boy. The new DACs can be used to play back streams of wave data, or can be used to output multiple wave samples processed/mixed in software by the CPU.|
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/img%20FF%205.jpg)
+
+In order to start the battles, you must buy missions in a tavern. You may need to have in your possession some artifact obtained in previous missions to be able to buy some. Then go to the place on the general map where that mission takes place and you can enter it. You can press the R button on the general map to see home zone information.
+
+The missions are divided into several categories: One of them is to beat a rival Clan that appears randomly by the general map, the others can buy them in the taverns. The main missions are those that have an icon of a sword, where you have to defeat some enemy, then there are the icon of the flag that consists of freeing an area of ​​the enemy and there are also those of the icon with a scroll. In the latter you must choose a character from your clan to go to fulfill it, you can return having done it well or not depending on its characteristics. Other missions also appear with a small shield that are missions against rival clans. Finally there are special missions to get members in your clan that only appear if you have few members in your clan.
+
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/map.png)
+
+When finishing a battle you will receive coins (Guiles) to be able to buy new weapons and equipment and you will also receive skill points (PH) that will help you to get new skills with your characters.
+
+Each mission has its own laws that you will have to respect in order not to be penalized by the battle judge (you can see them if you press the select button in the battle). During the game you can get special cards that will allow you to skip any of these laws. If you violate the laws repeatedly you will end up in jail.
+
+Depending on the time of year you are (the days are spent in the game and every 20 days is a month) there may be more or less missions to buy in the tavern. The months are the following in this order: Real Moon, Mad Moon, Wise Moon, Hunting Moon and Musical Moon.
+
+## Trade System
+
+There are a total of 34 "trades" available in Tactics Advance. These determine the statistics, equipment and skills that each character can use. Most of the game's kits have a series of skills assigned to each job, so that if a unit is equipped with the corresponding object, it can use that ability that the object possesses. Once the battle is over, all participating units will receive Skill Points (HP) that will be distributed among their equipped items.
+
+Once enough PH of an ability has been obtained, the character will have learned it permanently so that he will no longer need to keep the object in question equipped to use it. Learning different skills and in several different trades will allow the character to access new trades. For example, in order for a human unit to perform the Wrestler trade, you will need to learn previously two skills from the Soldier trade.
+
+The units can have a main occupation, which will determine the growth of their statistics and the equipment they can use, and a secondary trade, which allows using the skills learned from a different trade at the player's choice.
+
+Tactics Advance also includes five controllable races: Humans, the little Moguris, the strong and with the appearance of Bangaa lizards, the humanoids with rabbit ears Viera and the expert magicians Nu Mou. Certain trades will only be available for certain races. In addition, each race will also have available a guardian beast called "Totema" that can be invoked to the battlefield if a member of that race has collected 10 Fair Points (PJ) and, of course, if the clan has previously defeated that Totema during the story.
+
 
 ***
 
@@ -100,6 +113,27 @@ In addition to the main story, there is the parallel story of the judges. This a
 | **Littlevili** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/SecretLittlevili.jpg) |Littlevili has a 1-in-5 chance of joining Clan Nutsy after completion of "Mission #043 Clan League", which itself is accessible after completion of the following missions: "#022 To Ambervale", "Yellow Powerz", "Blue Geniuses", "Brown Rabbits", and "White Kupos". The last four must be done without surrendering or otherwise losing once. Unlike "Mission #063 Missing Prof" for Quin, Clan League is repeatable after completing the encounter side missions, therefore, Littlevili can be recruited at anytime. |
 
 ***
+
+# Technical Profile
+
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Game_Boy_Advance.png)
+
+
+||**Technical Especifications**|
+| --- | ---|
+|**Size:**|approximately 14.45 cm (5.69 in) x 2.45 cm (0.96 in) x 8.2 cm (3.2 in) (LxWxH), 140 g (4.9 oz)|
+|**Screen:**| 2.9 inches reflective thin-film transistor (TFT) color LCD|
+|**Power:**| 2× AA batteries |
+|**Battery life:**| approximately 15 hours on average while playing Game Boy Advance games (also dependent on the Game Pak being played, volume setting and any external peripherals being used - e.g. a screen light |
+|**CPU:**| 16.8 MHz 32-bit ARM7TDMI with embedded memory. 8.4 or 4.2 MHz Sharp LR35902 (8080-derived) coprocessor for Game Boy backward compatibility.|
+|**CPU 2:**| Zilog Z80 from 8bits to 8MHz. This CPU is used for support and Game Boy and Game Boy Color games.|
+|**Memory:**| 32 kilobyte + 96 kilobyte VRAM (internal to the CPU), 256 kilobyte DRAM (outside the CPU).|
+|**Resolution:**| 240 × 160 pixels (3:2 aspect ratio).|
+|**Color support:**| 15-bit BGR (5 bits depth per channel), capable of displaying 512 simultaneous colors in "character mode" and 32,768 (215) simultaneous colors in "bitmap mode".|
+|**Sound:**| Dual 8-bit DAC for stereo sound (called Direct Sound), plus all legacy channels from Game Boy. The new DACs can be used to play back streams of wave data, or can be used to output multiple wave samples processed/mixed in software by the CPU.|
+
+***
+
 # Similar Games
 
 ## Fire Emblem: Fūin no Tsurugi
