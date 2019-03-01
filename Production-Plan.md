@@ -1,3 +1,4 @@
+* [Risck & Contingency](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Risck-&-Contingency)
 * [Sprint Record & Postmortem](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Sprint-Record-&-Postmortem)
 
 
