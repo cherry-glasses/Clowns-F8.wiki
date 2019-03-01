@@ -2,6 +2,7 @@
 
 * [Genre TRPG](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Genre-TRPG)
 * [History of the Game](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#History-of-the-Game)
+* [Market Positioning](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Market-Positioning)
 * [Game System](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Game-System)
 * [Plot and Narrative](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Plot-and-Narrative)
 * [Characters](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Characters)
@@ -36,6 +37,14 @@ The project director was Yuichi Murasawa, Yasumi Matsuno as producer, Ryoma Ito 
 The game was released on February 14, 2003 in Japan, on September 8 of that same year for North America and on October 23 for the rest of the world.
 
 ***
+
+# Market Positioning
+
+Final Fantasy Tactics Advance managed to sell more than 450,000 copies in 2003 in Japan alone, 250,000 of them were achieved in the first week. In the management report of Square Enix published in August 2004, the company announced that the game had exceeded one million units between Europe and the United States.
+
+The game was well received in the market. The combination of colorful graphics, music and game system not very common in the West reverberated in the impact of the title, achieving the prize for the best game for handheld console (Handheld Game of the Year) in the "7th Annual Interactive Achievement Awards", awarded by the Academy of Interactive Sciences and Arts. The main criticisms of the game focused on the loss of drama in the story regarding the PlayStation title and the simplification of many strategic elements to make the game more in line with the audience of the Nintendo notebook.
+
+In 2007, Final Fantasy Tactics Advance appears in the 14th position of the best titles for Game Boy Advance of all time according to IGN. And for Nintendo Power, it appears in the 67th position in the list of best games in the history of Nintendo.
 
 # Game System
 
