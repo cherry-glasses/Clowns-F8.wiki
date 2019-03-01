@@ -20,7 +20,7 @@
 ## Sprint 3 (05/03/19)
 
 * **Duration:** 1 Week
-* **Points:** 
+* **Points:** How we will do the Concept Discovery Presentation,...
 * **Postmortem:** 
  
 
