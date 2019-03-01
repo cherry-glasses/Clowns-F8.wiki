@@ -203,4 +203,4 @@ IMAGE HERE
 
 ## Rewards
 
-[<- Prev]() ||  [Next ->]()
+[<- Prev](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics) ||  [Next ->]()
