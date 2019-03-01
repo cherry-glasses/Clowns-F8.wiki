@@ -23,4 +23,4 @@
   * [C++ Coding Standards Part 2: Performance and Safety](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#Coding-Standards-Part-2-Performance-and-Safety)
 * [Quality Assurance Plan](https://github.com/cherry-glasses/Project-2-Game/wiki/Quality-Assurence-Plan)
 * [Production Plan](https://github.com/cherry-glasses/Project-2-Game/wiki/Production-Plan)
-  * [Sprint Record & Postmortem](https://github.com/cherry-glasses/Project-2-Game/wiki/#Sprint-Record-&-Postmortem)
+  * [Sprint Record & Postmortem](https://github.com/cherry-glasses/Project-2-Game/wiki/Production-Plan#Sprint-Record-&-Postmortem)
