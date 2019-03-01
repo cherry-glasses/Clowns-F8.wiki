@@ -264,11 +264,17 @@ For this game we recommend to play with gamepad, it can be also played with keyb
 Gamepad is the main controller for this game, the main controls are:
 
 Arrows -> Move options in all directions.
+
 A      -> Accept actions.
+
 B      -> Decline actions.
+
 L1     -> Show stats.
+
 R1     -> Show abilities.
+
 Start  -> Show pause menu.
+
 Select -> Show items menu.
 
 **Keyboard**
@@ -277,12 +283,19 @@ Keyboard is the secundary controller for the game if you do not have a gamepad c
 The main keys are:
 
 Keyboard arrows -> Move options in all directions.
+
 Space           -> Accept actions.
+
 X               -> Decline actions.
+
 Control         -> Show stats.
+
 Left alt        -> Show abilities.
+
 Enter           -> Show pause menu.
+
 Backspace key   -> Show items menu.
+
 
 ## Rewards
 
