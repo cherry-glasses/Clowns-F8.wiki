@@ -9,6 +9,7 @@
 * [License](https://github.com/cherry-glasses/Project-2-Game/wiki#License)
 
 ***
+
 # Clowns' F8
 
 Clowns' F8 is a tactical role-playing game based on the game Final Fantasy Tactics. We want to make the game’s playability around 20 – 30 minutes of duration, keeping the bases of the original game adding new techniques that will give more dynamism to the game. The player will be able to control four characters of his choice in order to defeat the enemies that he will find.
@@ -18,6 +19,7 @@ Player will have several choices to make, from chosing the charactes with whom t
 The player will have to think about finding more than one way in order to overcome the various obstacles that the game proposes, since the characters as well as the enemies will have unique and challenging mechanics that will make the strategy the most important part of the game.
 
 ***
+
 # The Team: Cherry Glasses
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/intro%20cherry.png)
@@ -56,21 +58,19 @@ We are very motivated to do a great job and that everyone who tries our game has
 [GitHub Account](https://github.com/ricardocv2)
 
 
-
 ***
+
 # Our Philosophy
 
 `Just Get It Posible.`
 
 There are no excuses. Just make it all go ahead. Hard work and good team synergy.
 
-
 The philosophy of this team is based on 3 fundamental pillars:
 
 * Esthetic
 * Narrative
 * Gameplay
-
 
 We want our games to be beautiful and colorful, with great visual effects and a well cohesive art. For this we have great talent in our art department that we will use to not leave indifferent to all those who try our game.
 
@@ -82,6 +82,7 @@ We hope you love it. Check the social media section to see more information abou
 
 
 ***
+
 # Social Media
 
 For this project we have opened our social networks. Our intention is to show the whole development process of our game, from the planning and the initial idea to the final product.
@@ -102,6 +103,7 @@ You can contact with our team here:
 
 
 ***
+
 # License
 
 ```
@@ -127,5 +129,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+***
 
 [Next ->](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics)
