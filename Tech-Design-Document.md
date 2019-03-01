@@ -100,9 +100,9 @@ Tabs are not allowed, and a mixture of tabs and spaces is strictly forbidden. Mo
 
 ```cpp
 // Good Idea
-int myFunction(bool t_b)
+int myFunction(bool _b)
 {
-  if (t_b)
+  if (_b)
   {
     // do something
   }
@@ -184,13 +184,13 @@ if (x && y && MyFunctionThatReturnsBool()
 class MyClass
 {
 public:
-  MyClass(int f_value)
+  MyClass(int _value)
   {
-    p_value = f_value;
+    value = _value;
   }
 
 private:
-  int p_value;
+  int value;
 };
 
 
@@ -198,13 +198,13 @@ private:
 class MyClass
 {
 public:
-  MyClass(int f_value)
-    : p_value(f_value)
+  MyClass(int _value)
+    : value(_value)
   {
   }
 
 private:
-  int p_value;
+  int value;
 };
 ```
 
@@ -291,18 +291,18 @@ for (int i = 0; i < 15; ++i)
 class MyClass
 {
 public:
-  MyClass(std::string t_value)
-    : m_value(t_value)
+  MyClass(std::string _value)
+    : value(_value)
   {
   }
 
   std::string get_value() 
   {
-    return m_value;
+    return value;
   }
 
 private:
-  std::string m_value;
+  std::string value;
 }
 
 
@@ -310,18 +310,18 @@ private:
 class MyClass
 {
 public:
-  MyClass(const std::string &t_value)
-    : m_value(t_value)
+  MyClass(const std::string &_value)
+    : value(_value)
   {
   }
 
   std::string get_value() const
   {
-    return m_value;
+    return value;
   }
 
 private:
-  std::string m_value;
+  std::string value;
 }
 ```
 
