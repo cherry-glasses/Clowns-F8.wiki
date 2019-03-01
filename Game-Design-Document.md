@@ -139,13 +139,13 @@ Start game -> get told what the new rules are and the mechanics to be successful
 
 The gameplay of the game is based on role-playing tactical games, ability trees and isometric view.
 
-     **- Role-playing tactical games**
+**- Role-playing tactical games**
 The bases of the mechanics will be the same of the original final fantasy tactics. Turn based combat. We will add different movement for each character and some original abilities.
 
-     **- Ability trees**
+**- Ability trees**
 One of the core things of the game is the ability trees where the player can choose how to build his character. Every character will have to different ways to build, offensive or defensive.
 
-     **- Isometric view**
+**- Isometric view**
 The combats will be on an isometric map to be loyal of the originals tactics games.
 
 ### Gameplay mechanics
