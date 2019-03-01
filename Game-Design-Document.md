@@ -258,7 +258,9 @@ For more help, the moviment templates of each character will appear and every ch
 For this game we recommend to play with gamepad, it can be also played with keyboard but not with mouse. Mouse will be disabled once the game starts.
 
 **Gamepad:**
+
 (xbox controller)
+
 Gamepad is the main controller for this game, the main controls are:
 
 Arrows -> Move options in all directions.
@@ -270,8 +272,10 @@ Start  -> Show pause menu.
 Select -> Show items menu.
 
 **Keyboard**
+
 Keyboard is the secundary controller for the game if you do not have a gamepad controller.
 The main keys are:
+
 Keyboard arrows -> Move options in all directions.
 Space           -> Accept actions.
 X               -> Decline actions.
