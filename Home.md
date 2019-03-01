@@ -39,7 +39,7 @@ We are very motivated to do a great job and that everyone who tries our game has
 ### Management: `Gerard Berenguer`
 [GitHub Account](https://github.com/GerardBP77)
 
-### Game Design: `Aleix`
+### Game Design: `Aleix Castillo`
 [GitHub Account](https://github.com/AleixCas95)
 
 ### UI: `Martí Torras`
