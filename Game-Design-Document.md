@@ -202,3 +202,5 @@ IMAGE HERE
 ## Controls
 
 ## Rewards
+
+[<- Prev]() ||  [Next ->]()
