@@ -1,4 +1,4 @@
-Main Index
+## [Main Index](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#main-index)
 
  - [Title page](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#title-page)
  - [Overview](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#overview)
