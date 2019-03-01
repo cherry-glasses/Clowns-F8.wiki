@@ -1,6 +1,7 @@
 * [Sprint Record & Postmortem](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Sprint-Record-&-Postmortem)
 
 
+***
 
 # Sprint Record & Postmortem
 
@@ -23,7 +24,7 @@
 * **Postmortem:** 
  
 
-
+***
 
 
 
