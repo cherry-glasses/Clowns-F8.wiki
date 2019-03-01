@@ -28,6 +28,8 @@
      * [Gameplay mechanics](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#gameplay-mechanics)
      * [Win/Loose condition](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#winloose-condition)
   * [Map](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#map)
+     * [Combat area](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#combat-areas)
+     * [Select map area](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#select-map-area)
   * [Elements/Features](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#elementsfeatures)
      * [Player elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#player-elements)
      * [Map elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#map-elements)
