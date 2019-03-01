@@ -198,16 +198,92 @@ IMAGE HERE
 
 ### Player elements
 
+1. Sapphire
+
+2. ???
+
+3. Iris
+
+4. Storm
+
+5. Geroge B.
+
+6. Kevin
+
+7. CatNorris
+
+8. Hektor
+
+
 ### Map elements
 
+1. Buildings
+
+2. Map Objects
+
+3. Player objects
+
+
+
 ### Enemies elements
+
+1. Enemy 1
+
+2. Enemy 2
+
+3. Enemy 3
+
+4. Enemy 4
+
+5. Boss level 1
+
+6. Boss level 2a
+
+7. Boss level 3
+
+
 
 
 ## Training level
 
+After the introduction of the story, the player will be able to choose four characters to start his adventure and will begin with the combat dynamics in a tutorial fight.
+In this combat, player will recive pop-up messages showing what kind of mechanics each character have.
+For more help, the moviment templates of each character will appear and every character will have a turn to prove each skill.
+
+
+
 
 ## Controls
 
+For this game we recommend to play with gamepad, it can be also played with keyboard but not with mouse. Mouse will be disabled once the game starts.
+
+**Gamepad:**
+(xbox controller)
+Gamepad is the main controller for this game, the main controls are:
+
+Arrows -> Move options in all directions.
+A      -> Accept actions.
+B      -> Decline actions.
+L1     -> Show stats.
+R1     -> Show abilities.
+Start  -> Show pause menu.
+Select -> Show items menu.
+
+**Keyboard**
+Keyboard is the secundary controller for the game if you do not have a gamepad controller.
+The main keys are:
+Keyboard arrows -> Move options in all directions.
+Space           -> Accept actions.
+X               -> Decline actions.
+Control         -> Show stats.
+Left alt        -> Show abilities.
+Enter           -> Show pause menu.
+Backspace key   -> Show items menu.
+
 ## Rewards
+
+The main objective of this game is to recover the grace of the main character.
+Although throw the game player can achive diferent objects based of how he plays in every level in order to become stronger.
+
 
 [<- Prev](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics) ||  [Next ->](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document)
