@@ -13,8 +13,8 @@
 	- [Gameplay mechanics](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#gameplay-mechanics)
 	- [Win/Loose condition](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#winloose-condition)
  - [Map](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#map)
-	- [Combat area]()
-	- [Select map area](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#map-elements)
+	- [Combat area](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#combat-areas)
+	- [Select map area](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#select-map-area)
  - [Elements/Features](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#elementsfeatures)
 	- [Player elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#player-elements)
 	- [Map elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#map-elements)
@@ -181,13 +181,14 @@ IMAGE HERE
 ### Select map area
 
 The main menu where the player can choose where he wants to go and look where is at that moment
+
 -----------
 IMAGE HERE
 -----------
 
 ## Elements/Features
 
-adssadasd
+
 ### Player elements
 
 ### Map elements
