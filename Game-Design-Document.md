@@ -39,14 +39,15 @@ Player will have several choices to make, from choosing the characters with whom
 
 ## Plot
 
-The story starts with the stolen grace of a clown. There are two powerful mages in the kingdom, as in all medieval stories there were two opposing forces, where everyone adored Sapphire, the good one known by his humor and his jokes, in the other side nobody wanted to have anything to do with the bad mage. Due of this fact _____, decided to change the history and stole the graceof Sepphire to get people to hate him. 
+The story starts with the stolen grace of a clown. There are two powerful mages in the kingdom, as in all medieval stories there were two opposing forces, where everyone adored Sapphire, the good one known by his humor and his jokes, in the other side nobody wanted to have anything to do with the bad mage. Due of this fact _____, decided to change the history and stole the graceof Sapphire to get people to hate him. 
 
 ----------
 
 
 IMAGE HERE
 ----------
-Sheppiro without his grace
+
+Sapphire without his grace
 
 
 
@@ -77,12 +78,12 @@ When Sapphire sees that the group was almost complete, he went for a friend of h
 
 ## Game pilars
 
-These are the elements/concepts that are the base of our game:
+These are the concepts that are the base of our game:
 
-1.
-2.
-3.
-4.
+1. Tactic Role-Playing game: Our game is based on the tactical role-play gamplay of the tactics games.
+2. Replayable: because of the different characters, their different abilities and the all valid strategies and tactics, the game invite to replay it.
+3. Visual Narrative: We base our game in a completly new story and art where player will be introduced in a new world.
+
 
 ## Game flow
 
@@ -103,13 +104,13 @@ Player will be able to choose between two different combat zones. During those b
 
 #### Final phase
 
-After defeating those enemies, player will encounter the final boss using all the skills learned in order to recover the Sapphire flair.
+After defeating those enemies, player will encounter the final boss using all the skills learned in order to recover the Sapphire grace.
 
 ## Gameplay
 
    ### Objectives
 
-The main objective of the game is to recover the flair of the main character.
+The main objective of the game is to recover the grace of the main character.
 
     1. Short-term objectives: Defeat all the enemies, protect the main character and finding your way out.
 
@@ -126,7 +127,7 @@ In order to complete all these objectives, the player will have to be smart, tac
 
 Diagram of:
 
-Start game  get told what the new rules are and the mechanics to be successful  are u winning  yes/no  why/keep going  win/loose
+Start game -> get told what the new rules are and the mechanics to be successful -> are u winning  -> yes/no  -> why/keep going  ->win/loose
 
 ### Gameplay system
 
