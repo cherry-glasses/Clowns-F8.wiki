@@ -1,30 +1,28 @@
-## [Main Index](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#main-index)
+## [Main Index](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#main-index)
 
- - [Title page](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#title-page)
- - [Overview](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#overview)
- - [Plot](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#plot)
-	- [Game Pillars](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#game-pilars)
-	- [Game Flow](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#game-flow)
+ - [Title page](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#title-page)
+ - [Overview](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#overview)
+        - [Plot](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#plot)
+	- [Game Pillars](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#game-pilars)
+	- [Game Flow](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#play-flow)
 	
- - [Gamplay & Mechanics](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#gameplay)
-	- [Objectives](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#objectives)
-	- [PlayFlow](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#play-flow)
-	- [Gameplay System](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#gamplay-system)
-	- [Gameplay mechanics](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#gameplay-mechanics)
-	- [Win/Loose condition](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#winloose-condition)
- - [Map](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#map)
+ - [Gamplay & Mechanics](hhttps://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#gameplay)
+	- [Objectives](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#objectives)
+	- [PlayFlow](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#play-flow)
+	- [Gameplay System](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#gameplay-system)
+	- [Gameplay mechanics](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#gameplay-mechanics)
+	- [Win/Loose condition](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#winloose-condition)
+ - [Map](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#map)
 	
 
- - [Elements/Features](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#elementsfeatures)
-	- [Player elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#player-elements
-)
-	- [Map elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#map-elements)
-	- [Enemies elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#enemies-elements)
+ - [Elements/Features](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#elementsfeatures)
+	- [Player elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#player-elements)
+	- [Map elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#map-elements)
+	- [Enemies elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#enemies-elements)
 
- - [Training Level](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#training-level
-)
+ - [Training Level](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#controls)
 
- - [Controls](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#controls)
+ - [Controls](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#rewards)
 
  - [Rewards](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#rewards)
 
@@ -129,7 +127,7 @@ Diagram of:
 
 Start game  get told what the new rules are and the mechanics to be successful  are u winning  yes/no  why/keep going  win/loose
 
-### Gamplay system
+### Gameplay system
 
 The gameplay of the game is based on role-playing tactical games, ability trees and isometric view.
 
