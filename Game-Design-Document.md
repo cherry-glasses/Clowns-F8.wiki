@@ -1,6 +1,5 @@
 ## Main Index
 
- - [Title page](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#title-page)
  - [Overview](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#overview)
 	- [Plot](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#plot)
 	- [Game Pillars](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#game-pilars)
@@ -26,8 +25,6 @@
  - [Controls](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#controls)
 
  - [Rewards](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#rewards)
-
-## Title Page
 
 
 ## Overview
