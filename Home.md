@@ -1,4 +1,3 @@
-
 * [Clowns' F8](https://github.com/cherry-glasses/Project-2-Game/wiki#Clowns-F8)
 
 * [The Team: Cherry Glasses](https://github.com/cherry-glasses/Project-2-Game/wiki#The-Team-Cherry-Glasses)
