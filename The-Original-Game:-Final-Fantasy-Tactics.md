@@ -67,6 +67,12 @@ The units can have a main occupation, which will determine the growth of their s
 
 Tactics Advance also includes five controllable races: Humans, the little Moguris, the strong and with the appearance of Bangaa lizards, the humanoids with rabbit ears Viera and the expert magicians Nu Mou. Certain trades will only be available for certain races. In addition, each race will also have available a guardian beast called "Totema" that can be invoked to the battlefield if a member of that race has collected 10 Fair Points (PJ) and, of course, if the clan has previously defeated that Totema during the story.
 
+## Laws
+
+The system of laws is a vital part of Tactics Advance. The laws are designated by the Judge, invincible referee who will be present in all combats, except in some special zones. The laws prohibit the use of certain weapons, objects, magic, changes of status ... Failure to comply with a law means receiving a yellow or red card depending on the seriousness of the fault. There are some special zones where there are neither judges nor laws, the so-called Jagds. Those zones also have another particularity: The units that are out of combat and are not revived before the end of the battle, will die permanently and will not be able to be selectable again in your clan.
+
+Just as there are laws that prohibit things, judges also create laws that recommend the use of others. As a reward for following these recommendations, units will receive Fair Points (PJ) needed to perform Combos or invoke a Totema. These JPs can also be obtained by defeating a rival in combat. Once enough is advanced in the story, players will be able to use legal cards, which will create new laws, or anti-laws, that will override existing laws.
+
 
 ***
 
