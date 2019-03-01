@@ -13,11 +13,12 @@
 	- [Gameplay mechanics](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#gameplay-mechanics)
 	- [Win/Loose condition](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#winloose-condition)
  - [Map](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#map)
-	
-
+	- [Combat area]()
+	- [Select map area](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#map-elements)
  - [Elements/Features](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#elementsfeatures)
 	- [Player elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#player-elements)
 	- [Map elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#map-elements)
+    
 	- [Enemies elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#enemies-elements)
 
  - [Training Level](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#training-level)
@@ -152,6 +153,34 @@ EXPLAIN PLAYER AND ENEMIES MEHCANICS
 
 In this game you will have a global map where the player can see the progress in the game in real time. It is based in four maps where the player will defeat the enemies.
 
+-----------
+IMAGE HERE
+-----------
+
+### Combat areas
+The first one (tutorial one) will be the same in every run and will be a simple open area where the player can familiarize with the new mechanics of the game and how the abilities goes.
+
+-----------
+IMAGE HERE
+-----------
+
+The second and third area will be two different combat areas where the player can choose to go in order.
+In those areas player will evolve his characters and become stronger to fight the final boss.
+
+-----------
+IMAGE HERE
+-----------
+
+The four combat are.
+The area of the boss will be a map where the enemy is more comfortable and player will be able to adapt in order to defeat him.
+
+-----------
+IMAGE HERE
+-----------
+
+### Select map area
+
+The main menu where the player can choose where he wants to go and look where is at that moment
 -----------
 IMAGE HERE
 -----------
