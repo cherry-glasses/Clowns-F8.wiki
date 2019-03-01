@@ -2,7 +2,7 @@
 
  - [Title page](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#title-page)
  - [Overview](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#overview)
-        - [Plot](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#plot)
+	- [Plot](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#plot)
 	- [Game Pillars](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#game-pilars)
 	- [Game Flow](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#play-flow)
 	
