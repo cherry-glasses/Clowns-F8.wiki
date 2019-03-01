@@ -15,6 +15,35 @@
   * [Technical Profile](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Technical-Profile)
   * [Similar Games](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Similar-Games)
 * [Game Design Document](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document)
+  * [Main Index](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#main-index)
+
+  * [Title page](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#title-page)
+  * [Overview](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#overview)
+     * [Plot](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#plot)
+     * [Game Pillars](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#game-pilars)
+     * [Game Flow](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#game-flow)
+	
+  * [Gamplay & Mechanics](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#gameplay)
+     * [Objectives](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#objectives)
+     * [PlayFlow](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#play-flow)
+     * [Gameplay System](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#gamplay-system)
+     * [Gameplay mechanics](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#gameplay-mechanics)
+     * [Win/Loose condition](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#winloose-condition)
+  * [Map](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#map)
+	
+
+  * [Elements/Features](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#elementsfeatures)
+     * [Player elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#player-elements
+)
+     * [Map elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#map-elements)
+     * [Enemies elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#enemies-elements)
+
+  * [Training Level](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#training-level
+)
+
+  * [Controls](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#controls)
+
+  * [Rewards](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document/_edit#rewards)
 * [User Interface Document](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document)
 * [Audio Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Audio-Bible)
 * [Art Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Art-Bible)
