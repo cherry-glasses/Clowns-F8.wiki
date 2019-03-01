@@ -48,6 +48,8 @@ The game was well received in the market. The combination of colorful graphics, 
 
 In 2007, Final Fantasy Tactics Advance appears in the 14th position of the best titles for Game Boy Advance of all time according to IGN. And for Nintendo Power, it appears in the 67th position in the list of best games in the history of Nintendo.
 
+***
+
 # Game System
 
 Final Fantasy Tactics Advance is a turn-based strategy game. Your goal will be to complete some missions that always take place in the same type of turn-based combat. Before entering the missions, you must buy them and also visit stores where you are getting new weapons and equipment that give you more power. Also to equip you will have the opportunity to get special skills that will allow you to face more complicated missions. As you progress in them you will get new characters that join your clan and new places that you can place on the general map to visit later.
