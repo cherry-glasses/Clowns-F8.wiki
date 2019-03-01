@@ -188,7 +188,7 @@ IMAGE HERE
 
 ### Select map area
 
-The main menu where the player can choose where he wants to go and look where is at that moment
+The map menu where the player can choose where he wants to go and look where is at that moment
 
 -----------
 IMAGE HERE
