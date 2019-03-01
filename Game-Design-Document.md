@@ -87,16 +87,16 @@ All the party members
 
 These are the concepts that are the base of our game:
 
-1. Tactic Role-Playing game: Our game is based on the tactical role-play gamplay of the tactics games.
-2. Replayable: because of the different characters, their different abilities and the all valid strategies and tactics, the game invite to replay it.
-3. Visual Narrative: We base our game in a completly new story and art where player will be introduced in a new world.
+1. **Tactic Role-Playing game:** Our game is based on the tactical role-play gamplay of the tactics games.
+2. **Replayable:** because of the different characters, their different abilities and the all valid strategies and tactics, the game invite to replay it.
+3. **Visual Narrative:** We base our game in a completly new story and art where player will be introduced in a new world.
 
 
 ## Game flow
 
 Introduction
 
-Visual narrative, where player will know about the story of the game and meet all the main characters with which player can play throughout the game.
+**Visual narrative**, where player will know about the story of the game and meet all the main characters with which player can play throughout the game.
 
 
 #### Inital phase
@@ -119,12 +119,12 @@ After defeating those enemies, player will encounter the final boss using all th
 
 The main objective of the game is to recover the grace of the main character.
 
-    1. Short-term objectives: Defeat all the enemies, protect the main character and finding your way out.
+    **1. Short-term objectives:** Defeat all the enemies, protect the main character and finding your way out.
 
-    2. Mid-term objectives: Leveling up skills, and becoming stronger.
+    **2. Mid-term objectives:** Leveling up skills, and becoming stronger.
 
 
-    3. Long-term objectives: Recover the flair, and defeating the other powerful mage.
+    **3. Long-term objectives:** Recover the flair, and defeating the other powerful mage.
 
 
 
@@ -140,13 +140,13 @@ Start game -> get told what the new rules are and the mechanics to be successful
 
 The gameplay of the game is based on role-playing tactical games, ability trees and isometric view.
 
-- Role-playing tactical games
+**- Role-playing tactical games**
 The bases of the mechanics will be the same of the original final fantasy tactics. Turn based combat. We will add different movement for each character and some original abilities.
 
-- Ability trees
+**- Ability trees**
 One of the core things of the game is the ability trees where the player can choose how to build his character. Every character will have to different ways to build, offensive or defensive.
 
-- Isometric view
+**- Isometric view**
 The combats will be on an isometric map to be loyal of the originals tactics games.
 
 ### Gameplay mechanics
