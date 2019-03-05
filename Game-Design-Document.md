@@ -214,9 +214,9 @@ In this game you will have a global map where the player can see the progress in
 ### Combat areas
 **The first one (tutorial one)** will be the same in every run and will be a simple open area where the player can familiarize with the new mechanics of the game and how the abilities goes.
 
------
-IMAGE
------
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/maptuto.png" width="600" height="400">
+
+*Tutorial map, with an open area*
 
 **The second and third area** will be two different combat areas where the player can choose to go in order.
 In those areas player will evolve his characters and become stronger to fight the final boss.
