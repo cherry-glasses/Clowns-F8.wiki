@@ -2,6 +2,24 @@
 
 Tech Design Document for Clowns' F8, a game we are developing for project II, in CITM, and affiliate UNI of UPC, for developing the game we will use C++, SDL, and XML.
 
+# Technical goals:
+
+- Skill trees
+- Chess Pathfinding 
+- Synergies skills
+
+# Technical risks:
+
+- Multiple layers Map
+- Enemy AI
+
+# Branching:
+
+
+We will have 4 main active branches: Master, Bug fix, and General Development, UI development.
+
+The development ones are where we will work, we divided this in 2 because our game is a hard UI game, with that we mean that most of the gameplay is focused on the UI, if it’s necessary these 2 branches can have little subbranches to avoid conflicts if we are developing many features at the time. Before pulling to Development you must check the code compiles and does not crash.
+Once we arrive at the release points and we don’t have any A-bug, we will push this branch to bug fix, there we will only fix bugs without implementing any new feature, once we are 200% secure that our build is absolute clean we will push it to master for a release, and again put it to development where we will work to the next release.
 
 
 
