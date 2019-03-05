@@ -222,7 +222,8 @@ IMAGE HERE
 
 
 ### Enemies elements
-
+|**Name**|**Photo**|**Stats**|
+| --- | --- | ---|
 | **Slimes** |  | VIT: 70 / PM: 4 / CRIT: 5% / ATK.F: 60 / ATK.S: 60 / DEF.F: 60 / DEF.S: 60 / MANA: 60/6 |
 | **Gamificalo** |  | VIT: 75/ PM: 5 / CRIT: 6% / ATK.F: 65 / ATK.S: 65 / DEF.F: 65 / DEF.S: 65 / MANA: 65/7 |
 | **BullDog** |  | VIT: 80 / PM: 4 / CRIT: 10% / ATK.F: 75 / ATK.S: 75 / DEF.F: 78 / DEF.S: 78 / MANA: 90/10 |
