@@ -1,5 +1,17 @@
 Test
 
+#UI audio effects
+
+#Battle music
+
+#Audio style
+
+#Audio location
+
+#Effects location
+
+#Effects style
+
 
 
 
