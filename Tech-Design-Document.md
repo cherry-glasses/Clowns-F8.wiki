@@ -351,6 +351,10 @@ private:
   std::string value;
 }
 ```
+
+# UML:
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/UML_1.jpg)
+
 # Version List:
 
 - 0.1 (15 March 2019)
