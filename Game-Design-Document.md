@@ -163,13 +163,13 @@ Movement:
 |**Name**|**Photo**|**Stats**|
 | --- | --- | ---|
 | **Sapphire** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/king.JPG) | King |
-| **???** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/alfil.JPG)  | Alfil |
+| **???** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/alfil.JPG)  | Bishop|
 | **Iris** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/knight.JPG)  | Knight|
-| **Storm** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/tower.JPG)  | Tower |
-| **Gerorge. B** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/alfil.JPG)  | Alfil |
+| **Storm** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/tower.JPG)  | Rook|
+| **Gerorge. B** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/alfil.JPG)  | Bishop |
 | **Dust** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/king.JPG)  | King |
 | **CatNorris** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/knight.JPG)  | Knight |
-| **Hektor** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/tower.JPG)  | Tower |
+| **Hektor** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/tower.JPG)  | Rook|
 
 **• 2nd Phase: Action:**
 
