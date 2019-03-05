@@ -354,12 +354,12 @@ private:
 # Version List:
 
 - 0.1 (15 March 2019)
-	- Global map and first battle map
-	- Isometric perspective camera
-	- Enemy Entities base
-	- Characters Entities base
-	- XML templates
-	- UI Start Menu
+	* - Global map and first battle map
+* 	- Isometric perspective camera
+* 	- Enemy Entities base
+* 	- Characters Entities base
+* 	- XML templates
+* 	- UI Start Menu
 	
 
 - 0.2 (22 March 2019)
