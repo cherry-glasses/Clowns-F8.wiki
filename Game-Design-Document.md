@@ -153,31 +153,42 @@ The combats will be turn based:
 
 Every turn will contain three diferent phases:
 
-    • 1 Movement phase:(every characters moves like a different chess piece)
+    • 1st Phase: Movement(every characters moves like a different chess piece)
 
 Every character could move x tiles depending of his role and his stats.
 Movement:
+
 |**Name**|**Photo**|**Stats**|
 | --- | --- | ---|
-| **Sapphire** |  | King |
-| **???** |  | Alfil |
-| **Iris** |  | Horse |
-| **Storm** |  | Tower |
-| **Gerorge. B** |  | Alfil |
-| **Dust** |  | King |
-| **CatNorris** |  | Alfil |
-| **Hektor** |  | Tower |
+| **Sapphire** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/king.JPG) | King |
+| **???** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/alfil.JPG)  | Alfil |
+| **Iris** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/knight.JPG)  | Knight|
+| **Storm** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/tower.JPG)  | Tower |
+| **Gerorge. B** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/alfil.JPG)  | Alfil |
+| **Dust** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/king.JPG)  | King |
+| **CatNorris** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/knight.JPG)  | Knight |
+| **Hektor** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/tower.JPG)  | Tower |
 
 
-Cada personaje tendrá x movimiento(*ajedrez*)
+    • 2nd Phase: Action:
 
-    • 2a Fase acción
+Attack: Every character will have:
+- Normal attack (25% mana cost) 
+- Special attack(50% mana cost)
+- Ultimate (100% mana cost)
 
-Cada jugador elegirá qué clase de acción desea realizar, ataque, defender, objeto o habilidad de personaje.
+Defend: Every character can adapt a non-attack position.
 
-    • 3a Fase final:
+Character ability: Every character can use an ability to use the class advantadge.
 
-El jugador elegirá hacia dónde quiere enfocar su personaje y usar su movimiento extra si puede.
+
+
+After the action comes the 3rd phase:
+
+ • 3nd Phase: Direction:
+
+Each character will have a phase where player can can choose the direction where the character looks
+
 
 ### Win/Loose condition
 
