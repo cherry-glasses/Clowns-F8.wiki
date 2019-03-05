@@ -94,7 +94,7 @@ These are the concepts that are the base of our game:
 
 ## Game flow
 
-####º**Visual narrative**
+#### **Visual narrative**
 Is where player will know about the story of the game and meet all the main characters with which player can play throughout the game.
 
 
@@ -169,7 +169,6 @@ Movement:
 | **CatNorris** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/knight.JPG)  | Knight |
 | **Hektor** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/tower.JPG)  | Tower |
 
-
     • 2nd Phase: Action:
 
 Attack: Every character will have:
@@ -180,8 +179,6 @@ Attack: Every character will have:
 Defend: Every character can adapt a non-attack position.
 
 Character ability: Every character can use an ability to use the class advantadge.
-
-
 
 After the action comes the 3rd phase:
 
