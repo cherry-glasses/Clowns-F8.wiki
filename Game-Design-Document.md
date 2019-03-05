@@ -215,19 +215,21 @@ IMAGE HERE
 -----------
 
 ### Combat areas
-The first one (tutorial one) will be the same in every run and will be a simple open area where the player can familiarize with the new mechanics of the game and how the abilities goes.
+**The first one (tutorial one)** will be the same in every run and will be a simple open area where the player can familiarize with the new mechanics of the game and how the abilities goes.
 
 -----------
 IMAGE HERE
 -----------
 
-The second and third area will be two different combat areas where the player can choose to go in order.
+**The second and third area** will be two different combat areas where the player can choose to go in order.
 In those areas player will evolve his characters and become stronger to fight the final boss.
 
-<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/mapexample.png" width="500" height="500">
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/mapexample.png" width="400" height="400">
+
+*An example of how the map will be.*
 
 
-The four combat area.
+**The four combat area.**
 The area of the boss will be a map where the enemy is more comfortable and player will be able to adapt in order to defeat him.
 
 -----------
