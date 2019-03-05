@@ -94,7 +94,7 @@ By Importance (marked before the issue nemae):
 
 ## Process Quality Testing
 
-The process quality testing will be done by producing a checklist of the elements that have been added or that have been touched on the code and on the general system of the game, the process will be analising the elements that changed, how they changed and who did touch them, later the procedure will be testing the game by parts, the introduction, the movement the camera moving and reaching all points in the map, later trying to interact with the elements on the screen and past that by interacting with the enemies and touching all the controls, if any problems were found, later procede to report the problem and if possible try to clean it fast, if not the problem will be solved on the preselected day to work on it.
+The process quality testing will be done by producing a checklist of the elements that have been added or that have been touched on the code and on the general system of the game, the process will be analising the elements that changed, how they changed and which member of the team did it, later the procedure will be testing the game by parts, the introduction, the movement of the camera and its movement, and reaching all points in the map, later trying to interact with the elements on the screen and past that by interacting with the enemies and touching all the controls, if any problems were found, later procede to report the problem and if possible try to clean it fast, if not the problem will be solved on the preselected day to work on it.
 
 ***
 
