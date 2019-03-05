@@ -199,21 +199,16 @@ IMAGE HERE
 
 ### Player elements
 
-1. Sapphire
-
-2. ???
-
-3. Iris
-
-4. Storm
-
-5. Geroge B.
-
-6. Kevin
-
-7. CatNorris
-
-8. Hektor
+|**Name**|**Photo**|**Stats**|
+| --- | --- | ---|
+| **Sapphire** |  | VIT: 79/5 / PM: 3 / CRIT: 10%/2% / ATK.F: 60/6 / ATK.S: 84/5 / DEF.F: 70/6 / DEF.S: 80/6 / MANA: 120/15 |
+| **???** |  | VIT: 76/5 / PM: 7 / CRIT: 20%/4% / ATK.F: 84/6 / ATK.S: 60/5 / DEF.F: 78/6 / DEF.S: 70/6 / MANA: 80/10 |
+| **Iris** |  | VIT: 74/4 / PM: 6 / CRIT: 20%/3% / ATK.F: 82/6 / ATK.S: 70/5 / DEF.F: 78/6 / DEF.S: 70/6 / MANA: 85/10 |
+| **Storm** |  | VIT: 90/5/ PM: 4 / CRIT: 10%/2% / ATK.F: 75/4 / ATK.S: 74/4 / DEF.F: 85/6 / DEF.S: 83/6 / MANA: 80/8 |
+| **George. B** |  | VIT: 75/5 / PM: 5 / CRIT: 8%/3% / ATK.F: 75/6 / ATK.S: 75/6 / DEF.F: 75/6 / DEF.S: 75/6 / MANA: 95/10 |
+| **Dust** |  | VIT: 75/5 / PM: 3 / CRIT: 10%/2% / ATK.F: 60/6 / ATK.S: 82/5 / DEF.F: 65/6 / DEF.S: 78/6 / MANA: 110/15 |
+| **CatNorris** |  | VIT: 80/5 / PM: 7 / CRIT: 15%/3% / ATK.F: 82/6 / ATK.S: 75/5 / DEF.F: 76/5 / DEF.S: 76/5 / MANA: 90/10 |
+| **Hektor** |  | VIT: 100/10 / PM: 3 / CRIT: 0% / ATK.F: 80/3 / ATK.S: 75/3 / DEF.F: 90/5 / DEF.S: 90/5 / MANA: 0 |
 
 
 ### Map elements
@@ -228,11 +223,22 @@ IMAGE HERE
 
 ### Enemies elements
 
-1. Enemy 1
+| **Slimes** |  | VIT: 70 / PM: 4 / CRIT: 5% / ATK.F: 60 / ATK.S: 60 / DEF.F: 60 / DEF.S: 60 / MANA: 60/6 |
+| **Gamificalo** |  | VIT: 75/ PM: 5 / CRIT: 6% / ATK.F: 65 / ATK.S: 65 / DEF.F: 65 / DEF.S: 65 / MANA: 65/7 |
+| **BullDog** |  | VIT: 80 / PM: 4 / CRIT: 10% / ATK.F: 75 / ATK.S: 75 / DEF.F: 78 / DEF.S: 78 / MANA: 90/10 |
+| **HotDogGames** |  | VIT: 120 / PM: 6 / CRIT: 20% / ATK.F: 85 / ATK.S: 85 / DEF.F: 85 / DEF.S: 85 / MANA: 120/20 |
+| **PolarBear** |  | VIT: 100 / PM: 5 / CRIT: 10% / ATK.F: 80 / ATK.S: 80 / DEF.F: 80 / DEF.S: 80 / MANA: 90/10 |
+| **PolarPath** |  | VIT: 150 / PM: 6 / CRIT: 20% / ATK.F: 85 / ATK.S: 85 / DEF.F: 90 / DEF.S: 70 / MANA: 120/20 |
+| **FlyingCorb** |  | VIT: 70/ PM: 7 / CRIT: 30% / ATK.F: 70 / ATK.S: 70 / DEF.F: 70 / DEF.S: 70 / MANA: 70/10 |
+| **PimkieKing** |  | VIT: 90 / PM: 5 / CRIT: 30% / ATK.F: 90 / ATK.S: 90 / DEF.F: 90 / DEF.S: 90 / MANA: 120/20 |
+| **CherryBlackGlasses** |  | VIT: 150 / PM: 6 / CRIT: 35% / ATK.F: 90 / ATK.S: 90 / DEF.F: 95 / DEF.S: 95 / MANA: 150/25 |
 
-2. Enemy 2
 
-3. Enemy 3
+
+
+
+
+
 
 4. Enemy 4
 
