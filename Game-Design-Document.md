@@ -244,16 +244,16 @@ For this game we recommend to play with gamepad, it can be also played with keyb
 
 Gamepad is the main controller for this game, the main controls are:
 
-|**xbox360**|**Photo**|**Button**|
-| --- | --- | ---|
-| **Arrows** |  |To move options in all directions |
-| **A** |  |To accept actions|
-| **B** |  |To decline actions|
-| **L1** |  |To show character stats|
-| **L2** |  |To show character abilities|
-| **R1** |  |To show abilities|
-| **Start** |  |To show pause menu|
-| **Select** |  |To show ability tree|
+|**xbox360**|**Button**|
+| --- | ---|
+| **Arrows** |To move options in all directions |
+| **A** |To accept actions|
+| **B** |To decline actions|
+| **L1**|To show character stats|
+| **L2**|To show character abilities|
+| **R1** |To show abilities|
+| **Start**|To show pause menu|
+| **Select**|To show ability tree|
 
 **Keyboard**
 
@@ -262,16 +262,16 @@ The main keys are:
 
 Keyboard arrows: use to move options in all directions.
 
-|**Keyboard**|**Photo**|**Key**|
-| --- | --- | ---|
-| **Keyboar Arrows** |  |To move options in all directions |
-| **Space** |  |To accept actions|
-| **X** |  |To decline actions|
-| **Control** |  |To show character stats|
-| **Left alt** |  |To show character abilities|
-| **Tab** |  |To show abilities|
-| **Enter** |  |To show pause menu|
-| **Backspace Key** |  |To show ability tree|
+|**Keyboard**|**Key**|
+| --- | ---|
+| **Keyboar Arrows**|To move options in all directions |
+| **Space** |To accept actions|
+| **X** |To decline actions|
+| **Control** |To show character stats|
+| **Left alt**|To show character abilities|
+| **Tab**|To show abilities|
+| **Enter**|To show pause menu|
+| **Backspace Key**|To show ability tree|
 
 
 ## Rewards
