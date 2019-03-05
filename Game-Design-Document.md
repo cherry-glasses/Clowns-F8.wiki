@@ -221,18 +221,18 @@ IMAGE
 **The second and third area** will be two different combat areas where the player can choose to go in order.
 In those areas player will evolve his characters and become stronger to fight the final boss.
 
-<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/map1.png" width="400" height="500">
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/map1.png" width="500" height="400">
 
 *An example of how the map will be.*
 
-<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/map3.png" width="400" height="500">
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/map3.png" width="500" height="400">
 
 
 
 **The four combat area.**
 The area of the boss will be a map where the enemy is more comfortable and player will be able to adapt in order to defeat him.
 
-<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/map2.png" width="400" height="500">
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/map2.png" width="500" height="400">
 
 ### Select map area
 
