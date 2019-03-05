@@ -36,7 +36,7 @@ Player will have several choices to make, from choosing the characters with whom
 
 ## Plot
 
-The story starts with the stolen grace of a clown. There are two powerful mages in the kingdom, as in all medieval stories there were two opposing forces, where everyone adored Sapphire, the good one known by his humor and his jokes, in the other side nobody wanted to have anything to do with the bad mage. Due of this fact _____, decided to change the history and stole the graceof Sapphire to get people to hate him. 
+The story starts with the stolen grace of a clown. There are two powerful mages in the kingdom, as in all medieval stories there were two opposing forces, where everyone adored Sapphire, the good one known by his humor and his jokes, in the other side nobody wanted to have anything to do with the bad mage. Due of this fact CherryBlackGlasses, decided to change the history and stole the graceof Sapphire to get people to hate him. 
 
 ----------
 
@@ -138,13 +138,13 @@ Start game -> get told what the new rules are and the mechanics to be successful
 
 The gameplay of the game is based on role-playing tactical games, ability trees and isometric view.
 
-**- Role-playing tactical games**
+**1. Role-playing tactical games**
 The bases of the mechanics will be the same of the original final fantasy tactics. Turn based combat. We will add different movement for each character and some original abilities.
 
-**- Ability trees**
+**2. Ability trees**
 One of the core things of the game is the ability trees where the player can choose how to build his character. Every character will have to different ways to build, offensive or defensive.
 
-**- Isometric view**
+**3. Isometric view**
 The combats will be on an isometric map to be loyal of the originals tactics games.
 
 ### Gameplay mechanics
