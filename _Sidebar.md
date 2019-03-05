@@ -40,7 +40,9 @@
 * [Audio Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Audio-Bible)
 * [Art Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Art-Bible)
 * [Tech Design Document](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document)
-  * [Introduction](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#Introduction)
+  * [Introduction](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#introduction)
+  * [Technical goals](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#technical-goals)
+
   * [C++ Coding Standards Part 1: Style](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#Coding-Standards-Part-1-Style)
   * [C++ Coding Standards Part 2: Performance and Safety](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#Coding-Standards-Part-2-Performance-and-Safety)
 * [Quality Assurance Plan](https://github.com/cherry-glasses/Project-2-Game/wiki/Quality-Assurence-Plan)
