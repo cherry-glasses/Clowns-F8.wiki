@@ -44,7 +44,7 @@ The story starts with the stolen grace of a clown. There are two powerful mages 
 IMAGE HERE
 ----------
 
-Sapphire without his grace
+*Sapphire without his grace*
 
 
 
@@ -58,7 +58,7 @@ After that Iris, the rabbit, and Storm the hermit join their journey to recover 
 IMAGE HERE
 -----------
 
-Sapphire, The mysterious hunter, Iris and Storm
+*Sapphire, The mysterious hunter, Iris and Storm*
 
 Once they continue their way, Iris was hungry and he went to the forest in search of some food.
 After a while Iris was returned to the road with violence.
@@ -69,9 +69,9 @@ Sapphire saw the situation and made a joke about what happened. Again, it was a 
 IMAGE HERE
 ------------
 
-The squad, with the new member
+*The squad, with the new member*
 
-When Sapphire sees that the group was almost complete, he went for a friend of his, Kevin a well-known mage of spells and his cat, CatNorris.
+When Sapphire sees that the group was almost complete, he went for a friend of his, Dust a well-known mage of spells and his cat, CatNorris.
 With the new member of the party, they decided to start their road to the Hot Dogs Lands where the first enemies wait.
 While they were walking, Sapphire saw what it seems to be a human tied to a tree. The other members passed by but Sapphire, stared at him, removed the glasses and decided to adopt that special humanoid named Hektor that only the mysterious hunter could understand.
 
@@ -79,7 +79,7 @@ While they were walking, Sapphire saw what it seems to be a human tied to a tree
 IMAGE HERE
 ------------
 
-All the party members
+*The party with all their members*
 
 
 
