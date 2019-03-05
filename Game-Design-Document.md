@@ -149,9 +149,35 @@ The combats will be on an isometric map to be loyal of the originals tactics gam
 
 ### Gameplay mechanics
 
-EXPLAIN HOW TURN BASE IS
+The combats will be turn based:
 
-EXPLAIN PLAYER AND ENEMIES MEHCANICS
+Every turn will contain three diferent phases:
+
+    • 1 Movement phase:(every characters moves like a different chess piece)
+
+Every character could move x tiles depending of his role and his stats.
+Movement:
+|**Name**|**Photo**|**Stats**|
+| --- | --- | ---|
+| **Sapphire** |  | King |
+| **???** |  | Alfil |
+| **Iris** |  | Horse |
+| **Storm** |  | Tower |
+| **Gerorge. B** |  | Alfil |
+| **Dust** |  | King |
+| **CatNorris** |  | Alfil |
+| **Hektor** |  | Tower |
+
+
+Cada personaje tendrá x movimiento(*ajedrez*)
+
+    • 2a Fase acción
+
+Cada jugador elegirá qué clase de acción desea realizar, ataque, defender, objeto o habilidad de personaje.
+
+    • 3a Fase final:
+
+El jugador elegirá hacia dónde quiere enfocar su personaje y usar su movimiento extra si puede.
 
 ### Win/Loose condition
 
