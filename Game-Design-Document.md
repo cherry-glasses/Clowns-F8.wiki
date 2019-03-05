@@ -15,10 +15,10 @@
 	- [Combat area](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#combat-areas)
 	- [Select map area](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#select-map-area)
  - [Elements/Features](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#elementsfeatures)
-	- [Player elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#player-elements)
-	- [Map elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#map-elements)
+	- [Player elements](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#player-elements)
+	
     
-	- [Enemies elements(to concret)](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#enemies-elements)
+	- [Enemies elements](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#enemies-elements)
 
  - [Training Level](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document#training-level)
 
@@ -211,16 +211,6 @@ IMAGE HERE
 | **Hektor** |  | VIT: 100/10 / PM: 3 / CRIT: 0% / ATK.F: 80/3 / ATK.S: 75/3 / DEF.F: 90/5 / DEF.S: 90/5 / MANA: 0 |
 
 
-### Map elements
-
-1. Buildings
-
-2. Map Objects
-
-3. Player objects
-
-
-
 ### Enemies elements
 |**Name**|**Photo**|**Stats**|
 | --- | --- | ---|
@@ -236,28 +226,13 @@ IMAGE HERE
 
 
 
-
-
-
-
-
-4. Enemy 4
-
-5. Boss level 1
-
-6. Boss level 2a
-
-7. Boss level 3
-
-
-
-
 ## Training level
 
 After the introduction of the story, the player will be able to choose four characters to start his adventure and will begin with the combat dynamics in a tutorial fight.
 In this combat, player will recive pop-up messages showing what kind of mechanics each character have.
 For more help, the moviment templates of each character will appear and every character will have a turn to prove each skill.
 
+In this level player will have to face Gamificalo and his minions.
 
 
 
@@ -267,23 +242,18 @@ For this game we recommend to play with gamepad, it can be also played with keyb
 
 **Gamepad:**
 
-(xbox controller)
-
 Gamepad is the main controller for this game, the main controls are:
 
-Arrows: use to move options in all directions.
-
-A: use to accept actions.
-
-B: use to decline actions.
-
-L1: use to show stats.
-
-R1: use to show abilities.
-
-Start: use to show pause menu.
-
-Select: use to show items menu.
+|**xbox360**|**Photo**|**Button**|
+| --- | --- | ---|
+| **Arrows** |  |To move options in all directions |
+| **A** |  |To accept actions|
+| **B** |  |To decline actions|
+| **L1** |  |To show character stats|
+| **L2** |  |To show character abilities|
+| **R1** |  |To show abilities|
+| **Start** |  |To show pause menu|
+| **Select** |  |To show ability tree|
 
 **Keyboard**
 
@@ -292,17 +262,16 @@ The main keys are:
 
 Keyboard arrows: use to move options in all directions.
 
-Space: use to accept actions.
-
-X: use to decline actions.
-
-Control: use to show stats.
-
-Left alt: use to show abilities.
-
-Enter: use to show pause menu.
-
-Backspace key: use to show items menu.
+|**Keyboard**|**Photo**|**Key**|
+| --- | --- | ---|
+| **Keyboar Arrows** |  |To move options in all directions |
+| **Space** |  |To accept actions|
+| **X** |  |To decline actions|
+| **Control** |  |To show character stats|
+| **Left alt** |  |To show character abilities|
+| **Tab** |  |To show abilities|
+| **Enter** |  |To show pause menu|
+| **Backspace Key** |  |To show ability tree|
 
 
 ## Rewards
