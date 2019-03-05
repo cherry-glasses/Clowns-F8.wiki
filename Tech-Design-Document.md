@@ -351,6 +351,69 @@ private:
   std::string value;
 }
 ```
+# Version List:
+
+- 0.1 (15 March 2019)
+	- Global map and first battle map
+	- Isometric perspective camera
+	- Enemy Entities base
+	- Characters Entities base
+	- XML templates
+	- UI Start Menu
+	
+
+- 0.2 (22 March 2019)
+	- The first Character movement
+	- The first Enemy movement
+	- Pathfinding system
+	- UI hud and movement
+	- Inputs
+
+- 0.3 (05 April 2019)
+	- Enemies AI
+	- New Character and attack
+	- New Enemy and attack
+	- UI Battle Menu
+	
+- 0.4 (12 April 2019)
+	- New 2 Character
+	- The first hability for the characters
+	- Cut Scenes
+	- UI Option Menu
+
+- 0.5 (19 April 2019) 22 April Vertical Slide
+	- Cut Scenes
+	- Do Vertical Slide demostration
+	- UI win/lose condition and time
+	
+
+- 0.6 (03 May 2019)
+	- Cut Scenes
+	- New map
+	- New 2 Characters
+	- New Enemy
+	- Habilities tree
+
+- 0.7 (10 May 2019)
+	- Cut Scenes
+	- New map
+	- New 2 Characters
+	- Minibosses
+
+- 0.8 (17 May 2019) 19 May Alpha
+	- New map
+	- Final Boss
+	- Special Habilities
+
+- 0.9 (24 May 2019) 
+	- Balance stadistics
+	- Bugfix
+
+- 1.0 (31 May 2019) 2 June Gold Versión
+	- Bugfix
+
+
+
 
 
 [<- Prev](https://github.com/cherry-glasses/Project-2-Game/wiki/Art-Bible) ||  [Next ->](https://github.com/cherry-glasses/Project-2-Game/wiki/Quality-Assurence-Plan)
