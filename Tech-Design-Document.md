@@ -353,6 +353,9 @@ private:
 ```
 
 # UML:
+
+This UML is what are we using as the metastruct of our code, it's not the deffinitive because we will be upgrading it as work progress.
+
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/UML_1.jpg)
 
 # Version List:
