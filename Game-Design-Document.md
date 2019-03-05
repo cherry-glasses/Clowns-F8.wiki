@@ -124,7 +124,7 @@ The main objective of the game is to recover the grace of the main character.
 
 2. **Mid-term objectives:** Leveling up skills, and becoming stronger.
 
-3. **Long-term objectives:** Recover the flair, and defeating the other powerful mage.
+3. **Long-term objectives:** Recover the grace, and defeating the other powerful mage.
 
 
 
