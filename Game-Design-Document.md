@@ -130,9 +130,7 @@ In order to complete all these objectives, the player will have to be smart, tac
 
 ## Play flow
 
-Diagram of:
-
-Start game -> get told what the new rules are and the mechanics to be successful -> are u winning  -> yes/no  -> why/keep going  ->win/loose
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/Play_Flow.png)
 
 ### Gameplay system
 
