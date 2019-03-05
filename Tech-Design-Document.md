@@ -412,6 +412,16 @@ private:
 - 1.0 (31 May 2019) 2 June Gold Versión
 	- Bugfix
 
+# Performance Budget:
+
+The game will at 60 fps (frames per second).
+
+
+
+# External libraries:
+
+We will be using SDL libraries, also brofiller, XML and the C++ library STL.
+We will use Visual Studio Community 2017 v15.5.6, paint.net v4.0.19 and Tiled.
 
 
 
