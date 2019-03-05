@@ -4,7 +4,7 @@ Test
 
 The main audio effects for the UI 
 
-![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Menu.jpg)
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Menu.jpg" height="300" width="300">
 
 # Battle music
 
