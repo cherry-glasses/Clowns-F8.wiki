@@ -1,5 +1,17 @@
 # Introduction:
 
+* [Introduction](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#introduction)
+* [Technical goals](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#technical-goals)
+* [Technical risks](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#technical-goals)
+* [Branching](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#branching)
+* [C++ Coding Standards Part 1: Style](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#Coding-Standards-Part-1-Style)
+* [C++ Coding Standards Part 2: Performance and Safety](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#Coding-Standards-Part-2-Performance-and-Safety)
+* [UML](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#uml)
+* [Version List](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#version-list)
+* [Target Hardware](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#target-hardware)
+* [Performance Budgets](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#performance-budgets)
+* [External libraries](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#external-libraries)
+
 Tech Design Document for Clowns' F8, a game we are developing for project II, in CITM, and affiliate UNI of UPC, for developing the game we will use C++, SDL, and XML.
 
 # Technical goals:
