@@ -44,7 +44,7 @@ The beta will consist of redoing the method used in the alpha but checking the e
 
 The software we will be using will be github website,trello and hacknplan website. If we dont find another tool more effective than this one we will continue using this methodologies because they work well with our group sinergy and it helps us work in a different way that fits our group.
 
-![](https://hacknplan.com/wp-content/uploads/2017/03/logo_big.png)
+
 
 The three softwares will be used by all members all the time, we decided to choose these three methods because with them we know they will lead us to a final project we all are proud of
 
@@ -95,7 +95,7 @@ By type (marked with a label):
 
 ## Process Quality Testing
 
-Teh process quality testing will be done by producing a checklist of the elements that have been added or that have been touched on the code and on the general system of the game, the process will be analising the elements that changed, how they changed and who did touch them, later the procedure will be testing the game by parts, the introduction, the movement the camera moving and reaching all points in the map, later trying to interact with the elements on the screen and past that by interacting with the enemies and touching all the controls, if any problems were found, later procede to report the problem and if possible try to clean it fast, if not the problem will be solved on the preselected day to work on it.
+The process quality testing will be done by producing a checklist of the elements that have been added or that have been touched on the code and on the general system of the game, the process will be analising the elements that changed, how they changed and who did touch them, later the procedure will be testing the game by parts, the introduction, the movement the camera moving and reaching all points in the map, later trying to interact with the elements on the screen and past that by interacting with the enemies and touching all the controls, if any problems were found, later procede to report the problem and if possible try to clean it fast, if not the problem will be solved on the preselected day to work on it.
 
 ***
 
