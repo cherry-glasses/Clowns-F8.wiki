@@ -14,7 +14,7 @@ Distinguishing who ahs responsability and in which point of the project it is pl
 
 As it comes to QA, the main way of creating issues that have been found is by using the github tool of bugs but not only by that way, we will be classifying all the job done and all the bugs found on all the stabilising sessions, we will immediately know where the error is coming and will immediately work on it. Also we will be producing a workflow methodology to track the incoming and appearing bugs and errors, to do this a excel and a trello will make a huge improvement on our project.
 
-![](https://support.content.office.net/es-es/media/4349a243-3160-42dc-b079-87736c9f1326.png)
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Horario.jpg)
 
 ***
 
@@ -95,6 +95,7 @@ By type (marked with a label):
 
 ## Process Quality Testing
 
+Teh process quality testing will be done by producing a checklist of the elements that have been added or that have been touched on the code and on the general system of the game, the process will be analising the elements that changed, how they changed and who did touch them, later the procedure will be testing the game by parts, the introduction, the movement the camera moving and reaching all points in the map, later trying to interact with the elements on the screen and past that by interacting with the enemies and touching all the controls, if any problems were found, later procede to report the problem and if possible try to clean it fast, if not the problem will be solved on the preselected day to work on it.
 
 ***
 
