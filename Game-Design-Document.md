@@ -304,9 +304,8 @@ Gamepad is the main controller for this game, the main controls are:
 **Keyboard:**
 
 Keyboard is the secundary controller for the game if you do not have a gamepad controller.
-The main keys are:
 
-Keyboard arrows: use to move options in all directions.
+The main keys are:
 
 |**Keyboard**|**Key**|
 | --- | ---|
