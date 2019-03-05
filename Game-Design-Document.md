@@ -172,8 +172,9 @@ Movement:
 **• 2nd Phase: Action:**
 
 Attack: Every character will have:
-- Normal attack (25% mana cost) 
-- Special attack(50% mana cost)
+- Normal attack (No mana cost)
+- Special attack 1 (25% mana cost)
+- Special attack 2 (50% mana cost)
 - Ultimate (100% mana cost)
 
 Defend: Every character can adapt a non-attack position.
