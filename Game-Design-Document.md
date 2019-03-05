@@ -153,7 +153,7 @@ The combats will be turn based:
 
 Every turn will contain three diferent phases:
 
-    • 1st Phase: Movement(every characters moves like a different chess piece)
+**• 1st Phase: Movement**(every characters moves like a different chess piece)
 
 Every character could move x tiles depending of his role and his stats.
 Movement:
@@ -169,7 +169,7 @@ Movement:
 | **CatNorris** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/knight.JPG)  | Knight |
 | **Hektor** | ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/tower.JPG)  | Tower |
 
-    • 2nd Phase: Action:
+**• 2nd Phase: Action:**
 
 Attack: Every character will have:
 - Normal attack (25% mana cost) 
@@ -182,7 +182,7 @@ Character ability: Every character can use an ability to use the class advantadg
 
 After the action comes the 3rd phase:
 
- • 3nd Phase: Direction:
+**• 3nd Phase: Direction:**
 
 Each character will have a phase where player can can choose the direction where the character looks
 
