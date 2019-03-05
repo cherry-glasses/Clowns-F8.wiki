@@ -251,7 +251,7 @@ IMAGE HERE
 |**Name**|**Photo**|**Stats**|
 | --- | --- | ---|
 | **Sapphire** | <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/shappire.png" width="100" height="120"> | VIT: 79/5 / PM: 3 / CRIT: 10%/2% / ATK.F: 60/6 / ATK.S: 84/5 / DEF.F: 70/6 / DEF.S: 80/6 / MANA: 120/15 |
-| **???** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/unknownhunter.png" width="100" height="100"> | VIT: 76/5 / PM: 7 / CRIT: 20%/4% / ATK.F: 84/6 / ATK.S: 60/5 / DEF.F: 78/6 / DEF.S: 70/6 / MANA: 80/10 |
+| **???** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/unknownhunter.png" width="100" height="120"> | VIT: 76/5 / PM: 7 / CRIT: 20%/4% / ATK.F: 84/6 / ATK.S: 60/5 / DEF.F: 78/6 / DEF.S: 70/6 / MANA: 80/10 |
 | **Iris** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/iris.png" width="120" height="100"> | VIT: 74/4 / PM: 6 / CRIT: 20%/3% / ATK.F: 82/6 / ATK.S: 70/5 / DEF.F: 78/6 / DEF.S: 70/6 / MANA: 85/10 |
 | **Storm** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/storm.png" width="140" height="100">| VIT: 90/5/ PM: 4 / CRIT: 10%/2% / ATK.F: 75/4 / ATK.S: 74/4 / DEF.F: 85/6 / DEF.S: 83/6 / MANA: 80/8 |
 | **George. B** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/George.%20B.png" width="170" height="100">    | VIT: 75/5 / PM: 5 / CRIT: 8%/3% / ATK.F: 75/6 / ATK.S: 75/6 / DEF.F: 75/6 / DEF.S: 75/6 / MANA: 95/10 |
