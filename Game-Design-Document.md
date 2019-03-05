@@ -43,7 +43,7 @@ The story starts with the stolen grace of a clown. There are two powerful mages 
 ----------
 
 
-IMAGE HERE
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/shappire.png)
 ----------
 
 *Sapphire without his grace*
@@ -57,7 +57,7 @@ After that Iris, the rabbit, and Storm the hermit join their journey to recover 
 
 -----------
 
-IMAGE HERE
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/Group1B&W.png)
 -----------
 
 *Sapphire, The mysterious hunter, Iris and Storm*
