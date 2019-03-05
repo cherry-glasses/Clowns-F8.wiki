@@ -94,9 +94,7 @@ These are the concepts that are the base of our game:
 
 ## Game flow
 
-Introduction
-
-**Visual narrative**
+####º**Visual narrative**
 Is where player will know about the story of the game and meet all the main characters with which player can play throughout the game.
 
 
@@ -156,6 +154,9 @@ EXPLAIN HOW TURN BASE IS
 EXPLAIN PLAYER AND ENEMIES MEHCANICS
 
 ### Win/Loose condition
+
+In order to win, player must defeat the Nemesis of Sapphire, CherryBlackGlasses.
+To be able to defeat him, he will have to face different enemies along the way without losing all his members or the main character.
 
 ## Map
 
@@ -255,7 +256,7 @@ Gamepad is the main controller for this game, the main controls are:
 | **Start**|To show pause menu|
 | **Select**|To show ability tree|
 
-**Keyboard**
+**Keyboard:**
 
 Keyboard is the secundary controller for the game if you do not have a gamepad controller.
 The main keys are:
