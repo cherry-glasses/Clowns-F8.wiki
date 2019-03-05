@@ -418,6 +418,20 @@ This UML is what are we using as the metastruct of our code, it's not the deffin
 
 - 1.0 (31 May 2019) 2 June Gold Versión
 	- Bugfix
+# Target hardware:
+
+This is the hardware requeriments that a user needs to have to play our game.
+
+HardWare: | Requeriments:
+
+CPU | Intel Core i7-2720QM @ 2.2GHz ( 8 CPUs)
+
+GPU | nVidia 4200M	
+
+SO | windows 7/8/10
+
+Free RAM | 150 mb
+
 
 # Performance Budget:
 
@@ -434,3 +448,4 @@ We will use Visual Studio Community 2017 v15.5.6, paint.net v4.0.19 and Tiled.
 
 
 [<- Prev](https://github.com/cherry-glasses/Project-2-Game/wiki/Art-Bible) ||  [Next ->](https://github.com/cherry-glasses/Project-2-Game/wiki/Quality-Assurence-Plan)
+***
