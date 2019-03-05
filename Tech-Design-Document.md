@@ -1,3 +1,12 @@
+# Introduction:
+
+Tech Design Document for Clowns' F8, a game we are developing for project II, in CITM, and affiliate UNI of UPC, for developing the game we will use C++, SDL, and XML.
+
+
+
+
+
+
 # Coding Standards Part 1: Style
 
 Style guidelines are not overly strict. The important thing is that code is clear and readable with an appropriate amount of whitespace and reasonable length lines. A few best practices are also mentioned.
