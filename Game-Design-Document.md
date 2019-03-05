@@ -190,12 +190,17 @@ Each character will have a phase where player can can choose the direction where
 ### Win/Loose condition
 
 In order to win:
+
   • Player must defeat the Nemesis of Sapphire, CherryBlackGlasses.
+
 To be able to defeat him:
+
   • Player will have to face different enemies along the way.
 
 In order to loose:
+
   • Player can not loose all the members of the party.
+
   • Player can not loose the main character.
 
 ## Map
