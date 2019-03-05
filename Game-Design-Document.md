@@ -153,7 +153,7 @@ The combats will be turn based:
 
 Every turn will contain three diferent phases:
 
-**• 1st Phase: Movement**(every characters moves like a different chess piece)
+**• 1st Phase: Movement:**(every characters moves like a different chess piece)
 
 Every character could move x tiles depending of his role and his stats.
 Movement:
