@@ -187,7 +187,7 @@ After the action comes the 3rd phase:
 
 **• 3nd Phase: Direction:**
 
-Each character will have a phase where player can can choose the direction where the character looks
+Player can choose the direction where the character looks.
 
 
 ### Win/Loose condition
