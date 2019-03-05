@@ -430,19 +430,27 @@ This UML is what are we using as the metastruct of our code, it's not the deffin
 
 - 1.0 (31 May 2019) 2 June Gold Versión
 	- Bugfix
-# Target hardware:
+# System requirements (Target hardware):
 
-This is the hardware requeriments that a user needs to have to play our game.
+This is the hardware requirements that a user needs to have to play our game.
 
-HardWare: | Requeriments:
+HardWare: | Minimum Hardware:
+
+CPU |  1.7 GHz or better
+
+GPU | Must support OpenGL 2.1 or higher. Intel 3000 HD or better	
+
+SO | windows Vista/7/8/10
+
+Free RAM | 600 mb
+
+HardWare: | Our target hardware specs:
 
 CPU | Intel Core i7-2720QM @ 2.2GHz ( 8 CPUs)
 
 GPU | nVidia 4200M	
 
-SO | windows 7/8/10
-
-Free RAM | 150 mb
+SO | windows 10 
 
 
 # Performance Budget:
