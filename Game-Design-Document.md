@@ -132,6 +132,8 @@ In order to complete all these objectives, the player will have to be smart, tac
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/Play_Flow.png)
 
+Play flow diagram. To see it in high resolution, click0 [HERE](Game flow diagram. To see it in high resolution, click HERE ) 
+
 ### Gameplay system
 
 The gameplay of the game is based on role-playing tactical games, ability trees and isometric view.
