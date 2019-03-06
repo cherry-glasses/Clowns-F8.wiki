@@ -38,7 +38,10 @@ The player will have to think about finding more than one way in order to overco
 
 ## Plot
 
-The story starts with the stolen humor of a clown. There are two powerful mages in the kingdom, as in all medieval stories there were two opposing forces, where everyone adored Sapphire, the good one known by his humor and his jokes, in the other side nobody wanted to have anything to do with the bad mage. Due of this fact CherryBlackGlasses, decided to change the history and stole the humor of Sapphire to get people to hate him. 
+"Let us tell you a story. But not just any story. This may sound familiar to you, or perhaps not; for this happened in a different time, in a different era, an era long gone, or an era that is still to come as it may be. Or perchance it was in a whole different world, who knows... But anyway, this is of little importance to you, I know, you are here for the story and I shall tell it to you. But please bear in mind: stories come from legends, and legends fade from myths, and what is a myth, but an exaggeration of a great accomplishment made by somebody in another time... Who knows if the characters in this story ever existed or were inspired by some unusual folks... Oh my, we are rambling again, why didn't you stop us? It is time already for the story to begin, don't you think?
+
+It all happened in the kingdom of Citemia. As in all medieval stories there were two opposing forces, being two great mages, who coexisted in the same time in this strange kingdom. As you may know there is only place for one king in one kingdom. Well, the same is true for great mages, they are proud individuals who spend their life trying to be the wisest human beings, and as it happens, there can only be one wisest living soul. These two great mages answered to the names of Sapphire and CherryBlackGlasses. Sapphire was kind, known for his humor and his jokes, respected by people all over the kingdom, citizens would often come to him searching for advice or aid in their problems. CherryBlackGlasses was the complete opposite, an evil mage known for his atrocities, cruelty and tyranny, even among his very own ill-called partners. Too focused on his goals he didn’t care about the means or consequences of his actions. Nobody wanted to have anything to do with him, and in the end, one by one, his companions left him. Unable to bear this burden of solitude and full of envy and hatred towards Sapphire, the evil sorcerer decided he would rewrite history, what if people’s favorite mage was not so happy a cheerful as they thought. Hence, as his master move, he stole the humor of the beloved Sapphire... Wait, we just remembered that tomorrow is our Project II pitch presentation, and we still haven’t finished the wiki!! We’re sorry but you will have to find the ending of this story by yourself. We’re sure you are going to come up with something that makes sense, right? With valiant knights and beautiful princess… You won’t put something too silly like a martial arts bunny or a weeb ninja, this wouldn’t make for much of a story… Whatever, it is not up to us anymore, good luck in your quest, brave fellow."
+
 
 ----------
 
@@ -46,7 +49,7 @@ The story starts with the stolen humor of a clown. There are two powerful mages 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/shappire.png)
 ----------
 
-*Sapphire without his grace*
+*Sapphire without his humor*
 
 
 
