@@ -40,7 +40,7 @@ Options are as follows:
 
 • **Attack**: in the event you have no mana or, if you just do not want to use an ability, by choosing this option, if you have any suitable target within your range, you will do a regular attack.
 
-• **Ability**: if you chose this option, another menu will pop up. In this other menu, you will be given three choices in the name of three abilities. Contingent upon having enough mana you will be able to select this ability and perform it.
+• **Ability**: if you chose this option, another menu will pop up. In this other menu, you will be given three choices in the name of three abilities. Contingent upon having enough mana, you will be able to select this ability and perform it.
 
 
 
