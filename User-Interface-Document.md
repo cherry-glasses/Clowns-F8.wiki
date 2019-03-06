@@ -3,7 +3,9 @@ Regarding the UI, we have designed our own menus and assets.
 This section is divided into the three main menus we have in our game and other UI elements such as life bars, dialogue boxes and character portraits, to name a few.
 ## Main menu
 This is the Main menu flow diagram:
+
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Main_menu_flow_diagram.jpg)
+
 The main menu is displayed at the beginning of the game and its purpose is to let the player make any arrangements wanted.
 Options available are as follows:
 
@@ -21,11 +23,15 @@ Options available are as follows:
 
 ## Pause menu
 This is the pause menu flow diagram:
+
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Esc_menu_flow_diagram.jpg)
+
 If you press ESC during your play-through, you will enter the pause menu.
 ## Character actions menu
 This is the in-game Character actions menu flow diagram:
+
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/In-game_flow_diagram.jpg)
+
 This menu will pop up next to a character portrait whenever it it this character's turn and after having moved the character or decided not to. Once this menu pops up, you won't be able to go back to the character's movement options should you have chosen not to move.
 
 Options are as follows:
