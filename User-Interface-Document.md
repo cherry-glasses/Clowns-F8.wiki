@@ -27,6 +27,12 @@ This is the pause menu flow diagram:
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Esc_menu_flow_diagram.jpg)
 
 If you press ESC during your play-through, you will enter the pause menu.
+
+Options are as follows:
+
+• **Resume:** to continue on with the game. It does the same as pressing the ESC key again.
+
+• **Save:** to make a quick save of the game.
 ## Character actions menu
 This is the in-game Character actions menu flow diagram:
 
