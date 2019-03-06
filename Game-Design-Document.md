@@ -37,6 +37,7 @@ The player will have to think about finding more than one way in order to overco
 
 
 ## Plot
+### Intro before the game:
 
 "Let us tell you a story. But not just any story. This may sound familiar to you, or perhaps not; for this happened in a different time, in a different era, an era long gone, or an era that is still to come as it may be. Or perchance it was in a whole different world, who knows... But anyway, this is of little importance to you, I know, you are here for the story and I shall tell it to you. But please bear in mind: some stories come from legends, and legends fade from myths, and what is a myth, but an exaggeration of a great accomplishment made by somebody in another time... Who knows if the characters in this story ever existed or were inspired by some unusual folks... Oh my, we are rambling again aren't we? Why didn't you stop us? It is time already for the story to begin, don't you think?
 
@@ -51,7 +52,7 @@ It all happened in the kingdom of Citemia. As in all medieval stories there were
 
 *Sapphire without his humor*
 
-
+### Start of the actual game:
 
 After that fact and knowing where to find them, decides to gather different mercenaries to recover his grace. Through that fact, Sheppiro will find different characters that will help him.
 The first one was the mysterious hunter, that accept without saying a word, and follow him to his destiny. Once they were on the way, they found a little rabbit, Iris that was trying to go through a path with his carrots where there was a large rock that made the pass unreachable. The mage tried to use their powers to move apart the rock but it didn’t move showing that this rock was truly a naked hermit who lived inside a large shell.
