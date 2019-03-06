@@ -32,7 +32,7 @@ This is the pause menu flow diagram:
 
 This is the pause menu layout:
 
-![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Esc_menu_layout.JPG)
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Pause_menu_layout.JPG)
 
 If you press ESC during your play-through, you will enter the pause menu.
 
