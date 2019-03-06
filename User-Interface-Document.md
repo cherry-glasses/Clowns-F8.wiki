@@ -1,6 +1,6 @@
 Regarding the UI, we have designed our own menus and assets.
 
-This section is divided in the three main menus we have in our game and other UI elements such as life bars, dialogue boxes and portraits to name a few.
+This section is divided into the three main menus we have in our game and other UI elements such as life bars, dialogue boxes and portraits, to name a few.
 ## Main menu
 This is the Main menu flow diagram:
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Main_menu_flow_diagram.jpg)
