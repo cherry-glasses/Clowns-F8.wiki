@@ -41,7 +41,7 @@ The player will have to think about finding more than one way in order to overco
 
 "Let us tell you a story. But not just any story. This may sound familiar to you, or perhaps not; for this happened in a different time, in a different era, an era long gone, or an era that is still to come as it may be. Or perchance it was in a whole different world, who knows... But anyway, this is of little importance to you, I know, you are here for the story and I shall tell it to you. But please bear in mind: some stories come from legends, and legends fade from myths, and what is a myth, but an exaggeration of a great accomplishment made by somebody in another time... Who knows if the characters in this story ever existed or were inspired by some unusual folks... Oh my, we are rambling again aren't we? Why didn't you stop us? It is time already for the story to begin, don't you think?
 
-It all happened in the kingdom of Citemia. As in all medieval stories there were two opposing forces, being two great mages, who coexisted in the same time in this strange kingdom. As you may know there is only place for one king in one kingdom. Well, the same is true for great mages, they are proud individuals who spend their life trying to be the wisest human beings, and as it happens, there can only be one wisest living soul. These two great mages answered to the names of Sapphire and CherryBlackGlasses. Sapphire was kind, known for his humor and his jokes, respected by people all over the kingdom, citizens would often come to him searching for advice or aid in their problems. CherryBlackGlasses was the complete opposite, an evil mage known for his atrocities, cruelty and tyranny, even among his very own ill-called partners, making them work like slaves. Too focused on his goals he didn’t care about the means or consequences of his actions. Nobody wanted to have anything to do with him, and in the end, one by one, his companions left him. Unable to bear this burden of solitude and full of envy and hatred towards Sapphire, the evil sorcerer decided he would rewrite history. What if people’s favorite mage was not so happy and cheerful as everyone thought? Hence, as his master move, he stole the humor of the beloved Sapphire... Wait, we just remembered that tomorrow is our Project II pitch presentation, and we still haven’t finished the wiki!! We’re sorry but you will have to excuse us and find the ending of this story by yourself. We’re sure you are going to come up with something that makes sense, right? With valiant knights and beautiful princesses… You won’t put something too silly like a martial arts bunny, or a weeb ninja, this wouldn’t make for much of a story… Whatever, it is not up to us anymore, good luck in your quest, dear friend."
+It all happened in the kingdom of Citemia. As in all medieval stories there were two opposing forces, being two great mages, who coexisted in the same time in this strange kingdom. As you may know there is only place for one king in one kingdom. Well, the same is true for great mages, they are proud individuals who spend their life trying to be the wisest human beings, and as it happens, there can only be one wisest living soul. These two great mages answered to the names of Sapphire and CherryBlackGlasses. Sapphire was kind, known for his humor and his jokes, he would dress up as a clown and make people laugh. He was respected all over the kingdom, citizens would often come to him searching for advice or aid in their problems. CherryBlackGlasses was the complete opposite, an evil mage known for his atrocities, cruelty and tyranny, even among his very own ill-called partners, making them work like slaves. Too focused on his goals he didn’t care about the means or consequences of his actions. Nobody wanted to have anything to do with him, and in the end, one by one, his companions left him. Unable to bear this burden of solitude and full of envy and hatred towards Sapphire, the evil sorcerer decided he would rewrite history. What if people’s favorite clown mage was not so funny and cheerful as everyone thought? Hence, as his master move, he stole the clown's touch. From now on, his jokes would not be funny anymore and instead of laugh, people would take pity on him... Wait, we just remembered that tomorrow is our Project II pitch presentation, and we still haven’t finished the wiki!! We’re sorry but you will have to excuse us and find the ending of this story by yourself. We’re sure you are going to come up with something that makes sense, right? With beautiful knights and brave princesses… You won’t put something too silly like a martial arts bunny, or a weeb ninja, this wouldn’t make for much of a story… Whatever, it is not up to us anymore, good luck in your quest dear friend."
 
 
 ----------
@@ -50,14 +50,14 @@ It all happened in the kingdom of Citemia. As in all medieval stories there were
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/shappire.png)
 ----------
 
-*Sapphire without his humor*
+*Sapphire having lost his touch*
 
 ### Start of the actual game:
 
-After that, and knowing where to find them, decides to gather different mercenaries to recover his humor. Through that fact, Sapphire will find different characters that will help him.
+After that, and knowing where to find them, decides to gather different mercenaries to recover his funny touch. Through that fact, Sapphire will find different characters that will help him.
 The first one was the mysterious hunter, that accept without saying a word, and follow him to his destiny. Once they were on the way, they found a little rabbit, Iris that was trying to go through a path with his carrots where there was a large rock that made the pass unreachable. The mage tried to use their powers to move apart the rock but it didn’t move showing that this rock was truly a naked hermit who lived inside a large shell.
 Sapphire surprised tried to make a joke to represent what just happened, the joke was so bad that the two strangers asked what they had to do so that would not happen never again.
-After that Iris, the rabbit, and Storm the hermit join their journey to recover his humor.
+After that Iris, the rabbit, and Storm the hermit join their journey to recover his touch.
 
 -----------
 
@@ -116,19 +116,19 @@ Player will be able to choose between two different combat zones. During those b
 
 #### 3. Final phase
 
-After defeating those enemies, player will encounter the final boss using all the skills learned in order to recover the Sapphire grace.
+After defeating those enemies, player will encounter the final boss using all the skills learned in order to recover Sapphire's funny side.
 
 ## Gameplay
 
    ### Objectives
 
-The main objective of the game is to recover the grace of the main character.
+The main objective of the game is to recover the funny touch of the main character.
 
 1. **Short-term objectives:** Defeat all the enemies, protect the main character and finding your way out.
 
 2. **Mid-term objectives:** Leveling up skills, and becoming stronger.
 
-3. **Long-term objectives:** Recover the grace, and defeating the other powerful mage.
+3. **Long-term objectives:** Recover the touch, and defeating the other powerful mage.
 
 
 
@@ -327,7 +327,7 @@ The main keys are:
 
 ## Rewards
 
-The main objective of this game is to recover the grace of the main character.
+The main objective of this game is to recover the funny side of the main character.
 Although throw the game player can achive diferent objects based of how he plays in every level in order to become stronger.
 
 
