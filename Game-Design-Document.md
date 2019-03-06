@@ -52,7 +52,7 @@ The story starts with the stolen humor of a clown. There are two powerful mages 
 
 After that fact and knowing where to find them, decides to gather different mercenaries to recover his grace. Through that fact, Sheppiro will find different characters that will help him.
 The first one was the mysterious hunter, that accept without saying a word, and follow him to his destiny. Once they were on the way, they found a little rabbit, Iris that was trying to go through a path with his carrots where there was a large rock that made the pass unreachable. The mage tried to use their powers to move apart the rock but it didn’t move showing that this rock was truly a naked hermit who lived inside a large shell.
-Sheppiro surprised tried to make a joke to represent what just happened, the joke was so bad that the two strangers asked what they had to do so that would not happen never again.
+Sapphire surprised tried to make a joke to represent what just happened, the joke was so bad that the two strangers asked what they had to do so that would not happen never again.
 After that Iris, the rabbit, and Storm the hermit join their journey to recover his grace.
 
 -----------
