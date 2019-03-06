@@ -60,9 +60,13 @@ Options are as follows:
 ## Other UI elements
 
 • Life bars
+
 • Mana bars
+
 • Statistics chart
+
 • Dialogue boxes
+
 • In-game feedback when acting
 
 
