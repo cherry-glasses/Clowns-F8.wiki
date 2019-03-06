@@ -7,17 +7,17 @@ This is the Main menu flow diagram:
 The main menu is displayed at the beginning of the game and its purpose is to let the player make any arrangements wanted.
 Options available are as follows:
 
-· New game: to start a new game from the very beginning. Here you will have to chose which characters you want to use in this run.
+• **New game:** to start a new game from the very beginning. Here you will have to chose which characters you want to use in this run.
 
-· Load game: our game has the option to save at any point in your play-through. By pressing here, you will be loading the last save you made.
+• **Load game:** our game has the option to save at any point in your play-through. By pressing here, you will be loading the last save you made.
 
- · Options: a sliding bar will allow you to adjust the volume according to your preferences. Moreover you will be able to chose your desired language with which you will be experiencing the game, either English or Spanish.
+• **Options:** a sliding bar will allow you to adjust the volume according to your preferences. Moreover you will be able to chose your desired language with which you will be experiencing the game, either English or Spanish.
 
-· Credits: the creators of the game and tools used to make the game will roll in the screen.
+• **Credits:** the creators of the game and tools used to make the game will roll in the screen.
 
-· Exit: to close the game, returning to your desktop.
+• **Exit:** to close the game, returning to your desktop.
 
-· Cherry Glasses logo: in addition to all these previous options, the logo of our company is displayed in a corner of the screen. Pressing there will automatically redirect you to our website in your browser.
+• **Cherry Glasses logo:** in addition to all these previous options, the logo of our company is displayed in a corner of the screen. Pressing there will automatically redirect you to our website in your browser.
 
 ## Pause menu
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Esc_menu_flow_diagram.jpg)
