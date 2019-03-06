@@ -38,7 +38,7 @@ The player will have to think about finding more than one way in order to overco
 
 ## Plot
 
-The story starts with the stolen grace of a clown. There are two powerful mages in the kingdom, as in all medieval stories there were two opposing forces, where everyone adored Sapphire, the good one known by his humor and his jokes, in the other side nobody wanted to have anything to do with the bad mage. Due of this fact CherryBlackGlasses, decided to change the history and stole the graceof Sapphire to get people to hate him. 
+The story starts with the stolen humor of a clown. There are two powerful mages in the kingdom, as in all medieval stories there were two opposing forces, where everyone adored Sapphire, the good one known by his humor and his jokes, in the other side nobody wanted to have anything to do with the bad mage. Due of this fact CherryBlackGlasses, decided to change the history and stole the humor of Sapphire to get people to hate him. 
 
 ----------
 
