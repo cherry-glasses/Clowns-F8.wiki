@@ -32,7 +32,7 @@ This is the in-game Character actions menu flow diagram:
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/In-game_flow_diagram.jpg)
 
-This menu will pop up next to a character portrait whenever it is this character's turn and after having moved the character or decided not to. Once this menu pops up, you won't be able to go back to the character's movement options should you have chosen not to move.
+This menu will pop up next to a character portrait whenever it is this character's turn and after having moved the character or decided not to. Once this menu pops up, you won't be able to go back to the character's movement options Had you chosen not to move.
 
 Options are as follows:
 
