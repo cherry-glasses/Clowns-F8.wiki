@@ -57,9 +57,13 @@ Options are as follows:
 
 • **Ability**: if you chose this option, another menu will pop up. In this other menu, you will be given three choices in the name of three abilities. Contingent upon having enough mana, you will be able to select this ability and perform it.
 
+## Other UI elements
 
-
-
+• Life bars
+• Mana bars
+• Statistics chart
+• Dialogue boxes
+• In-game feedback when acting
 
 
 [<- Prev](https://github.com/cherry-glasses/Project-2-Game/wiki/Game-Design-Document) ||  [Next ->](https://github.com/cherry-glasses/Project-2-Game/wiki/Audio-Bible)
