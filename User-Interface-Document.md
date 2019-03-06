@@ -6,6 +6,10 @@ This is the Main menu flow diagram:
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Main_menu_flow_diagram.jpg)
 
+This is the main menu layout:
+
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Main_menu_layout.JPG)
+
 The main menu is displayed at the beginning of the game and its purpose is to let the player make any arrangements wanted.
 Options available are as follows:
 
@@ -25,6 +29,10 @@ Options available are as follows:
 This is the pause menu flow diagram:
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Esc_menu_flow_diagram.jpg)
+
+This is the pause menu layout:
+
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Esc_menu_layout.JPG)
 
 If you press ESC during your play-through, you will enter the pause menu.
 
@@ -46,6 +54,10 @@ Options are as follows:
 This is the in-game Character actions menu flow diagram:
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/In-game_flow_diagram.jpg)
+
+This is how in-game layout would look:
+
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/In_game_layout.JPG)
 
 This menu will pop up next to a character portrait whenever it is this character's turn and after having moved the character or decided not to. Once this menu pops up, you won't be able to go back to the character's movement options Had you chosen not to move.
 
