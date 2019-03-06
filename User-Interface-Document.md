@@ -1,6 +1,6 @@
 Regarding the UI, we have designed our own menus and assets.
 
-This section is divided into the three main menus we have in our game and other UI elements such as life bars, dialogue boxes and portraits, to name a few.
+This section is divided into the three main menus we have in our game and other UI elements such as life bars, dialogue boxes and character portraits, to name a few.
 ## Main menu
 This is the Main menu flow diagram:
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Main_menu_flow_diagram.jpg)
@@ -20,12 +20,21 @@ Options available are as follows:
 • **Cherry Glasses logo:** in addition to all these previous options, the logo of our company is displayed in a corner of the screen. Pressing there will automatically redirect you to our website in your browser.
 
 ## Pause menu
+This is the pause menu flow diagram:
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Esc_menu_flow_diagram.jpg)
+If you press ESC during your play-through, you will enter the pause menu.
 ## Character actions menu
+This is the in-game Character actions menu flow diagram:
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/In-game_flow_diagram.jpg)
+This menu will pop up next to a character portrait whenever it it this character's turn and after having moved the character or decided not to. Once this menu pops up, you won't be able to go back to the character's movement options should you have chosen not to move.
 
+Options are as follows:
 
+• **Defend**: by choosing this option you won't do any action during your turn. In return, until your next turn, should you be attacked, you will take less damage.
 
+• **Attack**: given the case you have no mana or, if you just do not want to use an ability, by choosing this option you will do a regular attack if having any suitable target within your range.
+
+• **Ability**: if you chose this option, another menu will pop up. In this other menu, you will be given three choices in the name of three abilities. Contingent upon having enough mana you will be able to select the ability.
 
 
 
