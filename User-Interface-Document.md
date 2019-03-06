@@ -30,9 +30,18 @@ If you press ESC during your play-through, you will enter the pause menu.
 
 Options are as follows:
 
-• **Resume:** to continue on with the game. It does the same as pressing the ESC key again.
+• **Resume:** to continue on with the game. It does the same as pressing the ESC key if keyboard or start if controller again.
 
 • **Save:** to make a quick save of the game.
+
+• **Load:** to load from the last time saved.
+
+• **Options:** the same as main menu's option but without the language choice.
+
+• **Main menu:** to go back to the main menu losing all unsaved progress.
+
+• **Exit:** to exit to desktop losing all unsaved progress.
+
 ## Character actions menu
 This is the in-game Character actions menu flow diagram:
 
