@@ -44,7 +44,8 @@ We are very motivated to do a great job and that everyone who tries our game has
 [GitHub Account](https://github.com/GerardBP77)
 
 ### Game Design: `Aleix Castillo`
-![Aleix Castillo Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/fotoaleix.JPG" width="160" height="160">
+
 
 [GitHub Account](https://github.com/AleixCas95)
 
