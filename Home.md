@@ -39,24 +39,38 @@ We are very motivated to do a great job and that everyone who tries our game has
 [GitHub Account](https://github.com/CereVenteo)
 
 ### Management: `Gerard Berenguer`
+![Gerard Berenguer Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+
 [GitHub Account](https://github.com/GerardBP77)
 
 ### Game Design: `Aleix Castillo`
+![Aleix Castillo Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+
 [GitHub Account](https://github.com/AleixCas95)
 
 ### UI: `Martí Torras`
+![Martí Torras Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+
 [GitHub Account](https://github.com/martitorras)
 
 ### Code: `Guillem Sánchez`
+![Guillem Sánchez Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+
 [GitHub Account](https://github.com/guillemsanchez)
 
 ### Art: `Kevin`
+![Kevin Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+
 [GitHub Account](https://github.com/dusthandler)
 
 ### Code-UI-Art Coordinator: `Eric Jiménez`
+![Eic Jiménez Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+
 [GitHub Account](https://github.com/EricJPbunny)
 
 ### QA: `Ricky Castro`
+![Ricky Castro Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+
 [GitHub Account](https://github.com/ricardocv2)
 
 
