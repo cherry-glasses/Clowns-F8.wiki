@@ -59,7 +59,7 @@ We are very motivated to do a great job and that everyone who tries our game has
 [GitHub Account](https://github.com/guillemsanchez)
 
 ### Art: `Kevin`
-![Kevin Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+![Kevin Screenshot](https://avatars3.githubusercontent.com/u/32524211?s=400&v=4)
 
 [GitHub Account](https://github.com/dusthandler)
 
