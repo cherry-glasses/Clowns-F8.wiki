@@ -59,7 +59,7 @@ We are very motivated to do a great job and that everyone who tries our game has
 [GitHub Account](https://github.com/guillemsanchez)
 
 ### Art: `Kevin`
-![Kevin Screenshot](https://avatars3.githubusercontent.com/u/32524211?s=400&v=4)
+<img src="https://avatars3.githubusercontent.com/u/32524211?s=400&v=4" width="160" height="160">
 
 [GitHub Account](https://github.com/dusthandler)
 
@@ -69,7 +69,7 @@ We are very motivated to do a great job and that everyone who tries our game has
 [GitHub Account](https://github.com/EricJPbunny)
 
 ### QA: `Ricky Castro`
-![Ricky Castro Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Ricky.jpg" width="160" height="160">
 
 [GitHub Account](https://github.com/ricardocv2)
 
