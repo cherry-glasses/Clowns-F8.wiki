@@ -34,6 +34,8 @@ We are very motivated to do a great job and that everyone who tries our game has
 ## Team Members
 
 ### Lead: `Cere Venteo`
+![Cere Venteo Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+
 [GitHub Account](https://github.com/CereVenteo)
 
 ### Management: `Gerard Berenguer`
