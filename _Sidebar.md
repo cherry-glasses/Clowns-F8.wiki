@@ -38,7 +38,7 @@
 * [User Interface Document](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document)
   * [Main Menu](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document#main-menu)
   * [Pause Menu](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document#pause-menu)
-  * [Character action Menu](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document#character-actions-menu)
+  * [Character Action Menu](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document#character-actions-menu)
   * [Other Ui Elements](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document#other-ui-elements)
 * [Audio Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Audio-Bible)
 * [Art Bible](https://github.com/cherry-glasses/Project-2-Game/wiki/Art-Bible)
