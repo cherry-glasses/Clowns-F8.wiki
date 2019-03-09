@@ -70,10 +70,7 @@ Once they continue their way, Iris was hungry and he went to the forest in searc
 After a while Iris was returned to the road with violence.
 Sapphire saw the situation and made a joke about what happened. Again, it was a really bad joke. It was so bad that one of the bushes got up and asked him to never make a joke the same and what he had to do to help him to make that happen. This was how the strange bush character joined his journey.
 
-------------
-
-IMAGE HERE
-------------
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/4members.png)
 
 *The squad, with the new member*
 
@@ -81,9 +78,7 @@ When Sapphire sees that the group was almost complete, he went for a friend of h
 With the new member of the party, they decided to start their road to the Hot Dogs Lands where the first enemies wait.
 While they were walking, Sapphire saw what it seems to be a human tied to a tree. The other members passed by but Sapphire, stared at him, removed the glasses and decided to adopt that special humanoid named Hektor that only the mysterious hunter could understand.
 
-------------
-IMAGE HERE
-------------
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/member8.png)
 
 *The party with all their members*
 
