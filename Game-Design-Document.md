@@ -238,9 +238,7 @@ The area of the boss will be a map where the enemy is more comfortable and playe
 
 The map menu where the player can choose where he wants to go and look where is at that moment
 
------------
-IMAGE HERE
------------
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/mapselector.png" width="600" height="400">
 
 ## Elements/Features
 
