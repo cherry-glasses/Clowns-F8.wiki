@@ -1,7 +1,7 @@
 * [General Calendar](https://github.com/cherry-glasses/Project-2-Game/wiki/Production-Plan#General-Calendar)
 * [Sprints & Milestones](https://github.com/cherry-glasses/Project-2-Game/wiki/Production-Plan#Sprints-&-Milestones)
 * [Gantt Chart](https://github.com/cherry-glasses/Project-2-Game/wiki/Production-Plan#Gantt-Chart)
-* [Risck & Contingency](https://github.com/cherry-glasses/Project-2-Game/wiki/Production-Plan#Risck-&-Contingency)
+* [Risk & Contingency](https://github.com/cherry-glasses/Project-2-Game/wiki/Production-Plan#Risk-&-Contingency)
 * [Sprint Record & Postmortem](https://github.com/cherry-glasses/Project-2-Game/wiki/Production-Plan#Sprint-Record-&-Postmortem)
 
 
@@ -94,7 +94,7 @@ With the objective of having the tasks organized and being able to see in a more
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/gantt.jpg)
 
-# Risck & Contingency
+# Risk & Contingency
 
 In every project there are risks that can jeopardize the work done and those that must be anticipated so that the impact they produce is the minimum and a solution can be reached quickly.
 
