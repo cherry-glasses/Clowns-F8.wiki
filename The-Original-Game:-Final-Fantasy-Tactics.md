@@ -25,11 +25,7 @@ The battles follow a predetermined history but can follow different paths accord
 
 You can see the whole game through the following link:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/rsZO_BcrAhE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-[Genre TRPG](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Genre-TRPG)
-
-https://www.youtube.com/watch?v=rsZO_BcrAhE
+[Final Fantasi Tactics Advance GamePlay Speedrun](https://www.youtube.com/watch?v=rsZO_BcrAhE)
 
 ***
 # History of the Game
