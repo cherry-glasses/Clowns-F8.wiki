@@ -89,7 +89,7 @@ We have developed a calendar to separate the phases of the project, organize the
 
 With the objective of having the tasks organized and being able to see in a more visual way how and when the tasks are carried out, we have made a Gantt Chart that we will update as the development of the video game progresses.
 
-![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/gant.jpg)
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/gantt.jpg)
 
 # Risck & Contingency
 
