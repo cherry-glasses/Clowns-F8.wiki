@@ -464,7 +464,9 @@ The game will at 60 fps (frames per second).
 We will be using SDL libraries, also brofiller, XML and the C++ library STL.
 We will use Visual Studio Community 2017 v15.5.6, paint.net v4.0.19 and Tiled.
 
+# Build delivery method:
 
+We will be using AppVeyor to generate release on every commit in the release branch. That is becauses the release branch is where we will have perfectly working builds that can be released.
 
 
 [<- Prev](https://github.com/cherry-glasses/Project-2-Game/wiki/Art-Bible) ||  [Next ->](https://github.com/cherry-glasses/Project-2-Game/wiki/Quality-Assurence-Plan)
