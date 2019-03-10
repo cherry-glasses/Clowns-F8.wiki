@@ -19,13 +19,14 @@ In these games the player controls a group of characters who must overcome battl
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/img%20FF%201.jpg) ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/img%20FF%202.jpg)
 
+You can see the whole game through the following link:
+
+[Final Fantasi Tactics Advance GamePlay Speedrun](https://www.youtube.com/watch?v=rsZO_BcrAhE)
+
 The fighters gain experience and rise in level, becoming stronger. They can be equipped with all kinds of objects.
 
 The battles follow a predetermined history but can follow different paths according to the actions carried out.
 
-You can see the whole game through the following link:
-
-[Final Fantasi Tactics Advance GamePlay Speedrun](https://www.youtube.com/watch?v=rsZO_BcrAhE)
 
 ***
 # History of the Game
