@@ -9,9 +9,18 @@
 
 # General Calendar
 
-We have developed a calendar to separate the phases of the project, organize the tasks for each sprint and keep an exhaustive control over the hours used in each task to control the performance of the team.
+We have created a production plan divided into sprints that contain all the initial tasks of each production phase.
+
+![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/productionplan.jpg)
+
+[Production Plan Document](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Production%20plan/productionplan.xlsx)
+
+We have developed a calendar to separate the phases of the project, organize the tasks for each sprint and keep an exhaustive control over the hours used in each task to control the performance of the team. Log of average estimation
+deviation is in the document below.
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Pplan.jpg)
+
+[Tasks and Work Document](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Production%20plan/Production%20Plan%20Tasks.xlsx)
 
 
 # Sprints and Milestones
@@ -93,6 +102,8 @@ We have developed a calendar to separate the phases of the project, organize the
 With the objective of having the tasks organized and being able to see in a more visual way how and when the tasks are carried out, we have made a Gantt Chart that we will update as the development of the video game progresses.
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/gantt.jpg)
+
+[Gantt Chart Document](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Production%20plan/Gant%20Chart.xlsx)
 
 # Risk and Contingency
 
