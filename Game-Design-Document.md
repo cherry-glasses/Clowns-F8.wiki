@@ -314,7 +314,7 @@ The main keys are:
 
 |**Keyboard**|**Key**|
 | --- | ---|
-| **Keyboar Arrows**|To move options in all directions |
+| **Keyboard Arrows**|To move options in all directions |
 | **Space** |To accept actions|
 | **X** |To decline actions|
 | **Control** |To show character stats|
