@@ -11,6 +11,7 @@
 * [Target Hardware](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#target-hardware)
 * [Performance Budgets](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#performance-budgets)
 * [External libraries](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#external-libraries)
+* [Build delivery method](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#build-delivery-method)
 
 Tech Design Document for Clowns' F8, a game we are developing for project II, in CITM, and affiliate UNI of UPC, for developing the game we will use C++, SDL, and XML.
 
