@@ -90,7 +90,7 @@ While they were walking, Sapphire saw what it seems to be a human tied to a tree
 These are the concepts that are the base of our game:
 
 1. **Tactic Role-Playing game:** Our game is based on the tactical role-play gamplay of the tactics games.
-2. **Replayable:** because of the different characters, their different abilities and the all valid strategies and tactics, the game invite to replay it.
+2. **Replayable:** Because of the different characters, their different abilities and all the valid strategies and tactics, the game invites you to replay it.
 3. **Visual Narrative:** We base our game in a completly new story and art where player will be introduced in a new world.
 
 
