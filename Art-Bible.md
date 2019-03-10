@@ -74,6 +74,7 @@ World map camera: During the selection of the stage you will see a world map. Th
 
 
 <img src="https://lh3.googleusercontent.com/Mtm3ZOC0DSb9aSpaafidoKUFqzf_7jUEhPKCG31JTqBfdeO1cJls4sPJBIPGTUyrvvGriDkkOk3Oc9btgjDSAVs4U0uOo6DF4yMPKUum" width="300" height="300">
+
 # Color Palette 
 
 Day
