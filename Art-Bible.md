@@ -64,12 +64,13 @@ Active game camera: During the active game, the camera will move in a fast but f
 Passive game camera: During the dialogues, the camera can move freely where it is convenient to favor the development of the narrative. Fixed in orthogonal view.
 
 
-<img src="https://goo.gl/8pe2vs" width="400" height="200">
+<img src="https://lh5.googleusercontent.com/glkbYsl_P7ww8q_l4Ys8834dCeRya4q4Gz7KasVNYIkVzmmhCSd84_Gw8_qIsIda0el96kLaGiARi6S94vd63m-ogaqfpZJQyVxIjC2OLZOjuvx1ZuWb6uASuqZMh0eSzy956bfp" width="400" height="200">
 
 
 World map camera: During the selection of the stage you will see a world map. The camera will show you all the map area, but you will only be able to see the discovered zones.
 
 
+<img src="https://lh3.googleusercontent.com/Mtm3ZOC0DSb9aSpaafidoKUFqzf_7jUEhPKCG31JTqBfdeO1cJls4sPJBIPGTUyrvvGriDkkOk3Oc9btgjDSAVs4U0uOo6DF4yMPKUum" width="300" height="300"
 # Color Palette 
 
 Day
@@ -84,7 +85,49 @@ Sunset
 <img src="https://lh5.googleusercontent.com/cwMzvy7YCFooPV5jlvf0IXiCaFd_84qmItUFrkR9yQ9-iZjJCnITr_ty_DN8T7J7NajVgQ1rbNccu-miHk-lE4PQ0q08O2cxWJS6jRI" width="600" height="300">
 
 
+Night
 
-<img src="https://goo.gl/FW5j3H" width="300" height="300">
+
+<img src="https://lh4.googleusercontent.com/Z7YWU1FqugMhgzWuHOGZ7sKjsk07UzIRhKW-nSu6XjMYlATvHlFsSCC1wZcqS7J9PTe7XDgS95M6ino_cynUe72ggGZXoCaqLEYQ08I" width="600" height="300">
+
+
+# User Interface
+
+In this game we do not need a very overloaded UI. We must make it simple, spacious and with few elements clearly understood.
+
+
+<img src="https://lh6.googleusercontent.com/nCRSJZtOVJdrBvFLj2b8ycehvofNaU-QkZmLnHIuLIOc_croT8gt18JqCOrZdidnYTicFYgh3tUwlnR5Jhl6_q55bYtOqMAbXXsasDkWgHlPxTYyMCvUJZnR-QaDgeZmbvpKjfbx" width="300" height="200">
+
+
+We use three colors with different tones and light for this color palette so that the elements of the UI are located quickly and easily identified. To help this, the colors of the UI will be different from those of the main color palette of the game.
+
+
+<img src="https://lh6.googleusercontent.com/hnNaUzvs6t7ZioeunsCqqV2ZVRkQlIufdfdCWrD21LMJV2kO1MRQ1lvfRCIsGKYiDZ4yHrY-Wsr_UZb5856ev0f2yQekRi2S4dmhSrY" width="300" height="300">
+
+
+We must always be able to comfortably see the parameters of the characters in order to prepare the strategy.
+
+
+<img src="https://lh3.googleusercontent.com/LvJJTJPrh2-F0813T8NgX4xUaWReTgtfz3JpKkYnkuZ5Dj_BgJPfirx4HDsc_IUpA9ZAynobcV7SYmCr9T4vOHzik0luJnzVpBDnBVVK-XNyDvBqaxVmKS0RthzZSYYiOyfVSCq3" width="500" height="300">
+
+
+# Technical Guidelines
+
+We work with Adobe Photoshop CC. For Pixel art the size is 64x64 pixels with resolution 72 pp.
+
+
+<img src="https://lh6.googleusercontent.com/5wBx28CGwn3QPlzgKjkQnbpFoeAeXB8tUP_KtohvnjW2VyyGOEspWtbzAEflrzIhclkcge1Ze51l0dMK7d8MDu5SzOfdxcBgkpP1jHtx_Lt-KbqDhEcoN0nB9j_8Nidum_Fn2m8d" width="300" height="200">
+
+
+The distribution of the sprites will be the next:
+
+
+<img src="https://lh6.googleusercontent.com/duhrAVOEIyijhYZ21m0Kxm-XlB1vi-GLT9p_UCsnqXTjIrRB9iTdjYLQELJGIZjqR6HbOeC0_cvn57N5BxnukFSy0o000K3u4BVCRsUoTjyyssl-dQGgdwFYsFOctdTTQfrtgR_b" width="500" height="500">
+
+
+The distribution of the folders and nomenclature will be the next:
+
+
+<img src="https://lh4.googleusercontent.com/C-9im8_k9DjEohkXFlC2ezKRf_hUPYYhZ03cUOuRDmJtgcapSW0U-robylG3yW5hnEEjd_X6903ZMHLM73vWKyoQPU-NKBitVHyvsXIXXtQ4wFe8T0wC4SPckjdk9zSTLVa0pqvb" width="800" height="600">
 
 [<- Prev](https://github.com/cherry-glasses/Project-2-Game/wiki/Audio-Bible) ||  [Next ->](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document)
