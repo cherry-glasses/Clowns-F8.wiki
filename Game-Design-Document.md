@@ -269,7 +269,7 @@ IMAGE HERE
 | **PolarPath**| VIT: 150 / PM: 6 / CRIT: 20% / ATK.F: 85 / ATK.S: 85 / DEF.F: 90 / DEF.S: 70 / MANA: 120/20 |
 | **FlyingCrow** | VIT: 70/ PM: 7 / CRIT: 30% / ATK.F: 70 / ATK.S: 70 / DEF.F: 70 / DEF.S: 70 / MANA: 70/10 |
 | **PimkieKing** | VIT: 90 / PM: 5 / CRIT: 30% / ATK.F: 90 / ATK.S: 90 / DEF.F: 90 / DEF.S: 90 / MANA: 120/20 |
-| **CherryBlackGlasses** |  | VIT: 150 / PM: 6 / CRIT: 35% / ATK.F: 90 / ATK.S: 90 / DEF.F: 95 / DEF.S: 95 / MANA: 150/25 |
+| **CherryBlackGlasses** | VIT: 150 / PM: 6 / CRIT: 35% / ATK.F: 90 / ATK.S: 90 / DEF.F: 95 / DEF.S: 95 / MANA: 150/25 |
 
 
 
