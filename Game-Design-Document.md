@@ -76,6 +76,7 @@ Sapphire saw the situation and made a joke about what happened. Again, it was a 
 
 When Sapphire sees that the group was almost complete, he went for a friend of his, Dust a well-known mage of spells and his cat, CatNorris.
 With the new member of the party, they decided to start their road to the Hot Dogs Lands where the first enemies wait.
+
 While they were walking, Sapphire saw what it seems to be a human tied to a tree. The other members passed by but Sapphire, stared at him, removed the glasses and decided to adopt that special humanoid named Hektor that only the mysterious hunter could understand.
 
 ![](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/member8.png)
