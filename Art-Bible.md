@@ -1,5 +1,8 @@
+# Art Bible
 
-# Art Style - How is our world?
+<img src="https://lh3.googleusercontent.com/CplN1QhWx8X9lbgNs4MJspn590ZhO1PHHNNkQhwioDh1VxgI13tMZpINJwaZUvtEEq_LmIAUqMN8Ijt3zjK8jCW8F4L1mI0LWnhA0ztc-ThsMl0YJTQgv88Zvz2IJnHOJ2D0P4cm" width="600" height="400">
+
+## Art Style - How is our world?
 
 
 This game happens in a medieval/magic/fantastic world where some animals can talk and fight but there are common animals too. There are magicians, clowns, living shrubs...:
@@ -38,7 +41,7 @@ The proportion between objects, architecture and characters is unreal, but it wo
 <img src="https://goo.gl/f3h4ZM" width="500" height="300">
 
 
-# Character Art - The basics to create a character
+## Character Art - The basics to create a character
 
 For illustrations the proportion of the characters is 1/5 heads except in characters highly deformed or chibi style. the style of drawing will be an intermediate point between the Seinen and the Shonen. The line is drawn, and the detail of lights and shadows is the next:
 
@@ -52,7 +55,7 @@ For pixel art the proportion of the characters is 1/2,5 heads and the color is w
 <img src="https://media.discordapp.net/attachments/547530553377816587/554035088703356948/Iris_Spritesheet.png" width="300" height="300">
 
 
-# Camera
+## Camera
 There will be 3 cameras:
 
 Active game camera: During the active game, the camera will move in a fast but fluid movement to always place on the character who makes an action (starts the turn, take damage…). Fixed in orthogonal view.
@@ -70,7 +73,7 @@ Passive game camera: During the dialogues, the camera can move freely where it i
 World map camera: During the selection of the stage you will see a world map. The camera will show you all the map area, but you will only be able to see the discovered zones.
 
 
-<img src="https://lh3.googleusercontent.com/Mtm3ZOC0DSb9aSpaafidoKUFqzf_7jUEhPKCG31JTqBfdeO1cJls4sPJBIPGTUyrvvGriDkkOk3Oc9btgjDSAVs4U0uOo6DF4yMPKUum" width="300" height="300"
+<img src="https://lh3.googleusercontent.com/Mtm3ZOC0DSb9aSpaafidoKUFqzf_7jUEhPKCG31JTqBfdeO1cJls4sPJBIPGTUyrvvGriDkkOk3Oc9btgjDSAVs4U0uOo6DF4yMPKUum" width="300" height="300">
 # Color Palette 
 
 Day
@@ -91,7 +94,7 @@ Night
 <img src="https://lh4.googleusercontent.com/Z7YWU1FqugMhgzWuHOGZ7sKjsk07UzIRhKW-nSu6XjMYlATvHlFsSCC1wZcqS7J9PTe7XDgS95M6ino_cynUe72ggGZXoCaqLEYQ08I" width="600" height="300">
 
 
-# User Interface
+## User Interface
 
 In this game we do not need a very overloaded UI. We must make it simple, spacious and with few elements clearly understood.
 
@@ -111,7 +114,7 @@ We must always be able to comfortably see the parameters of the characters in or
 <img src="https://lh3.googleusercontent.com/LvJJTJPrh2-F0813T8NgX4xUaWReTgtfz3JpKkYnkuZ5Dj_BgJPfirx4HDsc_IUpA9ZAynobcV7SYmCr9T4vOHzik0luJnzVpBDnBVVK-XNyDvBqaxVmKS0RthzZSYYiOyfVSCq3" width="500" height="300">
 
 
-# Technical Guidelines
+## Technical Guidelines
 
 We work with Adobe Photoshop CC. For Pixel art the size is 64x64 pixels with resolution 72 pp.
 
