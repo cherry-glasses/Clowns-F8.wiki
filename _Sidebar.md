@@ -56,6 +56,7 @@
   * [Target Hardware](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#target-hardware)
   * [Performance Budgets](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#performance-budgets)
   * [External libraries](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#external-libraries)
+  * [Build delivery method](https://github.com/cherry-glasses/Project-2-Game/wiki/Tech-Design-Document#build-delivery-method)
 * [Quality Assurance Plan](https://github.com/cherry-glasses/Project-2-Game/wiki/Quality-Assurence-Plan)
   * [Workflows Pre-production](https://github.com/cherry-glasses/Project-2-Game/wiki/Quality-Assurence-Plan#workflows-pre-production)
   * [Alpha](https://github.com/cherry-glasses/Project-2-Game/wiki/Quality-Assurence-Plan#alpha)
