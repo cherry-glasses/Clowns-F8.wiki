@@ -114,7 +114,7 @@ For this we have prepared a list of problems that may occur during the developme
 | **Risk** | **Probability** | **Contingency** |
 | --- | --- | --- |
 | A member gets sick | Medium | The other members have to divide up his work until he can rejoin |
-| A member don't work | Really Low | The leader of the team will speak with whoever needs to and will take the necessary measures |
+| A member don't work | Low | The leader of the team will speak with whoever needs to and will take the necessary measures |
 | A member leaves the project | Really Low | Team members will have to share his tasks and work hard to get the project through |
 | Objectives are not met | Medium | We havo to work harder and finish it for the next sprint |
 | A member can not work from home | Low | He can choose to work from a local with wifi or can work from the CITM classrooms |
