@@ -328,7 +328,7 @@ The main keys are:
 ## Rewards
 
 The main objective of this game is to recover the funny side of the main character.
-Although throw the game player can achive diferent objects based of how he plays in every level in order to become stronger.
+Although throw the game player can achive diferent objects and skills based of how he plays in every level in order to become stronger.
 
 
 [<- Prev](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics) ||  [Next ->](https://github.com/cherry-glasses/Project-2-Game/wiki/User-Interface-Document)
