@@ -1,4 +1,7 @@
-* [Risck & Contingency](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Risck-&-Contingency)
+* [General Calendar](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#General-Calendar)
+* [Sprints & Milestones](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Sprints-&-Milestones)
+* [Sprints & Milestones](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#SGantt-Chart)
+* [Risck & Contingency](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Gantt-Chart)
 * [Sprint Record & Postmortem](https://github.com/cherry-glasses/Project-2-Game/wiki/The-Original-Game:-Final-Fantasy-Tactics#Sprint-Record-&-Postmortem)
 
 
