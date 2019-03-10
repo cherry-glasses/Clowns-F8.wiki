@@ -34,6 +34,8 @@ And more and more unknown, unexplored, dark and dangerous places as you move awa
 
 <img src="https://goo.gl/afU8ZL" width="500" height="300">
 
+From light to darkness.
+
 <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/world.png?raw=true" width="500" height="300">
 
 The proportion between objects, architecture and characters is unreal, but it works on that scale. In this example, you can see jars large as doors or very small houses. It has to be big enough to simulate a stage and to understand what it is.
