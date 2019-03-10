@@ -39,7 +39,7 @@ We are very motivated to do a great job and that everyone who tries our game has
 [GitHub Account](https://github.com/CereVenteo)
 
 ### Management: `Gerard Berenguer`
-![Gerard Berenguer Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+![Gerard Berenguer Screenshot](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Gerard.jpg)
 
 [GitHub Account](https://github.com/GerardBP77)
 
@@ -55,7 +55,7 @@ We are very motivated to do a great job and that everyone who tries our game has
 [GitHub Account](https://github.com/martitorras)
 
 ### Code: `Guillem Sánchez`
-![Guillem Sánchez Screenshot](https://raw.githubusercontent.com/AlmaCeax/ProjectI-AlmaCeax/master/Wiki/0.Home/cere.jpg)
+![Guillem Sánchez Screenshot](https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/Wiki_Resources/img/Guillem.jpg)
 
 [GitHub Account](https://github.com/guillemsanchez)
 
