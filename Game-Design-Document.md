@@ -306,7 +306,7 @@ Gamepad is the main controller for this game, the main controls are:
 
 **Keyboard:**
 
-<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/keyboard.png" width="100" height="100">
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/keyboard.png" width="150" height="100">
 
 Keyboard is the secundary controller for the game if you do not have a gamepad controller.
 
