@@ -289,6 +289,8 @@ For this game we recommend to play with gamepad, it can be also played with keyb
 
 **Gamepad:**
 
+ <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/xboxcontroller.jpg" width="100" height="100">
+
 Gamepad is the main controller for this game, the main controls are:
 
 |**xbox360**|**Button**|
@@ -303,6 +305,8 @@ Gamepad is the main controller for this game, the main controls are:
 | **Select**|To show ability tree|
 
 **Keyboard:**
+
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/keyboard.png" width="100" height="100">
 
 Keyboard is the secundary controller for the game if you do not have a gamepad controller.
 
