@@ -289,7 +289,7 @@ For this game we recommend to play with gamepad, it can be also played with keyb
 
 **Gamepad:**
 
- <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/xboxcontroller.jpg" width="100" height="100">
+ <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/Xbox-360-S-Controller.png" width="120" height="120">
 
 Gamepad is the main controller for this game, the main controls are:
 
