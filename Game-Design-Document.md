@@ -183,20 +183,20 @@ Attack: Every character will have:
 Sapphire: 
 - Basic attack: Flower attack:
 
-         · Ranged attack, shoots water from a flower, which can damage enemies or heal allies, from 1 to 5 
-           tileds from the character in any direction.
+         1. Ranged attack, shoots water from a flower, which can damage enemies or heal allies, from 1 to 5 
+tileds from the character in any direction.
 - Special attack 1: Hammer time: 
 
-         ·  Ranged attack, hits 2 tileds from the character with a hammer dealing damage to an area of 3x3. 
-          ( Front, Back, Left, Right)
+         2. Ranged attack, hits 2 tileds from the character with a hammer dealing damage to an area of 3x3. 
+(Front, Back, Left, Right)
 - Special attack 2: Surprise hat: 
 
-        ·  Ranged attack, tepelort his hat to deal damage to an enemy or heal an allie, 1-5 tileds from the 
-           character in any direction.
+        3. Ranged attack, tepelort his hat to deal damage to an enemy or heal an allie, 1-5 tileds from the 
+character in any direction.
 - Ultimate: Water time:
 
-        ·  Ranged attack, creates a Tsunami 3 tileds of width and 4 of heigh that deals damages to the 
-           enemies and heals the allies.
+        4.  Ranged attack, creates a Tsunami 3 tileds of width and 4 of heigh that deals damages to the 
+enemies and heals the allies.
 
 Iris: 
 - Basic attack: Fist attack:
