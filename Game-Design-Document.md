@@ -180,7 +180,7 @@ Attack: Every character will have:
 - Ultimate (100% mana cost)
 
 
-Sapphire: 
+**Sapphire:**
 
 - Basic attack: Flower attack:
 
@@ -198,7 +198,8 @@ Sapphire:
 
 · Ranged attack, creates a Tsunami 3 tileds of width and 4 of heigh that deals damages to the enemies and heals the allies.
 
-Iris: 
+
+**Iris:**
 
 - Basic attack: Fist attack:
 
@@ -216,7 +217,7 @@ Iris:
 
 · Melee attack, take of the mask and hit multiple times the enemies delaing high damages, 1 tiled from the character( Front, Back, Left, Right)
 
-Cat Norris: 
+**Cat Norris:** 
 
 - Basic attack: Ball of wool:
 
@@ -234,7 +235,7 @@ Cat Norris:
 
 · Ranged-Melee attack, straight line form the character, from 1 to 4 tileds of distance, dealing high amount of damage to an enemy.
 
-Geroge. B: 
+**Geroge. B:** 
 
 - Basic attack: Random throw:
 
@@ -252,7 +253,7 @@ Geroge. B:
 
 · Ranged attack, a lot of birds come from inside the bush and deal high amount of damage to the enemies in an area of 3x3.
 
-Storm: 
+**Storm:**
 - Basic attack:
  
          · 
