@@ -258,7 +258,7 @@ The map menu where the player can choose where he wants to go and look where is 
 | **CatNorris** | <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/Catnorris.png" width="100" height="100"> | VIT: 80/5 / PM: 7 / CRIT: 15%/3% / ATK.F: 82/6 / ATK.S: 75/5 / DEF.F: 76/5 / DEF.S: 76/5 / MANA: 90/10 |
 | **Hektor** |   <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/hektor.png" width="100" height="100">| VIT: 100/10 / PM: 3 / CRIT: 0% / ATK.F: 80/3 / ATK.S: 75/3 / DEF.F: 90/5 / DEF.S: 90/5 / MANA: 0 |
 
-##Set of abilities:
+## Set of abilities:
 
 **Sapphire:**
 
