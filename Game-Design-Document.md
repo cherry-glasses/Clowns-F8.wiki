@@ -182,64 +182,85 @@ Attack: Every character will have:
 
 Sapphire: 
 - Basic attack: Flower attack:
+
          · Ranged attack, shoots water from a flower, which can damage enemies or heal allies, from 1 to 5 
            tileds from the character in any direction.
 - Special attack 1: Hammer time: 
+
          ·  Ranged attack, hits 2 tileds from the character with a hammer dealing damage to an area of 3x3. 
           ( Front, Back, Left, Right)
 - Special attack 2: Surprise hat: 
+
         ·  Ranged attack, tepelort his hat to deal damage to an enemy or heal an allie, 1-5 tileds from the 
            character in any direction.
 - Ultimate: Water time:
+
         ·  Ranged attack, creates a Tsunami 3 tileds of width and 4 of heigh that deals damages to the 
            enemies and heals the allies.
 
 Iris: 
 - Basic attack: Fist attack:
+
          · Melee attack, 1 tiled from the character( Front, Back, Left, Right)
 - Special attack 1: Rabbit kick: 
+
          ·  Melee attack, hits 3 tileds in front of the character dealing damage( Front, Back, 
             Left, Right)
 - Special attack 2: Carrot time: 
+
         ·  The character eats a carrot that increase his physical ATK.F and DEF.F.
 - Ultimate: Rabbit rage:
+
          · Melee attack, take of the mask and hit multiple times the enemies delaing high damages, 1 tiled 
            from the character( Front, Back, Left, Right)
 
 Cat Norris: 
 - Basic attack: Ball of wool:
+
          · Melee attack, 1 tile from the character(. Front, Back, Left, Right)
 - Special attack 1: Wool Stun:
-         · Melee attack, stunning the enemy for one turn, 1 tile from the character.( Front, Back, Left, Right)
+
+         · Melee attack, stunning the enemy for one turn, 1 tile from the character.( Front, Back, Left, 
+           Right)
 - Special attack 2: Multiple scratch:
-         · Melee attack, hitting multiples times the enemy dealing damage,  1 tile from the character( Front, Back, Left, 
-           Right) .
+
+         · Melee attack, hitting multiples times the enemy dealing damage,  1 tile from the character
+          (Front, Back, Left, Right).
 - Ultimate: Flying kick:
+
          ·  Ranged-Melee attack, straight line form the character, from 1 to 4 tileds of distance, dealing 
             high amount of damage to an enemy.
 
 Geroge. B: 
 - Basic attack: Random throw:
+
          · Ranged attack, throws 1 random item(can, tin, pan) to an enemy dealing damages, 1-4 tileds form 
            the character in anydirection.
 - Special attack 1: Bear trap:
+
          · Ranged attack, puts a bear trap on the map that deals damage to an enemy, 1-6 tileds form the 
            character in any direction.
 - Special attack 2: Cherry boom:
+
          · Ranged attack, throws cherrys that explode delaing damages to the enemies, 1-4 tileds from the 
            character in any direction.
 - Ultimate: Flying birds:
+
          · Ranged attack, a lot of birds come from inside the bush and deal high amount of damage to the 
            enemies in an area of 3x3.
 
 Storm: 
-- Basic attack: 
+- Basic attack:
+ 
          · 
 - Special attack 1: 
+
          · 
 - Special attack 2: 
+
          · 
 - Ultimate: 
+
          · 
 
 Defend: Every character can adapt a non-attack position.
