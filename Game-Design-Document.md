@@ -180,6 +180,86 @@ Attack: Every character will have:
 - Ultimate (100% mana cost)
 
 
+
+
+Defend: Every character can adapt a non-attack position.
+
+
+After the action comes the 3rd phase:
+
+**• 3nd Phase: Direction:**
+
+Player can choose the direction where the character looks.
+
+
+### Win/Loose condition
+
+In order to win:
+
+  • Player must defeat the Nemesis of Sapphire, CherryBlackGlasses.
+
+To be able to defeat him:
+
+  • Player will have to face different enemies along the way.
+
+In order to loose:
+
+  • Player can not loose all the members of the party.
+
+  • Player can not loose the main character.
+
+## Map
+
+In this game you will have a global map where the player can see the progress in the game in real time. It is based in four maps where the player will defeat the enemies.
+
+
+### Combat areas
+**The first one (tutorial one)** will be the same in every run and will be a simple open area where the player can familiarize with the new mechanics of the game and how the abilities goes.
+
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/maptuto.png" width="600" height="400">
+
+*Tutorial map, with an open area*
+
+**The second and third area** will be two different combat areas where the player can choose to go in order.
+In those areas player will evolve his characters and become stronger to fight the final boss.
+
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/map1.png" width="600" height="400">
+
+*An example of how the map will be.*
+
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/map3.png" width="600" height="400">
+
+
+
+**The four combat area.**
+The area of the boss will be a map where the enemy is more comfortable and player will be able to adapt in order to defeat him.
+
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/map2.png" width="600" height="400">
+
+### Select map area
+
+The map menu where the player can choose where he wants to go and look where is at that moment
+
+<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/mapselector.png" width="600" height="400">
+
+## Elements/Features
+
+
+### Player elements
+
+|**Name**|**Photo**|**Stats**|
+| --- | --- | ---|
+| **Sapphire** | <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/shappire.png" width="100" height="120"> | VIT: 79/5 / PM: 3 / CRIT: 10%/2% / ATK.F: 60/6 / ATK.S: 84/5 / DEF.F: 70/6 / DEF.S: 80/6 / MANA: 120/15 |
+| **???** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/unknownhunter.png" width="100" height="120"> | VIT: 76/5 / PM: 7 / CRIT: 20%/4% / ATK.F: 84/6 / ATK.S: 60/5 / DEF.F: 78/6 / DEF.S: 70/6 / MANA: 80/10 |
+| **Iris** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/iris.png" width="120" height="100"> | VIT: 74/4 / PM: 6 / CRIT: 20%/3% / ATK.F: 82/6 / ATK.S: 70/5 / DEF.F: 78/6 / DEF.S: 70/6 / MANA: 85/10 |
+| **Storm** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/storm.png" width="140" height="100">| VIT: 90/5/ PM: 4 / CRIT: 10%/2% / ATK.F: 75/4 / ATK.S: 74/4 / DEF.F: 85/6 / DEF.S: 83/6 / MANA: 80/8 |
+| **George. B** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/George.%20B.png" width="170" height="100">    | VIT: 75/5 / PM: 5 / CRIT: 8%/3% / ATK.F: 75/6 / ATK.S: 75/6 / DEF.F: 75/6 / DEF.S: 75/6 / MANA: 95/10 |
+| **Dust** | <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/Dust.png" width="100" height="120"> | VIT: 75/5 / PM: 3 / CRIT: 10%/2% / ATK.F: 60/6 / ATK.S: 82/5 / DEF.F: 65/6 / DEF.S: 78/6 / MANA: 110/15 |
+| **CatNorris** | <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/Catnorris.png" width="100" height="100"> | VIT: 80/5 / PM: 7 / CRIT: 15%/3% / ATK.F: 82/6 / ATK.S: 75/5 / DEF.F: 76/5 / DEF.S: 76/5 / MANA: 90/10 |
+| **Hektor** |   <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/hektor.png" width="100" height="100">| VIT: 100/10 / PM: 3 / CRIT: 0% / ATK.F: 80/3 / ATK.S: 75/3 / DEF.F: 90/5 / DEF.S: 90/5 / MANA: 0 |
+
+##Set of abilities:
+
 **Sapphire:**
 
 - Basic attack: Flower attack:
@@ -266,83 +346,6 @@ Attack: Every character will have:
 - Ultimate: 
 
          · 
-
-Defend: Every character can adapt a non-attack position.
-
-
-After the action comes the 3rd phase:
-
-**• 3nd Phase: Direction:**
-
-Player can choose the direction where the character looks.
-
-
-### Win/Loose condition
-
-In order to win:
-
-  • Player must defeat the Nemesis of Sapphire, CherryBlackGlasses.
-
-To be able to defeat him:
-
-  • Player will have to face different enemies along the way.
-
-In order to loose:
-
-  • Player can not loose all the members of the party.
-
-  • Player can not loose the main character.
-
-## Map
-
-In this game you will have a global map where the player can see the progress in the game in real time. It is based in four maps where the player will defeat the enemies.
-
-
-### Combat areas
-**The first one (tutorial one)** will be the same in every run and will be a simple open area where the player can familiarize with the new mechanics of the game and how the abilities goes.
-
-<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/maptuto.png" width="600" height="400">
-
-*Tutorial map, with an open area*
-
-**The second and third area** will be two different combat areas where the player can choose to go in order.
-In those areas player will evolve his characters and become stronger to fight the final boss.
-
-<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/map1.png" width="600" height="400">
-
-*An example of how the map will be.*
-
-<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/map3.png" width="600" height="400">
-
-
-
-**The four combat area.**
-The area of the boss will be a map where the enemy is more comfortable and player will be able to adapt in order to defeat him.
-
-<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/map2.png" width="600" height="400">
-
-### Select map area
-
-The map menu where the player can choose where he wants to go and look where is at that moment
-
-<img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/mapselector.png" width="600" height="400">
-
-## Elements/Features
-
-
-### Player elements
-
-|**Name**|**Photo**|**Stats**|
-| --- | --- | ---|
-| **Sapphire** | <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/shappire.png" width="100" height="120"> | VIT: 79/5 / PM: 3 / CRIT: 10%/2% / ATK.F: 60/6 / ATK.S: 84/5 / DEF.F: 70/6 / DEF.S: 80/6 / MANA: 120/15 |
-| **???** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/unknownhunter.png" width="100" height="120"> | VIT: 76/5 / PM: 7 / CRIT: 20%/4% / ATK.F: 84/6 / ATK.S: 60/5 / DEF.F: 78/6 / DEF.S: 70/6 / MANA: 80/10 |
-| **Iris** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/iris.png" width="120" height="100"> | VIT: 74/4 / PM: 6 / CRIT: 20%/3% / ATK.F: 82/6 / ATK.S: 70/5 / DEF.F: 78/6 / DEF.S: 70/6 / MANA: 85/10 |
-| **Storm** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/storm.png" width="140" height="100">| VIT: 90/5/ PM: 4 / CRIT: 10%/2% / ATK.F: 75/4 / ATK.S: 74/4 / DEF.F: 85/6 / DEF.S: 83/6 / MANA: 80/8 |
-| **George. B** |  <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/George.%20B.png" width="170" height="100">    | VIT: 75/5 / PM: 5 / CRIT: 8%/3% / ATK.F: 75/6 / ATK.S: 75/6 / DEF.F: 75/6 / DEF.S: 75/6 / MANA: 95/10 |
-| **Dust** | <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/Dust.png" width="100" height="120"> | VIT: 75/5 / PM: 3 / CRIT: 10%/2% / ATK.F: 60/6 / ATK.S: 82/5 / DEF.F: 65/6 / DEF.S: 78/6 / MANA: 110/15 |
-| **CatNorris** | <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/Catnorris.png" width="100" height="100"> | VIT: 80/5 / PM: 7 / CRIT: 15%/3% / ATK.F: 82/6 / ATK.S: 75/5 / DEF.F: 76/5 / DEF.S: 76/5 / MANA: 90/10 |
-| **Hektor** |   <img src="https://github.com/cherry-glasses/Project-2-Game/blob/master/Documents/gdd/hektor.png" width="100" height="100">| VIT: 100/10 / PM: 3 / CRIT: 0% / ATK.F: 80/3 / ATK.S: 75/3 / DEF.F: 90/5 / DEF.S: 90/5 / MANA: 0 |
-
 
 ### Enemies elements
 |**Name**|**Stats**|
