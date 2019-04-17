@@ -386,7 +386,7 @@ The map menu where the player can choose where he wants to go and look where is 
 
 - Special Attack 2: Boneys invade:
 
-. PinkKing summon to boneymans.
+· PinkKing summon to boneymans.
 
 ## Training level
 
