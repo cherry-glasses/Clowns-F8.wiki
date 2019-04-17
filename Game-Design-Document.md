@@ -334,18 +334,21 @@ The map menu where the player can choose where he wants to go and look where is 
 · Ranged attack, a lot of birds come from inside the bush and deal high amount of damage to the enemies in an area of 3x3.
 
 **Storm:**
-- Basic attack:
+- Basic attack: Acid throw:
+
+· Melee attack, hitting and enemy 1 tiled away from the character in any derection.
+
+- Special attack 1: Snail charge:
+
+· Melee attack, Storm charges to an enemie with his shell. Can charge 3 tileds away form him in straight direction.
  
-         · 
-- Special attack 1: 
+- Special attack 2: Time to hide:
 
-         · 
-- Special attack 2: 
+· Storm hide in his shell, making him invulnerable 1 turn.
 
-         · 
-- Ultimate: 
+- Ultimate: Vampiric snail:
 
-         · 
+· Storm transforms into a vampire and heals every time he attakcs.
 
 ### Enemies elements
 |**Name**|**Stats**|
@@ -361,6 +364,29 @@ The map menu where the player can choose where he wants to go and look where is 
 | **CherryBlackGlasses** | VIT: 150 / PM: 6 / CRIT: 35% / ATK.F: 95 / ATK.S: 95 / DEF.F: 95 / DEF.S: 95 / MANA: 150/25 |
 
 
+**Boneyman:**
+
+- Basic attack: Melee attack:
+
+· Melee attack, hitting and enemy with his bone 1 tiled away from the character in any derection.
+
+- Secondary attack:
+
+·The skelly attacks with his sword dealing more damage.
+
+**PinkKing:**
+
+- Basic attack: Crown attack:
+
+· Ranged attack, throws his crown like a boomerang, 4 tileds away form the character in any direction.
+
+- Special attack 1: With the shadows.
+
+· Ranfed attack, his shadows follows a character and deals damages to a selecter target.
+
+- Special Attack 2: Boneys invade:
+
+. PinkKing summon to boneymans.
 
 ## Training level
 
