@@ -435,7 +435,7 @@ The main keys are:
 | **Control** |To show character stats|
 | **Left alt**|To show character abilities|
 | **Tab**|To show abilities|
-| **Enter**|To show pause menu|
+| **Enter/ESC**|To show pause menu|
 | **Backspace Key**|To show ability tree|
 
 
