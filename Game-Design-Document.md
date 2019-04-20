@@ -350,6 +350,12 @@ The map menu where the player can choose where he wants to go and look where is 
 
 · Storm transforms into a vampire and heals every time he attakcs.
 
+|Sapphire|KING|ATK.S|
+|Iris|KNIGHT|ATK.F|
+|George.B|Bishop|ATK.S|
+|Sotrm|Rook|ATK.F|
+
+
 ### Enemies elements
 |**Name**|**Stats**|
 | --- | ---|
@@ -387,6 +393,9 @@ The map menu where the player can choose where he wants to go and look where is 
 - Special Attack 2: Boneys invade:
 
 · PinkKing summon to boneymans.
+
+|Boneyman|MINION|ATK.F|
+|PinkKing|Bishop|ATK.F - Attack/ ATK.S - Abilities|
 
 ## Training level
 
