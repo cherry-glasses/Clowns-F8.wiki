@@ -350,6 +350,8 @@ The map menu where the player can choose where he wants to go and look where is 
 
 · Storm transforms into a vampire and heals every time he attakcs.
 
+|Character | Role | What they use|
+|--- | --- | ---|
 |Sapphire|KING|ATK.S|
 |Iris|KNIGHT|ATK.F|
 |George.B|Bishop|ATK.S|
@@ -394,6 +396,8 @@ The map menu where the player can choose where he wants to go and look where is 
 
 · PinkKing summon to boneymans.
 
+|Character | Role | What they use|
+|--- | --- | ---|
 |Boneyman|MINION|ATK.F|
 |PinkKing|Bishop|ATK.F - Attack/ ATK.S - Abilities|
 
