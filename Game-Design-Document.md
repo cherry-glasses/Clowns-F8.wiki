@@ -352,10 +352,10 @@ The map menu where the player can choose where he wants to go and look where is 
 
 |Character | Role | What they use|
 |--- | --- | ---|
-|Sapphire|KING|ATK.S|
-|Iris|KNIGHT|ATK.F|
-|George.B|Bishop|ATK.S|
-|Sotrm|Rook|ATK.F|
+|Sapphire|KING|Basic attack - ATK.S / Special attack 1 - ATK.S / Special attack 2 - ATK.S / Special attack 3 - ATK.S |
+|Iris|KNIGHT|Basic attack - ATK.F / Special attack 1 - ATK.F / Special attack 2 - ATK.F / Special attack 3 - ATK.F |
+|George.B|Bishop|Basic attack - ATK.S / Special attack 1 - ATK.S / Special attack 2 - ATK.S / Special attack 3 - ATK.S |
+|Sotrm|Rook|Basic attack - ATK.F / Special attack 1 - STUN / Special attack 2 - INVULNERABLE / Special attack 3 - ATK.F |
 
 
 ### Enemies elements
@@ -398,8 +398,8 @@ The map menu where the player can choose where he wants to go and look where is 
 
 |Character | Role | What they use|
 |--- | --- | ---|
-|Boneyman|MINION|ATK.F|
-|PinkKing|Bishop|ATK.F - Attack/ ATK.S - Abilities|
+|Boneyman|MINION| Basic attack - ATK.F / Special attack 1 - ATK.F |
+|PinkKing|Bishop| Basic attack - ATK.F/ Special attack 1 - ATK.S / Special attack 2 - Ivocation|
 
 ## Training level
 
