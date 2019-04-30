@@ -352,10 +352,10 @@ The map menu where the player can choose where he wants to go and look where is 
 
 |Character | Role | What they use|
 |--- | --- | ---|
-|Sapphire|KING|Basic attack - ATK.S / Special attack 1 - ATK.S / Special attack 2 - ATK.S / Special attack 3 - ATK.S |
-|Iris|KNIGHT|Basic attack - ATK.F / Special attack 1 - ATK.F / Special attack 2 - ATK.F / Special attack 3 - ATK.F |
-|George.B|Bishop|Basic attack - ATK.S / Special attack 1 - ATK.S / Special attack 2 - ATK.S / Special attack 3 - ATK.S |
-|Sotrm|Rook|Basic attack - ATK.F / Special attack 1 - STUN / Special attack 2 - INVULNERABLE / Special attack 3 - ATK.F |
+|Sapphire|KING|Basic attack -  22 DMG ATK.S / Special attack 1 - 26 DMG ATK.F / Special attack 2 - 30 DMG ATK.S / Special attack 3 - 35 DMG ATK.S |
+|Iris|KNIGHT|Basic attack - 24 DMG ATK.F / Special attack 1 - 25 DMG ATK.F / Special attack 2 - +10 ATK.F/DEF.F / Special attack 3 - 40 DMG ATK.F |
+|George.B|Bishop|Basic attack - 25 DMG ATK.S / Special attack 1 - 25DMG ATK.F / Special attack 2 - 33 DMG ATK.S / Special attack 3 - 38 DMG ATK.S |
+|Sotrm|Rook|Basic attack - 20 DMG ATK.F / Special attack 1 - STUN / Special attack 2 - INVULNERABLE / Special attack 3 - HEALS 50% DMG DEALT ATK.F |
 
 
 ### Enemies elements
@@ -398,8 +398,8 @@ The map menu where the player can choose where he wants to go and look where is 
 
 |Character | Role | What they use|
 |--- | --- | ---|
-|Boneyman|MINION| Basic attack - ATK.F / Special attack 1 - ATK.F |
-|PinkKing|Bishop| Basic attack - ATK.F/ Special attack 1 - ATK.S / Special attack 2 - Ivocation|
+|Boneyman|MINION| Basic attack - 20 DMG ATK.F / Special attack 1 - 30 DMG ATK.F |
+|PinkKing|Bishop| Basic attack - 30 DMG ATK.F/ Special attack 1 - 35 DMG ATK.S / Special attack 2 - Ivocation|
 
 ## Training level
 
