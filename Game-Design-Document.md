@@ -262,7 +262,7 @@ The map menu where the player can choose where he wants to go and look where is 
 
 **Sapphire:**
 
-- Basic attack: Flower attack - 22 DMG/HEAL(ATK.S):
+- Basic attack: Flower attack - 25 DMG/HEAL(ATK.S):
 
 · Ranged attack, shoots water from a flower, which can damage enemies or heal allies, from 1 to 5 tileds from the character in any direction.
 
@@ -349,6 +349,42 @@ The map menu where the player can choose where he wants to go and look where is 
 - Ultimate: Vampiric snail - HEALS 50% DMG DEALT:
 
 · Storm transforms into a vampire and heals every time he attakcs.
+
+**Dust:**
+
+- Basic attack: Fire ball - 25 DMG(ATK.s):
+
+· Ranged attack, hitting and enemy 1-4 tiled away from the character in any derection.
+
+- Special attack 1: Flash light - 22 DMG/HEAL(ATK.S):
+
+· Ranged attack, throws a light that heals allies and deals damages to enemies 1-3 tileds away from the characeter in any direction.
+ 
+- Special attack 2: Wall of fire:
+
+· Dust makes a wall of fire that deals dmg in a straight light.
+
+- Ultimate: Extendible stick:
+
+· Hits hard an enemie with an extendible stick 1-5 tileds away from the character.
+
+**Hektor:**
+
+- Basic attack: Hektor hit - 15DMG(ATK.F):
+
+· Melee attack, hitting himself and winning one charge of fury.
+
+- Special attack 1: Hektor charge - 10DMG(ATK.F):
+
+· Melee attack, charges towards an enemy and falls just one tiled before, stunning the enemie and dealing dmg.
+ 
+- Special attack 2: HEKTOOR:
+
+· Taunt the enemies 1 turn.
+
+- Ultimate: Hektor rage - 20 DMG + Rage/fury(ATK.F):
+
+· Deals damage in a 1-3 tileds area, realising all the dmg/ fury.
 
 |Character | Role | What they use|
 |--- | --- | ---|
