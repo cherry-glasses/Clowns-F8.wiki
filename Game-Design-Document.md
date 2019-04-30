@@ -262,44 +262,44 @@ The map menu where the player can choose where he wants to go and look where is 
 
 **Sapphire:**
 
-- Basic attack: Flower attack:
+- Basic attack: Flower attack - 22 DMG/HEAL(ATK.S):
 
 · Ranged attack, shoots water from a flower, which can damage enemies or heal allies, from 1 to 5 tileds from the character in any direction.
 
-- Special attack 1: Hammer time: 
+- Special attack 1: Hammer time - 26 DMG(ATK.F): 
 
 · Ranged attack, hits 2 tileds from the character with a hammer dealing damage to an area of 3x3. (Front, Back, Left, Right)
 
-- Special attack 2: Surprise hat: 
+- Special attack 2: Surprise hat 30 DMG(ATK.S): 
 
 · Ranged attack, tepelort his hat to deal damage to an enemy or heal an allie, 1-5 tileds from the character in any direction.
 
-- Ultimate: Water time:
+- Ultimate: Water time 35 DMG(ATK.S):
 
 · Ranged attack, creates a Tsunami 3 tileds of width and 4 of heigh that deals damages to the enemies and heals the allies.
 
 
 **Iris:**
 
-- Basic attack: Fist attack:
+- Basic attack: Fist attack - 24 DMG(ATK.F):
 
 · Melee attack, 1 tiled from the character( Front, Back, Left, Right)
 
-- Special attack 1: Rabbit kick: 
+- Special attack 1: Rabbit kick 25 DMG(ATK.F) : 
 
 ·  Melee attack, hits 3 tileds in front of the character dealing damage( Front, Back, Left, Right)
 
-- Special attack 2: Carrot time: 
+- Special attack 2: Carrot time - +10 ATK.F/DEF.F: 
 
 ·  The character eats a carrot that increase his physical ATK.F and DEF.F.
 
-- Ultimate: Rabbit rage:
+- Ultimate: Rabbit rage 40 DMG(ATK.F):
 
 · Melee attack, take of the mask and hit multiple times the enemies delaing high damages, 1 tiled from the character( Front, Back, Left, Right)
 
 **Cat Norris:** 
 
-- Basic attack: Ball of wool:
+- Basic attack: Ball of wool - 23 DMG(ATK.F):
 
  · Melee attack, 1 tile from the character(. Front, Back, Left, Right)
 
@@ -307,34 +307,34 @@ The map menu where the player can choose where he wants to go and look where is 
 
 · Melee attack, stunning the enemy for one turn, 1 tile from the character.( Front, Back, Left, Right)
 
-- Special attack 2: Multiple scratch:
+- Special attack 2: Multiple scratch - 33 DMG(ATK.F):
 
 · Melee attack, hitting multiples times the enemy dealing damage,  1 tile from the character(Front, Back, Left, Right).
 
-- Ultimate: Flying kick:
+- Ultimate: Flying kick 40 DMG(ATK.F):
 
 · Ranged-Melee attack, straight line form the character, from 1 to 4 tileds of distance, dealing high amount of damage to an enemy.
 
 **Geroge. B:** 
 
-- Basic attack: Random throw:
+- Basic attack: Random throw - 25 DMG (ATK.S):
 
 · Ranged attack, throws 1 random item(can, tin, pan) to an enemy dealing damages, 1-4 tileds form the character in anydirection.
 
-- Special attack 1: Bear trap:
+- Special attack 1: Bear trap - 25DMG(ATK.F):
 
 · Ranged attack, puts a bear trap on the map that deals damage to an enemy, 1-6 tileds form the character in any direction.
 
-- Special attack 2: Cherry boom:
+- Special attack 2: Cherry boom - 33 DMG(ATK.S):
 
 · Ranged attack, throws cherrys that explode delaing damages to the enemies, 1-4 tileds from the character in any direction.
 
-- Ultimate: Flying birds:
+- Ultimate: Flying birds 38 DMG(ATK.S):
 
 · Ranged attack, a lot of birds come from inside the bush and deal high amount of damage to the enemies in an area of 3x3.
 
 **Storm:**
-- Basic attack: Acid throw:
+- Basic attack: Acid throw - 20DMG(ATK.F):
 
 · Melee attack, hitting and enemy 1 tiled away from the character in any derection.
 
@@ -346,7 +346,7 @@ The map menu where the player can choose where he wants to go and look where is 
 
 · Storm hide in his shell, making him invulnerable 1 turn.
 
-- Ultimate: Vampiric snail:
+- Ultimate: Vampiric snail - HEALS 50% DMG DEALT:
 
 · Storm transforms into a vampire and heals every time he attakcs.
 
@@ -374,23 +374,23 @@ The map menu where the player can choose where he wants to go and look where is 
 
 **Boneyman:**
 
-- Basic attack: Melee attack:
+- Basic attack: Melee attack - 20 DMG(ATK.F):
 
 · Melee attack, hitting and enemy with his bone 1 tiled away from the character in any derection.
 
-- Secondary attack:
+- Secondary attack - 30 DMG(ATK.F):
 
 ·The skelly attacks with his sword dealing more damage.
 
 **PinkKing:**
 
-- Basic attack: Crown attack:
+- Basic attack: Crown attack - 30 DMG(ATK.F):
 
 · Ranged attack, throws his crown like a boomerang, 4 tileds away form the character in any direction.
 
-- Special attack 1: With the shadows.
+- Special attack 1: With the shadows 35 DMG(ATK.S).
 
-· Ranfed attack, his shadows follows a character and deals damages to a selecter target.
+· RanGed attack, his shadows follows a character and deals damages to a selecter target.
 
 - Special Attack 2: Boneys invade:
 
