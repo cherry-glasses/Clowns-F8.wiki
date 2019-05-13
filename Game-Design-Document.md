@@ -488,9 +488,9 @@ The map menu where the player can choose where he wants to go and look where is 
 |Boneyman|MINION| Basic attack - 20 DMG ATK.F / Special attack 1 - 30 DMG ATK.F |
 |PinkKing|Bishop| Basic attack - 30 DMG ATK.F/ Special attack 1 - 35 DMG ATK.S / Special attack 2 - Ivocation|
 |Burg Dog|MINION| Basic attack - 25 DMG ATK.F / Special attack 1 - 35 DMG ATK.F |
-|Hot Dog|Bishop| Basic attack - 35 DMG ATK.F/ Special attack 1 - 40 DMG ATK.S / Special attack 2 - 45 DMG ATK.F|
+|Hot Dog|Knight| Basic attack - 35 DMG ATK.F/ Special attack 1 - 40 DMG ATK.S / Special attack 2 - 45 DMG ATK.F|
 |Polar Bear|MINION| Basic attack - 30 DMG ATK.F / Special attack 1 - 40 DMG ATK.F |
-|PinkKing|Bishop| Basic attack - 45 DMG ATK.F/ Special attack 1 - 45 DMG ATK.S / Special attack 2 - Ivocation|
+|Polar Path|Rook| Basic attack - ... DMG ATK.F/ Special attack 1 - ... DMG ATK.S / Special attack 2 - ...|
 
 ## Training level
 
