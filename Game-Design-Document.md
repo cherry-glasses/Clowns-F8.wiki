@@ -401,8 +401,6 @@ The map menu where the player can choose where he wants to go and look where is 
 ### Enemies elements
 |**Name**|**Stats**|
 | --- | ---|
-| **Slimes** | VIT: 70 / PM: 4 / CRIT: 5% / ATK.F: 60 / ATK.S: 60 / DEF.F: 60 / DEF.S: 60 / MANA: 60/6 |
-| **Gamificalo** | VIT: 75/ PM: 5 / CRIT: 6% / ATK.F: 65 / ATK.S: 65 / DEF.F: 65 / DEF.S: 65 / MANA: 65/7 |
 | **BullDog**| VIT: 80 / PM: 4 / CRIT: 10% / ATK.F: 75 / ATK.S: 75 / DEF.F: 78 / DEF.S: 78 / MANA: 90/10 |
 | **HotDog** | VIT: 120 / PM: 6 / CRIT: 20% / ATK.F: 85 / ATK.S: 85 / DEF.F: 85 / DEF.S: 85 / MANA: 120/20 |
 | **PolarBear**| VIT: 100 / PM: 5 / CRIT: 10% / ATK.F: 80 / ATK.S: 80 / DEF.F: 80 / DEF.S: 80 / MANA: 90/10 |
@@ -435,6 +433,55 @@ The map menu where the player can choose where he wants to go and look where is 
 - Special Attack 2: Boneys invade:
 
 · PinkKing summon to boneymans.
+
+**Burg Dog:**
+
+- Basic attack: Melee attack - 25 DMG(ATK.F):
+
+· Melee attack, hitting and enemy with his teeth 1 tiled away from the character in any derection.
+
+- Secondary attack - 35 DMG(ATK.F):
+
+. The Burg dog bites twice a player dealing dmg 1 tiled away form eany character.
+
+**Hot Dog:**
+
+- Basic attack: Sausage Bite - 35 DMG(ATK.F):
+
+· Melee attack, bites the enemy dealing damages.
+
+- Special attack 1: Sausage throw 40 DMG(ATK.S).
+
+· Ranged attack,throws BBQ sause to an enemy dealing damages 1-4 tileds.
+
+- Special Attack 2: Sausage Roll 45 DMG(ATK.F):
+
+· Rolls to an enemi dealing dmg, 1-5 tileds.
+
+**Polar Bear:**
+
+- Basic attack: Melee attack - 30 DMG(ATK.F):
+
+· Melee attack, hitting and enemy with his teeth 1 tiled away from the character in any derection.
+
+- Secondary attack - 40 DMG(ATK.F):
+
+. Frozen claw that hit and deals dmg to a character 1 tiled away in any direction.
+
+**Polar Path:**
+
+- Basic attack: Polar Claw - 45 DMG(ATK.F):
+
+· Melee attack, hits with with frozen claw 1 tiled away form any character.
+
+- Special attack 1: Polar berg 45 DMG(ATK.S).
+
+· Ranged attack, Throws an iceberg in a zone of "1-4 tileds" dealing dmg to the enemies.
+
+- Special Attack 2: .
+.
+
+
 
 |Character | Role | What they use|
 |--- | --- | ---|
