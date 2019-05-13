@@ -149,6 +149,25 @@ One of the core things of the game is the ability trees where the player can cho
 **3. Isometric view**
 The combats will be on an isometric map to be loyal of the originals tactics games.
 
+
+**Leveing experience**
+
+In order to level up and unlock new special attakcs player must have to level up his characters.
+
+***How:***
+
+There is a level system that goes from 1 to 6.
+
+First level requires 30 XP, second 50 XP, third 100 XP, Forth 180 XP, fifth 300 XP and the last 500 XP.
+
+To gain these XP, player must kill enemies in with the character he wants to level up in order to gain XP.
+
+Minions of the 1st map gives 20 XP each and the boss 50 XP.
+
+On the second and third level minions gives 20 XP and the boss 100 XP.
+
+Special attakcs unlocks at level 2, level 4 and level 6.
+
 ### Gameplay mechanics
 
 The combats will be turn based:
