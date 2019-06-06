@@ -534,11 +534,9 @@ Gamepad is the main controller for this game, the main controls are:
 | **Arrows** |To move options in all directions |
 | **A** |To accept actions|
 | **B** |To decline actions|
-| **L1**|To show character stats|
-| **L2**|To show character abilities|
 | **R1** |To show abilities|
 | **Start**|To show pause menu|
-| **Select**|To show ability tree|
+
 
 **Keyboard:**
 
@@ -553,11 +551,7 @@ The main keys are:
 | **Keyboard Arrows**|To move options in all directions |
 | **Space** |To accept actions|
 | **X** |To decline actions|
-| **Control** |To show character stats|
-| **Left alt**|To show character abilities|
-| **Tab**|To show abilities|
 | **Enter/ESC**|To show pause menu|
-| **Backspace Key**|To show ability tree|
 
 
 ## Rewards
